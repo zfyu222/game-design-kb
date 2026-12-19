@@ -1,0 +1,38 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 1,
+  "task_name": "夜渡",
+  "task_type": "设计",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 8.65,
+      "usage": {
+        "input_tokens": 6376,
+        "output_tokens": 173,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 16.52,
+      "usage": {
+        "input_tokens": 6352,
+        "output_tokens": 2394,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "接单前只按马车的通行条件检查：从停车位开始，按2格宽的车身搜索，目标是把整辆车停进仓库内的车位；经过栅栏口时按整车宽度检查，掉头点必须有3×3的空地，不能只按行人路线判断。急件还要把渡船白天班次、航行和装卸时间算进去，确认当夜能停进仓库；确认不了就拒单。普通单不要求当夜进仓，但仍要满足马车的通行条件。\n\n反例（#墙，S人，C车，D仓门）：\n```\n########\n#S..#..#\n#...#D.#\n#...#..#\n#.C.#..#\n########\n```\n栅栏口只有1格，S能走到D，按旧检查会通过；马车宽2格，过不去，应拒单。",
+  "draft_chars": 258,
+  "draft_sha256": "d4847055b61efdb7d39eab3dc78259d2e9c817366620f3b0168b362fba6bbef1",
+  "total_seconds": 25.17
+}

@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "seconds": 43.1,
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "reverse": true,
+  "condition": "c",
+  "tools": [],
+  "prompt": "5fe38739d36600666097d8c3afc00b329073f30b9bd5e895b5522fe2e280acb5",
+  "lengths": {
+    "渡船": 282,
+    "修琴": 322,
+    "镖局": 344
+  },
+  "response": "ebdb98bf84371491e7c3655218ad8cbaaa49a54e21d51df291e73ce75b6ed916"
+}

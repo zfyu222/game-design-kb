@@ -1,0 +1,21 @@
+{
+  "order": [
+    {
+      "甲": "U",
+      "乙": "P"
+    },
+    {
+      "丙": "P",
+      "丁": "U"
+    }
+  ],
+  "sha256": {
+    "protocol.md": "023c7b25e48b2616bb514681d397bb1223640f146b98d1535afc9e59e9f3e540",
+    "tasks.txt": "4e63ece94d28fdf4be7bddf149dea637dbf6065f8900e792983e8e2681f27ac8",
+    "P.txt": "92e35b77b27b9e58b841b879c40a2e9ccfb769b3f32f170f3f584a392a4f5ae7",
+    "U.txt": "01137489b6b829ecf58f5f602de6dce3fc996fdddb5d10d9f15013a73e53464d",
+    "P.note.txt": "72a0ea1d4d99873507db1dffccf0f93a92cd733d13ce32a149116563cbd49bb5",
+    "U.note.txt": "adede72464cb8569add34bc5754b87574525340859e33c01b6c8efa7ca73a875",
+    "pack.txt": "0d04d6baf0eb621e1ac4bc403625060880c34fc986476e7d9bf4d0889f95f468"
+  }
+}

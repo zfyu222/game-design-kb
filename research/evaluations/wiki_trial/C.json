@@ -1,0 +1,42 @@
+{
+ "code": 0,
+ "model": "gemini-4-hydrogen",
+ "effort": "medium",
+ "reverse": false,
+ "extra": false,
+ "seconds": 382.4,
+ "prompt": "4ebd46398ca8d3cce5ced8fdbd3167ad43d793c4ee0fd875577fe19b9d3b96ed",
+ "tools": [
+  {
+   "name": "read_file",
+   "ok": true,
+   "path": "AGENTS.md",
+   "sha256": "c3543721d478bf5c28b10af6d92d1b2b2f9c0df3dff0427e719d5aa137fed316"
+  },
+  {
+   "name": "read_file",
+   "ok": true,
+   "path": "knowledge_base/design/README.md",
+   "sha256": "079fced0f9bf0f9622685dd414713366cab77ca0bfd2b952ba5ad2694348ce75"
+  },
+  {
+   "name": "read_file",
+   "ok": true,
+   "path": "knowledge_base/design/common/core.md",
+   "sha256": "1a775548858cfab82dceb90dc6bc023d1690ecafd08b2ae99ec46ced305e6ac8"
+  }
+ ],
+ "usage": {
+  "input_tokens": 29996,
+  "output_tokens": 13698,
+  "cache_read_tokens": 11898,
+  "total_tokens": 43694
+ },
+ "lengths": {
+  "药铺": 362,
+  "夜渡": 123,
+  "茶棚": 359,
+  "山寨": 382
+ },
+ "response": "b245cb0d404eb11b0a08dd322bd8587b4fa8c1908c91ad85ebb4411f9275e909"
+}

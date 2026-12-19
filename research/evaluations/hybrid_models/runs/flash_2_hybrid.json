@@ -1,0 +1,38 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 2,
+  "task_name": "换座",
+  "task_type": "评审",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 13.16,
+      "usage": {
+        "input_tokens": 6372,
+        "output_tokens": 872,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 14.61,
+      "usage": {
+        "input_tokens": 6352,
+        "output_tokens": 1089,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "定为“按人绑定，不按排位”。设计稿的“第三排”指点击瞬间该排的小林，记录其患者编号；选药期间名单继续实时排序，选中高亮随人移动。确认框写明“小林＋药名”，确认只作用于小林，第三排已换成小周也不影响。若确认前小林状态变化、已不需此药，则拦截并提示重选，不得转给当前第三排。\n\n验收：①选第三排小林后小林被包扎升至第一排、第三排变周，确认只包扎小林，小周不变；②小林确认前失格则无法确认且无人用药；③不刷新仍实时排序、高亮跟人；④第三排为小周时点选，只作用于小周。",
+  "draft_chars": 228,
+  "draft_sha256": "6beb56f3df01e784a5985120f711f9c55b01e2e0ccbb370dc6f8b53efe38b6a3",
+  "total_seconds": 27.77
+}

@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>回雁镇 · 擂台前一晚</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 30% 15%,#204146,#0f252b 68%);color:#fbefd2;min-height:100vh;font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:1460px;margin:auto;padding:clamp(15px,3vw,46px)}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2{margin:0;font:700 clamp(28px,3vw,42px)/1.3 SimSun,serif;letter-spacing:.05em}h2{font-size:26px}
+h1 i{margin-right:15px;display:inline-block;vertical-align:middle;background:#a6452e;color:#ffe8c6;font:700 18px SimSun,serif;padding:7px 5px;border:1px solid #d99162;box-shadow:inset 0 0 0 2px #a6452e,inset 0 0 0 3px #e2ab77}
+button,select{cursor:pointer;font:inherit;color:inherit;border:1px solid #78948d;border-radius:6px;background:#18383b;padding:8px 14px}
+button:disabled{opacity:.44;cursor:default}button:focus-visible,button:hover:not(:disabled),select:focus-visible{outline:2px solid #f6b96d;outline-offset:2px}
+small,a,summary,footer{color:#b2cfbf;font-size:14px}summary{cursor:pointer}#intro{margin:16px 0 22px;color:#d6e0cf}
+.grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(340px,1fr);gap:18px;align-items:start}
+#map{position:relative;aspect-ratio:820/560;overflow:hidden;border-radius:10px;border:1px solid #63827d;background:#254044}
+#map svg{width:100%;height:100%;position:absolute;inset:0}
+.pin{position:absolute;transform:translate(-50%,-50%);min-width:15%;padding:4px 12px;background:#10252aeF;border:1px solid #d2b681;box-shadow:0 5px 10px #09141c70;line-height:1.4}
+.pin b{display:block;color:#ffdda1;font-family:SimSun,serif;font-size:19px}.pin span{display:block;font-size:14px}
+.pin[aria-current=true]{background:#9c442c;border-color:#ffd69d}.pin.done{border-color:#83bcaf}.pin.done b{color:#b5e4cd}
+nav{margin-top:16px}nav div{display:flex;gap:8px}.end{background:#efc680;color:#292921;border-color:#efc680;font-weight:bold}
+article{border-radius:9px;background:#f5eedc;color:#243936;padding:clamp(21px,2vw,32px);box-shadow:0 10px 35px #071b2530;border-top:4px solid #c46b3e;min-height:330px}
+article small{color:#83522a;font-weight:bold}article h2{margin:8px 0 14px}p{margin:10px 0}
+#dialog{font-size:17px;white-space:pre-line;line-height:1.88}
+#choices{display:grid;gap:10px;margin-top:20px}#choices button{display:flex;align-items:baseline;gap:12px;text-align:left;background:#fffaf0;border-color:#b4b4a0}
+#choices button:hover,#choices button:focus-visible{background:#1c4945;color:#fff6d8}
+#choices em{font-style:normal;color:#a64b28}#choices button:hover em,#choices button:focus-visible em{color:#ffd891}
+aside{margin-top:20px;border-top:1px solid #506d6a;padding:13px 0}aside details{margin-top:8px}
+#log p,#links p{margin:8px 0 18px;color:#d4e6da;max-width:970px}footer{margin-top:18px}#state{font-size:14px}#trail{background:#eff0d9;padding:8px 10px;color:#18383b;flex:1;min-width:110px;border:1px solid #849e90;border-radius:4px;font:inherit}#notice{color:#ffd896}
+@media(max-width:960px){main{max-width:770px}.grid{display:block}article{margin-top:16px;min-height:0}}
+@media(max-width:540px){#intro{font-size:14px;margin:10px 0}.pin{padding:3px 6px;min-width:20%}.pin b{font-size:15px}.pin span{font-size:12px}nav{gap:6px}nav button,select{font-size:14px;padding:7px 9px}h1 i{display:none}article{padding:17px}#dialog{font-size:16px}header{gap:6px}#state{font-size:13px}}
+</style>
+<main><header><h1><i>武</i>回雁镇</h1><div class="row"><small>擂台前一晚</small><select id="edition" aria-label="切换故事"></select></div></header>
+<p id="intro">明早，沈师傅和刀客陆昭要在镇上比武。陆昭说要替爹讨个公道。可当年到底出了什么事，沈师傅一直不肯说。</p>
+<div class="grid"><div><div id="map"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" fill="none">
+<defs>
+<linearGradient id="air" x2="0" y2="1"><stop stop-color="#142d40"/><stop offset=".28" stop-color="#779c98"/><stop offset="1" stop-color="#172f3a"/></linearGradient>
+<linearGradient id="land" x2=".2" y2="1"><stop stop-color="#355853"/><stop offset="1" stop-color="#152f31"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#386866"/><stop offset="1" stop-color="#112938"/></linearGradient>
+<linearGradient id="tiles" x2=".1" y2=".9"><stop stop-color="#112735"/><stop offset="1" stop-color="#365159"/></linearGradient>
+<radialGradient id="lit"><stop stop-color="#ffa447" stop-opacity=".68"/><stop offset="1" stop-color="#f5892b" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#f8edb9" stop-opacity=".55"/><stop offset="1" stop-color="#f7ecc7" stop-opacity="0"/></radialGradient>
+<g id="pine"><path fill="currentColor" d="M-2 0v-19l-24 1 17-19-10 1 13-20-8 3L0-86l12 31-7-2 13 20-10-1 17 19-23-1V0z"/></g>
+<g id="grove"><use href="#pine" transform="translate(-14 0) scale(.64)"/><use href="#pine"/><use href="#pine" transform="translate(19 6) scale(.8)"/></g>
+<g id="lamp"><circle r="26" fill="url(#lit)"/><path d="M0 -16V15" stroke="#db7a38" stroke-width="1.6"/><rect x="-4" y="-7" width="8" height="14" rx="3" fill="#ef6d34"/><rect x="-2" y="-5" width="4" height="10" rx="2" fill="#ffd480"/></g>
+<g id="roof">
+<path fill="url(#tiles)" stroke="#091f28" stroke-width="2" d="M-72 -9Q-53 1 -36 -31H36Q53 1 72 -9L59 0Q0 9 -59 0Z"/>
+<path d="M-46-37l8 5h76l8-5M-71-9Q-48 2 0-1Q52 2 71-9" stroke="#8ba39a" stroke-width="2"/>
+<path d="M-34-28l-13 24m20-24-10 24m17-24-8 25m16-25-5 26m13-26-1 26m10-26 2 26m7-26 6 26m2-26 9 25m-1-25 11 24" stroke="#627677" stroke-width="1"/>
+</g>
+<g id="hall">
+<ellipse cy="1" rx="74" ry="12" fill="#0f2028" opacity=".6"/>
+<path d="M-54 0v-47H54V0" fill="#723e32" stroke="#18262c" stroke-width="4"/>
+<path d="M-42-34h28v24h-28zm56 0h28v24H14z" fill="#ffc16b"/>
+<path d="M-35-34v24m7-24v24m7-24v24m42-24v24m7-24v24m7-24v24m-76-12h27m28 0h27M-8-38V1H9v-39" stroke="#4b3430" stroke-width="2.8" fill="#241e25"/>
+<path d="M-59 0H59M-64 5H64" stroke="#8c8270" stroke-width="4"/>
+<use href="#roof" y="-41"/><use href="#lamp" x="-52" y="-27"/><use href="#lamp" x="52" y="-27"/>
+</g>
+<g id="tower">
+<use href="#hall" transform="translate(0 -51) scale(.72)"/><use href="#hall"/>
+</g>
+<g id="flag"><path d="M0 0v-60" stroke="#b99a73" stroke-width="3"/><path d="M0-56q16 7 32-1l-8 11 8 7q-20 5-32-1z" fill="#aa4634"/><circle cx="12" cy="-47" r="4" fill="#ecbd75"/></g>
+<g id="water" stroke="#a6c8b7" opacity=".37" stroke-linecap="round"><path d="M0 0h27m12 0h8M22 8h36m9-4h17M4 12h8"/></g>
+</defs>
+<path fill="url(#air)" d="M0 0h820v560H0z"/>
+<circle cx="391" cy="61" r="115" fill="url(#light)"/><circle cx="391" cy="61" r="31" fill="#f7eac5"/>
+<path stroke="#d0ddd0" opacity=".54" d="M268 65h106m27 14h102M28 41h100m578 32h106"/>
+<path fill="#45656c" d="M0 130 88 47l24 6 26-18 105 88L319 51l17 10 11-5 72 67L540 30l15 13 18-10 131 96L820 61v208H0Z"/>
+<path fill="#284855" d="m0 21 53 33 21 36 35-22 100 64 47-28 100 28 36-29 38-4 52-40 105 77 75-33 55-69 17 8 40-42h46v244H0Z"/>
+<path fill="#19353c" d="m0 80 178 60 108-11 79 46 79-39 131-12 66 17 91-50 88 26v162H0z"/>
+<path fill="url(#lake)" d="M0 249H820V560H0z"/>
+<path fill="url(#land)" stroke="#728579" stroke-width="3" d="M-5 163Q146 95 326 159T581 145Q710 108 833 146V413Q794 462 693 431T468 450Q363 477 305 433T163 401T-5 373Z"/>
+<g color="#112e32">
+<use href="#grove" x="95" y="163"/><use href="#grove" x="34" y="143"/><use href="#grove" x="307" y="157"/><use href="#grove" x="493" y="168"/><use href="#grove" x="668" y="163"/><use href="#grove" x="771" y="133"/>
+</g>
+<path stroke="#b59d74" stroke-opacity=".48" stroke-width="9" d="M87 299Q141 230 220 167Q358 177 416 238L577 163Q684 198 694 291L560 342L557 427M417 238L340 342L129 321M354 339Q464 397 560 342M416 238L559 342" stroke-linejoin="round"/>
+<g color="#1b3936"><use href="#grove" x="41" y="246"/><use href="#grove" x="221" y="338"/><use href="#grove" x="608" y="310"/><use href="#grove" x="774" y="332"/><use href="#grove" x="36" y="387"/><use href="#grove" x="461" y="429"/></g>
+<g stroke="#433b35" stroke-width="23"><path d="M535 410v76h125"/></g>
+<path stroke="#9b8066" stroke-width="19" stroke-dasharray="6 2" d="M535 410v76h125"/>
+<use href="#tower" transform="translate(223 140) scale(.93)"/><use href="#flag" x="150" y="139"/>
+<use href="#tower" transform="translate(569 140) scale(.9)"/>
+<use href="#hall" x="114" y="282"/><use href="#hall" x="692" y="283"/>
+<use href="#hall" transform="translate(347 321) scale(1.18)"/><use href="#flag" x="259" y="325"/>
+<use href="#hall" transform="translate(551 419) scale(.74)"/>
+<g fill="#102935"><path d="M106 460q57 9 124-4l-15 18h-93z"/><path d="M138 463q2-31 21-31h34q16 2 16 31z"/></g>
+<path d="M151 462q2-29 12-30m16 0q-10 8-10 30m26-29q-9 6-9 27" stroke="#687269" stroke-width="3"/>
+<use href="#lamp" x="124" y="453"/>
+<g><use href="#water" x="42" y="430"/><use href="#water" x="142" y="495"/><use href="#water" x="304" y="467"/><use href="#water" x="420" y="524"/><use href="#water" x="622" y="509"/><use href="#water" x="715" y="457"/></g>
+<g color="#0e242c"><use href="#grove" transform="translate(14 589) scale(2.2)"/><use href="#grove" transform="translate(802 562) scale(1.8)"/></g>
+</svg></div>
+<nav><div><button id="undo">退一步</button><button id="reset">重来</button></div><span id="state"></span><button class="end" id="sleep">歇到天亮</button></nav></div>
+<article aria-live="polite"><small id="place"></small><h2 id="heading"></h2><div id="dialog"></div><div id="choices"></div></article></div>
+<aside><details><summary>回想今晚做过的事</summary><div id="log"></div></details>
+<details id="debug"><summary>复盘　·　这一手让别处多了什么、少了什么？含剧透</summary><div id="links"></div><label for="trail">路线　·　复制留用，或粘贴另一条路线替换该卷进度</label><div class="row"><input id="trail" maxlength="30" autocomplete="off"><button id="go">按此路线走</button></div><small id="notice" role="status"></small></details></aside>
+<footer><span>点地点交谈，按数字选动作，Esc 收起对话。四个故事分别保留进度，刷新清空。</span><a id="compare" href="retry.html">试试两处改稿</a><a href="README.md">查看对照结果</a></footer></main>
+<script>
+const books={"兰原": {"people": {"A": ["明早的擂台", "明早的擂，我站上去。当年的事，一个字也不说。"], "B": ["讨个公道", "我爹死在回雁渡，有人却说是失足。明早擂台上，他得当着全镇认下那一掌。"], "C": ["新刀旧刃", "陆昭订的新刀打好了，火候没得挑。别的别问，手艺人只认炭火，不翻旧账。"], "D": ["柜底的脉案", "陆昭今晚来抓安神药，我给了。十年前的事？那么旧的东西，谁还记得。"], "E": ["今晚的戏", "诸位！《回雁血》今晚加唱一场——沈师傅一掌，陆大侠坠河！明早还有真擂台哩！"], "F": ["渡口旧包", "夜潮急，船不渡人。十年前那晚？我只撑船，不管岸上事。"]}, "options": {"A1": [[], "问沈师傅明早打算怎么打", "他慢慢缠紧护腕：我只站着，不还手，让他出够这口气。"], "A2": [["D1", "!B3"], "把老秦的旧脉案摊在沈师傅面前", "他盯着“心脉已损”四个字，闭了眼：当年答应师兄瞒着孩子。天亮，我当众说开。"], "B1": [[], "问陆昭想要什么样的公道", "他把刀往桌上一横：让沈师傅当众认下那一掌，把我爹的旧剑还我。"], "B2": [["A1"], "把沈师傅不还手的话告诉陆昭", "他愣了半晌，收刀入鞘：打一个不还手的人，算什么报仇。天亮我走。"], "B3": [["D1"], "把老秦的旧脉案拿给陆昭", "他看完，指节攥得发白：药力冲心……原来爹不是他打死的。他提刀往药铺去了。"], "B4": [["F1", "!E3"], "把陆怀山的油纸信交给陆昭", "他读完把刀轻轻放回桌上：爹让我别学他硬撑。天亮我去取回爹的旧剑，不上台了。"], "C1": [[], "催唐姐把新刀开刃备好", "她揭开红布，刀光映亮半间铺子：好钢，开过三遍刃。"], "C2": [["D1", "!B3"], "把老秦的脉案给唐姐看，问那柄旧刀", "她盯着纸上的字，忽然蹲下：那年我磨薄了刃……她掏出半截断刃交给你，说要当众认下。"], "C3": [["A1"], "把沈师傅不还手的事告诉唐姐", "她听完，把新刀尖往砧上一磕，磨成钝口：不还手的架，用不着开刃。"], "D1": [[], "问老秦要十年前陆怀山的脉案", "他从柜底抽出泛黄的脉案：心脉已损，忌怒忌力；药力冲心，不是那一掌。他把脉案推到你手边。"], "D2": [[], "劝老秦连夜去渡口避一避", "老秦把药柜一锁，揣上小包摸黑往渡口去了，连药幌都没收。"], "E1": [[], "搁下一串铜钱，让她照旧唱", "醒木一拍，满堂喝骂：一掌夺命，天理难容！小满收钱时，指尖发凉。"], "E2": [["C2"], "把唐姐给的半截断刃摆到小满面前", "小满摸着崩口，脸白了：那晚我在岸上，看见沈师傅跳河捞人……那一掌是我编的。她答应天亮改口。"], "E3": [["F1", "!B4"], "把陆怀山的油纸信交给小满，请她天亮当台念", "小满把信纸按在醒木下，眼圈红了：这比我一辈子编的词都真。天亮我念。"], "F1": [[], "帮阿秀收好船篙，问那晚她捞起了谁", "她望着河面：沈师傅是我从水里拖上来的，指甲都翻了两只。舱里还压着陆大爷留给他儿子的一封油纸信。她把信递给你。"], "F2": [["B2"], "请阿秀连夜撑船，送陆昭过河", "阿秀解开缆绳，橹声一响，渡口的灯就远了。"]}, "ends": [[["A2"], "天亮了，沈师傅在台上把瞒了十年的旧事认下：心疾、那剂药，还有对师兄的承诺；擂台就此散了。"], [["B2"], "陆昭到底没上擂台，背着包袱去了渡口，连头也没回。"], [["B3"], "陆昭没上擂台，攥着旧脉案拍响了药铺的门，要老秦给个说法。"], [["B4"], "陆昭没上擂台，把刀留在客栈，去取回父亲的旧剑。"], [["E3"], "小满抢在开台前念了陆怀山的遗信，满场鸦雀无声，擂台上的杀气散了。"], [["D2"], "老秦锁了药铺，趁黑从渡口走了，镇上再没人坐堂。"], [["!B2", "!B3", "!B4", "!A2", "!E2", "!E3", "C3"], "陆昭的钝刀劈在沈师傅肩头，只压出一道红印；他没再挥第二刀，台下窃窃私语。"], [["!B2", "!B3", "!B4", "!A2", "!E2", "!E3", "!C3"], "陆昭一刀劈在沈师傅肩头，血透重衣；沈师傅垂着手，始终没还一招，台下鸦雀无声。"], [["C2"], "唐姐捧着那截崩口断刃上了台，当众认下当年是自己磨薄了刃。"], [["E2"], "小满跟着当众认了：那出《一掌夺命》是她编的，满场嘘声四起，擂台就此散了。"]]}, "兰改": {"people": {"A": ["明早的擂台", "明早的擂，我站上去。当年的事，一个字也不说。"], "B": ["讨个公道", "我爹死在回雁渡，有人却说是失足。明早擂台上，他得当着全镇认下那一掌。"], "C": ["新刀旧刃", "陆昭订的新刀打好了，火候没得挑。别的别问，手艺人只认炭火，不翻旧账。"], "D": ["柜底的脉案", "陆昭今晚来抓安神药，我给了。十年前的事？那么旧的东西，谁还记得。"], "E": ["今晚的戏", "诸位！《回雁血》今晚加唱一场——沈师傅一掌，陆大侠坠河！明早还有真擂台哩！"], "F": ["渡口旧包", "夜潮急，船不渡人。十年前那晚？我只撑船，不管岸上事。"]}, "options": {"A1": [[], "问沈师傅明早打算怎么打", "他慢慢缠紧护腕：我只站着，不还手，让他出够这口气。"], "A2": [["D1", "!B3"], "把老秦的旧脉案摊在沈师傅面前", "他盯着“心脉已损”四个字，闭了眼：当年答应师兄瞒着孩子。天亮，我当众说开。"], "B1": [[], "问陆昭想要什么样的公道", "他把刀往桌上一横：让沈师傅当众认下那一掌，把我爹的旧剑还我。"], "B2": [["A1"], "把沈师傅不还手的话告诉陆昭", "他愣了半晌，收刀入鞘：打一个不还手的人，算什么报仇。天亮我走。"], "B3": [["D1"], "把老秦的旧脉案拿给陆昭", "他看完，指节攥得发白：药力冲心……原来爹不是他打死的。他提刀往药铺去了。"], "B4": [["F1", "!E3"], "把陆怀山的油纸信交给陆昭", "他读完把刀轻轻放回桌上：爹让我别学他硬撑。天亮我去取回爹的旧剑，不上台了。"], "C1": [[], "催唐姐把新刀开刃备好", "她揭开红布，刀光映亮半间铺子：好钢，开过三遍刃。"], "C2": [["D1", "!B3"], "把老秦的脉案给唐姐看，问那柄旧刀", "她盯着纸上的字，忽然蹲下：那年我磨薄了刃……她掏出半截断刃交给你，说要当众认下。"], "C3": [["A1"], "把沈师傅不还手的事告诉唐姐", "她听完，把新刀尖往砧上一磕，磨成钝口：不还手的架，用不着开刃。"], "D1": [[], "问老秦要十年前陆怀山的脉案", "他从柜底抽出泛黄的脉案：心脉已损，忌怒忌力；药力冲心，不是那一掌。他把脉案推到你手边。"], "D2": [[], "劝老秦连夜去渡口避一避", "老秦把药柜一锁，揣上小包摸黑往渡口去了，连药幌都没收。"], "E1": [[], "搁下一串铜钱，让她照旧唱", "醒木一拍，满堂喝骂：一掌夺命，天理难容！小满收钱时，指尖发凉。"], "E2": [["C2"], "把唐姐给的半截断刃摆到小满面前", "小满摸着崩口，脸白了：那晚我在岸上，看见沈师傅跳河捞人……那一掌是我编的。她答应天亮改口。"], "E3": [["F1", "!B4"], "把陆怀山的油纸信交给小满，请她天亮当台念", "小满把信纸按在醒木下，眼圈红了：这比我一辈子编的词都真。天亮我念。"], "F1": [[], "帮阿秀收好船篙，问那晚她捞起了谁", "她望着河面：沈师傅是我从水里拖上来的，指甲都翻了两只。舱里还压着陆大爷留给他儿子的一封油纸信。她把信递给你。"], "F2": [["B2"], "请阿秀连夜撑船，送陆昭过河", "阿秀解开缆绳，橹声一响，渡口的灯就远了。"]}, "ends": [[["A2"], "天亮了，沈师傅在台上把瞒了十年的旧事认下：心疾、那剂药，还有对师兄的承诺；擂台就此散了。"], [["B2"], "陆昭到底没上擂台，背着包袱去了渡口，连头也没回。"], [["B3"], "陆昭没上擂台，攥着旧脉案拍响了药铺的门，要老秦给个说法。"], [["B4"], "陆昭没上擂台，把刀留在客栈，去取回父亲的旧剑。"], [["E3"], "小满抢在开台前念了陆怀山的遗信，满场鸦雀无声，擂台上的杀气散了。"], [["D2"], "老秦锁了药铺，趁黑从渡口走了，镇上再没人坐堂。"], [["!B2", "!B3", "!B4", "!A2", "!E2", "!E3", "C3"], "陆昭的钝刀劈在沈师傅肩头，只压出一道红印；他没再挥第二刀，台下窃窃私语。"], [["!B2", "!B3", "!B4", "!A2", "!E2", "!E3", "!C3"], "陆昭一刀劈在沈师傅肩头，血透重衣；沈师傅垂着手，始终没还一招，台下鸦雀无声。"], [["C2"], "唐姐捧着那截崩口断刃上了台，当众认下当年是自己磨薄了刃。"], [["E2"], "小满跟着当众认了：那出《一掌夺命》是她编的，满场嘘声四起，擂台就此散了。"]], "inquiry": "B1"}, "梅原": {"people": {"A": ["不肯说的旧事", "来了？坐，茶粗。明早武馆门口那场比试，你要看便看；十二年前的事，别问。"], "B": ["替爹讨公道", "客官也是来看热闹的？明早辰时，我要当着全镇的面问沈师傅一句：我爹那晚是怎么没的。"], "C": ["刀柄里的东西", "打刀还是修犁？……陆昭那把刀搁我这儿了，刀柄松得厉害，我还没敢拆。"], "D": ["药铺的旧账", "抓药，还是打听旧事？镇上风大，十二年前的灰又吹起来了，我这把老骨头经不起呛。"], "E": ["明早唱哪出", "听书么？《渡口血》我唱了八百遍，明早比武前还得再唱一回。你来得巧，替我琢磨琢磨。"], "F": ["渡口那晚", "过河两文。今儿不撑了，船绳朽了，明早再说。……你是来打听十二年前那晚的事吧？"]}, "options": {"A1": [[], "劝他明早别还手", "他盯着茶碗半晌，哑声道：“我欠师兄的。明早，我不还手。”"], "A2": [["C1"], "把借据拿给他看", "他指节捏得发白：“他原是想还的……明早，我自己把话说开。”"], "A3": [["B3"], "告诉他：陆昭已看过借据", "他闭了闭眼，提灯就往外走：“我去客栈找他。”"], "B1": [[], "陪他磨刀，说明早全镇都看着", "他屈指弹了弹刀口：“那明早就请全镇看个明白。”"], "B2": [[], "劝他明早只问一句，别拔刀", "他把刀推到一边：“成。我只问一句，问完就走。”"], "B3": [["C1"], "把借据拍在桌上", "他盯着亲爹的字迹，酒碗从手里滑下去，摔得粉碎。"], "B4": [["D1", "F1"], "把药铺旧账和渡口那晚讲给他听", "他哑了半晌，声音发颤：“我爹拿银子……是给我娘买药？”"], "C1": [[], "请她把刀柄撬开看看", "刀柄里塞着张油纸，是陆怀远的字：“借修堤银三十两抓药，开春必还。”唐姐把纸推给你：“你拿主意，我当没看过。”"], "C2": [[], "劝她原样封回去，只磨刀", "她抹上鱼胶，松口气：“也是，有些东西拆开了，就装不回去。”"], "D1": [[], "翻开柜上的旧账簿", "发黄的一页写着：“陆怀远，老参一支，三十两。”老秦叹气：“那银子封签都没拆，我收了，就没敢再吭声。”"], "D2": [[], "劝他把这页撕了，烂在肚里", "他抖着手撕了纸，声音发虚：“也好，也好……”"], "E1": [[], "让她明早照旧唱《渡口血》", "她醒木一拍，起了调：“沈家师弟黑心肠，渡口浪里吞义兄——”满堂看客齐声叫好。"], "E2": [[], "劝她明早歇锣，别唱这出", "她合上扇子，撇撇嘴：“不唱就不唱，省得我唱得舌头起茧。”"], "E3": [["D1", "F1"], "把药铺旧账和阿秀说的讲给她听", "她咬着笔杆，眼睛发亮：“三十两老参，十二年黑锅——好戏！明早我换新词，就唱《三十两》。”"], "F1": [[], "听她讲那晚的事，答应不往外说", "她说那晚陆怀远怀里揣着药包，脚下一滑落了水，沈师傅跟着就跳下去，是她娘用竹篙把人捞上来的。“别往外说，我娘的名声经不起嚼。”"], "F2": [[], "劝她明早守着渡口，别去武馆", "她嗯了一声，把缆绳往桩上又绕一圈：“我本来也不想去瞧那场热闹。”"]}, "ends": [[["E1"], "戏台上，小满照旧唱《渡口血》，“黑心肠”三个字满街人跟着哼，沈师傅的名声又被唾沫淹了一回。"], [["E3"], "小满换了新词，把三十两老参唱得满场哗然；老秦的铺板天没亮就上了闩，阿秀在人群外冷冷瞥了你一眼。"], [["A2"], "沈师傅没摆架势，先当众把十二年前的事一句一句说了：银是师兄拿去买参的，人是他没拉住；他不辩，是怕陆昭娘俩抬不起头。"], [["A1", "!B2", "!B3", "!B4"], "陆昭什么也听不进，拔刀就砍；沈师傅果然没还手，左肩挨了一刀，血透了青衫，众人忙把两人拉开。"], [["!A1", "!B2", "!B3", "!B4"], "陆昭什么也听不进，拔刀就砍；沈师傅只拆三招，便震飞了他的刀，陆昭攥着发麻的手腕，脸白得像纸。"], [["B2"], "辰时，陆昭果然没拔刀，只当众问了一句：“沈师傅，你认不认？”问完，背起刀走了。"], [["B3"], "陆昭捏着借据在客栈坐了半宿，刀没出鞘；武馆门前的青石场，他到底没去。"], [["A3"], "天没亮沈师傅提灯去了客栈，两人说到日头红；陆昭送他出门时，深深作了个揖。"], [["B4"], "陆昭听完，把刀轻轻搁在武馆门槛上，跪下给沈师傅磕了个响头；沈师傅别过脸抹了把眼睛，渡口那边阿秀一整天没跟人说笑。"], [[], "日头升过戏台，河雾散尽了；你背起包袱出镇，身后的事自有回音。"]]}, "梅改": {"people": {"A": ["不肯说的旧事", "来了？坐，茶粗。明早武馆门口那场比试，你要看便看；十二年前的事，别问。"], "B": ["替爹讨公道", "客官也是来看热闹的？明早辰时，我要当着全镇的面问沈师傅一句：我爹那晚是怎么没的。"], "C": ["刀柄里的东西", "打刀还是修犁？……陆昭那把刀搁我这儿了，刀柄松得厉害，我还没敢拆。"], "D": ["药铺的旧账", "抓药，还是打听旧事？镇上风大，十二年前的灰又吹起来了，我这把老骨头经不起呛。"], "E": ["明早唱哪出", "听书么？《渡口血》我唱了八百遍，明早比武前还得再唱一回。你来得巧，替我琢磨琢磨。"], "F": ["渡口那晚", "过河两文。今儿不撑了，船绳朽了，明早再说。……你是来打听十二年前那晚的事吧？"]}, "options": {"A1": [[], "劝他明早别还手", "他盯着茶碗半晌，哑声道：“我欠师兄的。明早，我不还手。”"], "A2": [["C1"], "把借据拿给他看", "他指节捏得发白：“他原是想还的……明早，我自己把话说开。”"], "A3": [["B3"], "告诉他陆昭看过借据了，劝他今晚去客栈谈谈", "他闭了闭眼，提灯就往外走：“我去客栈找他。”"], "B1": [[], "陪他磨刀，说明早全镇都看着", "他屈指弹了弹刀口：“那明早就请全镇看个明白。”"], "B2": [[], "劝他明早只问一句，别拔刀", "他把刀推到一边：“成。我只问一句，问完就走。”"], "B3": [["C1"], "把借据拍在桌上", "他盯着亲爹的字迹，酒碗从手里滑下去，摔得粉碎。"], "B4": [["D1", "F1"], "把药铺旧账和渡口那晚讲给他听", "他哑了半晌，声音发颤：“我爹拿银子……是给我娘买药？”"], "C1": [[], "请她把刀柄撬开看看", "刀柄里塞着张油纸，是陆怀远的字：“借修堤银三十两抓药，开春必还。”唐姐把纸推给你：“你拿主意，我当没看过。”"], "C2": [[], "劝她原样封回去，只磨刀", "她抹上鱼胶，松口气：“也是，有些东西拆开了，就装不回去。”"], "D1": [[], "翻开柜上的旧账簿", "发黄的一页写着：“陆怀远，老参一支，三十两。”老秦叹气：“那银子封签都没拆，我收了，就没敢再吭声。”"], "D2": [[], "劝他把这页撕了，烂在肚里", "他抖着手撕了纸，声音发虚：“也好，也好……”"], "E1": [[], "让她明早照旧唱《渡口血》", "她醒木一拍，起了调：“沈家师弟黑心肠，渡口浪里吞义兄——”满堂看客齐声叫好。"], "E2": [[], "劝她明早歇锣，别唱这出", "她合上扇子，撇撇嘴：“不唱就不唱，省得我唱得舌头起茧。”"], "E3": [["D1", "F1"], "把药铺旧账和阿秀说的讲给她听", "她咬着笔杆，眼睛发亮：“三十两老参，十二年黑锅——好戏！明早我换新词，就唱《三十两》。”"], "F1": [[], "听她讲那晚的事，答应不往外说", "她说那晚陆怀远怀里揣着药包，脚下一滑落了水，沈师傅跟着就跳下去，是她娘用竹篙把人捞上来的。“别往外说，我娘的名声经不起嚼。”"], "F2": [[], "劝她明早守着渡口，别去武馆", "她嗯了一声，把缆绳往桩上又绕一圈：“我本来也不想去瞧那场热闹。”"]}, "ends": [[["E1"], "戏台上，小满照旧唱《渡口血》，“黑心肠”三个字满街人跟着哼，沈师傅的名声又被唾沫淹了一回。"], [["E3"], "小满换了新词，把三十两老参唱得满场哗然；老秦的铺板天没亮就上了闩，阿秀在人群外冷冷瞥了你一眼。"], [["A2"], "沈师傅没摆架势，先当众把十二年前的事一句一句说了：银是师兄拿去买参的，人是他没拉住；他不辩，是怕陆昭娘俩抬不起头。"], [["A1", "!B2", "!B3", "!B4"], "陆昭什么也听不进，拔刀就砍；沈师傅果然没还手，左肩挨了一刀，血透了青衫，众人忙把两人拉开。"], [["!A1", "!B2", "!B3", "!B4"], "陆昭什么也听不进，拔刀就砍；沈师傅只拆三招，便震飞了他的刀，陆昭攥着发麻的手腕，脸白得像纸。"], [["B2"], "辰时，陆昭果然没拔刀，只当众问了一句：“沈师傅，你认不认？”问完，背起刀走了。"], [["B3"], "陆昭捏着借据在客栈坐了半宿，刀没出鞘；武馆门前的青石场，他到底没去。"], [["A3"], "天没亮沈师傅提灯去了客栈，两人说到日头红；陆昭送他出门时，深深作了个揖。"], [["B4"], "陆昭听完，把刀轻轻搁在武馆门槛上，跪下给沈师傅磕了个响头；沈师傅别过脸抹了把眼睛，渡口那边阿秀一整天没跟人说笑。"], [[], "日头升过戏台，河雾散尽了；你背起包袱出镇，身后的事自有回音。"]]}};
+const cast={A:['武馆','沈师傅',27,30],B:['客栈','陆昭',70,30],C:['铁铺','唐姐',14,56],D:['药铺','老秦',84,56],E:['戏台','小满',42,64],F:['渡口','阿秀',68,80]};
+const $=q=>document.querySelector(q);
+function el(parent,tag,text){const node=document.createElement(tag);node.textContent=text;parent.append(node);return node}
+const slot=()=>({steps:[],person:'',morning:false});
+const demo=Object.hasOwn(books,'兰改');
+if(demo){
+ document.title='回雁镇 · 原稿与改稿';
+ $('#intro').textContent='在右上角切换原稿和改稿。兰卷，你问过陆昭想讨什么公道，刚拿到他爹留下的信。梅卷，陆昭看完借据摔了碗，你来找沈师傅。点「重来」可从头玩。';
+ $('#compare').href='play.html';$('#compare').textContent='回到四卷试玩';
+}
+const sessions={},select=$('#edition'),pins={};
+for(const name of Object.keys(books)){
+ sessions[name]=demo?(name.startsWith('兰')?{steps:['B1','F1'],person:'B',morning:false}:{steps:['F1','D1','E2','C1','B3'],person:'A',morning:false}):slot();
+ el(select,'option',demo?name[0]+'卷 · '+name[1]+'稿':name+'卷').value=name;
+}
+const [requested,...route]=decodeURIComponent(location.hash.slice(1)).split('/');
+if(Object.hasOwn(books,requested))select.value=requested;
+for(const [id,[loc,who,x,y]] of Object.entries(cast)){
+ const b=el($('#map'),'button','');b.className='pin';pins[id]=b;
+ b.style.left=x+'%';b.style.top=y+'%';el(b,'b',loc);el(b,'span',who);
+ b.onclick=()=>{current().person=id;render();if(innerWidth<800)$('article').scrollIntoView({block:'nearest'})}
+}
+const current=()=>sessions[select.value];
+const fits=(condition,steps)=>condition.every(k=>k.startsWith('!')?!steps.includes(k.slice(1)):steps.includes(k));
+function committed(book,list){
+ return list.filter(k=>k!==book.inquiry)
+}
+function available(book,list){
+ return Object.keys(book.options).filter(k=>!list.includes(k)&&!committed(book,list).some(x=>x[0]===k[0])&&fits(book.options[k][0],list));
+}
+function dawn(book,list){return book.ends.filter(row=>fits(row[0],list)).map(row=>row[1])}
+function render(){
+ const book=books[select.value],s=current(),ids=s.steps,p=s.person,choices=$('#choices');
+ const log=$('#log'),links=$('#links'),taken=committed(book,ids);
+ const volume=select.selectedOptions[0].textContent;
+ choices.replaceChildren();log.replaceChildren();links.replaceChildren();
+ $('#trail').value=[select.value,...ids].join(' ');$('#notice').textContent='';
+ if(!ids.length){el(log,'p','你刚到镇上。');el(links,'p','先办一件事，再回来看看。')}
+ ids.forEach((id,i)=>{
+   const prev=ids.slice(0,i),before=available(book,prev),after=available(book,ids.slice(0,i+1));
+   const [,action,outcome]=book.options[id];
+   const title=(i+1)+' · '+cast[id[0]][0]+'　'+action;
+   el(log,'strong',title);el(log,'p',outcome);el(links,'strong',title);
+   let items=[];
+   for(const k of new Set([...before,...after])){
+    if(k[0]===id[0]||before.includes(k)===after.includes(k))continue;
+    items.push((after.includes(k)?'多了':'少了')+' · '+cast[k[0]][0]+'「'+book.options[k][1]+'」')
+   }
+   el(links,'p',items.join('　／　')||'别处的选项没变。天亮时仍可能有不同的结果。')
+ });
+ for(const [id,b] of Object.entries(pins)){
+  const done=taken.some(k=>k[0]===id);
+  b.classList.toggle('done',done);b.disabled=s.morning;
+  b.setAttribute('aria-current',String(!s.morning&&id===p));
+  b.firstChild.textContent=(done?'✓ ':'')+cast[id][0]
+ }
+ $('#state').textContent='已办 '+taken.length+' / 6';
+ $('#undo').disabled=!s.morning&&!ids.length;$('#sleep').disabled=s.morning;
+ function show(loc,title,msg){$('#place').textContent=loc;$('#heading').textContent=title;$('#dialog').textContent=msg}
+ if(s.morning){
+  show('次日清晨　／　'+volume,'天亮了',dawn(book,ids).join('\n\n')||'这一稿没写这一路的早晨。');
+  el(choices,'button','回到昨夜').onclick=()=>$('#undo').click();
+ }else if(!p){
+  show('入夜　／　'+volume,ids.length?'再去哪里？':'今晚先去哪里？','点地图上的地名，去听听他们有什么事。\n\n你可以只听不答应。每个人的事只能办一次，随时可以歇下，看明早会发生什么。'+(book.inquiry?'在客栈问陆昭想讨什么公道，不算办事。':''));
+ }else{
+  const [title,opening]=book.people[p],pick=taken.find(k=>k[0]===p);
+  const asked=book.inquiry?.[0]===p&&ids.includes(book.inquiry);
+  show(cast[p][0]+'　／　'+cast[p][1],title,pick?book.options[pick][1]+'\n\n'+book.options[pick][2]:asked?book.options[book.inquiry][2]:opening);
+  if(!pick){
+   const acts=available(book,ids).filter(k=>k[0]===p);
+   if(!acts.length)el(choices,'small',asked?'你还可以去别处打听。':'这一稿在这里没有安排能选的动作。');
+   acts.forEach((k,i)=>{
+    const b=el(choices,'button','');el(b,'em',i+1);el(b,'span',book.options[k][1]);
+    b.onclick=()=>{ids.push(k);render()}
+   })
+  }
+  el(choices,'button','回到镇上').onclick=()=>{s.person='';render()}
+ }
+}
+select.onchange=()=>{$('#debug').open=false;render();select.blur()};
+$('#undo').onclick=()=>{const s=current();if(s.morning)s.morning=false;else if(s.steps.length)s.person=s.steps.pop()[0];render()};
+$('#reset').onclick=()=>{sessions[select.value]=slot();render()};
+$('#sleep').onclick=()=>{current().morning=true;render()};
+document.addEventListener('keydown',e=>{
+ if(e.target===$('#trail'))return;
+ if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.target===select)return;
+ if(e.key==='Escape'){current().person='';render()}
+ if(/^[1-4]$/.test(e.key))$('#choices button:nth-child('+e.key+') em')?.parentElement.click()
+});
+render()
+function follow(name,list){
+ const b=Object.hasOwn(books,name)?books[name]:null;
+ const steps=[];
+ if(!b){$('#notice').textContent='开头写卷名，例如'+Object.keys(books)[0]+'。';return}
+ for(const id of list){
+   if(!available(b,steps).includes(id)){$('#notice').textContent='第'+(steps.length+1)+'步不能选 '+id+'，保留原进度。';return}
+   steps.push(id);
+ }
+ select.value=name;sessions[name]={steps,person:steps.length?steps.at(-1)[0]:'',morning:false};render()
+}
+$('#go').onclick=()=>{
+ const [name,...steps]=$('#trail').value.trim().toUpperCase().split(/\s+/);
+ follow(name,steps)
+}
+if(route.length)follow(requested,route)
+</script></html>

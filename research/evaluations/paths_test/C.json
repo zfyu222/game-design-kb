@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "seconds": 138.2,
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "reverse": false,
+  "condition": "c",
+  "tools": [],
+  "prompt": "5c9f20b8c568ae13296d105f0bc838dd52e2aa81afd63b6a6025bf22ecec3fae",
+  "lengths": {
+    "镖局": 366,
+    "修琴": 305,
+    "渡船": 266
+  },
+  "response": "b12d7d300296f7881a34d13bd24bff8f44967eb6729d781202a91fe9df076a10"
+}

@@ -1,0 +1,19 @@
+{
+  "scores": {
+    "1": [
+      "84e7abb23947445b7ef0d0c2ee9a16914d69408a2182935cd2c294f9925f6d54",
+      "730e6b8ddad495206aaf93754262d06c09607027c17dde0092178711c15d644b"
+    ],
+    "2": [
+      "5789e42804907a4119fc17de7fd712a2f6a29960200a5c66b488026b577d4b8a",
+      "cb1a311c73579de8488aebb0b52263ed62442bdf4c4f821855567e9f3d9099f9"
+    ]
+  },
+  "receipt": {
+    "dispatchId": "ctx_4a2eabb2113b",
+    "taskId": "task_6cb3fd9e7f8c",
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "effort": "max"
+  }
+}

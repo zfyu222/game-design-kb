@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>四天做一段赛道 · 制作实践与范围取舍</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f4ef;color:#1c373a;font:16px/1.6 "Microsoft YaHei",sans-serif}
+main{width:min(1040px,94%);margin:24px auto}
+header,nav,.row,.scores{display:flex;align-items:center;justify-content:space-between;gap:10px}
+h1,h2,p{margin:0}h1{font-size:32px}h2{font-size:18px}
+header small{font-weight:700;color:#226956}
+small,footer{font-size:14px;color:#546464}
+svg{width:205px;flex:none}
+nav{flex-wrap:wrap;margin:16px 0;justify-content:start}
+button,select{font:inherit;color:inherit;border:1px solid #b9c8bf;border-radius:8px;padding:7px 11px;background:white;cursor:pointer}
+button:hover,select:hover{background:#eff8ef;border-color:#21745b}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #2360ad;outline-offset:2px}
+#reset{color:white;background:#19504c;border-color:#19504c}
+article{display:grid;grid-template-columns:minmax(280px,36fr) minmax(0,64fr);gap:15px}
+section,details{background:white;border:1px solid #d5dfd7;border-radius:14px;padding:19px;min-width:0}
+label{display:block;cursor:pointer;margin-top:13px;font-weight:600}
+select{display:block;width:100%;margin-top:5px;font-weight:400}
+input{width:18px;height:18px;accent-color:#166e60;vertical-align:-3px;margin:0 6px 0 0}
+.scores{align-items:stretch}
+.scores div{flex:1;background:#f3f5ef;border-radius:10px;padding:10px 13px}
+strong{display:block;font-size:23px}
+.good{color:#106348}.bad{color:#9f4018}
+#explain{margin:12px 0;min-height:52px}
+table{width:100%;font-size:14px;text-align:center;border-spacing:4px;table-layout:fixed}
+th{font-weight:500}th:first-child{width:53px}
+td{padding:5px 0;border-radius:5px;background:#eaf2ed}
+td.p{background:#d8e9f5;color:#174763}
+td.a{background:#f8e5c8;color:#663c0f}
+td.idle{background:#f3f3f3;color:#61696a}
+td.wait{background:#fdded5;color:#8c301c}
+tr.due th{font-weight:bold;color:#993b1a}
+tr.due td{border-bottom:2px solid #c15d31}
+#hint{margin-top:10px;font-size:15px;padding:10px 12px;background:#fff3d9;border-radius:9px}
+details{margin-top:13px;padding:12px 20px}
+summary{font-weight:bold;cursor:pointer}details p{margin:10px 0}
+footer{margin:12px 0}
+@media(max-width:760px){article{grid-template-columns:1fr}svg{display:none}h1{font-size:27px}button{font-size:14px;padding:6px 9px}section{padding:15px}strong{font-size:19px}main{margin-top:14px}nav{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><small>制作实践　/　范围取舍</small><h1>四天做一段赛道</h1>
+<p>土坡干时 6 秒，湿时 12 秒。石板路总是 9 秒。过了岔口就不能回头。</p></div>
+<svg viewBox="0 0 210 103" aria-hidden="true">
+<rect width="210" height="103" rx="15" fill="#d9ede5"/>
+<path d="M0 72L46 20 90 60 144 7 210 68V88Q210 103 195 103H15Q0 103 0 88Z" fill="#9bbfa8"/>
+<path d="M103 103Q103 66 50 57T68 8" fill="none" stroke="#c48446" stroke-width="17"/>
+<path d="M103 103Q103 67 151 60T139 7" fill="none" stroke="#4b6568" stroke-width="17"/>
+<path d="M103 103Q103 67 151 60T139 7" fill="none" stroke="#faf7e6" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M103 32v33" stroke="#234541" stroke-width="4"/>
+<path d="M73 25h49l9 9-9 9H73z" fill="#ffe698" stroke="#234541" stroke-width="2"/>
+<text x="81" y="38" font-size="12" fill="#173732">岔路口</text></svg>
+</header>
+<nav aria-label="试试不同方案"><button id="reset">原八天方案</button><button id="cut">只砍看台</button><button id="late">过线才报</button><button id="short">路牌版</button></nav>
+<article>
+<section>
+<h2>这次保留什么</h2>
+<label>第四天要试什么
+<select id="goal"><option value="choose">看路况，自己挑更快的路</option><option value="change">途中变天，临时改主意</option></select></label>
+<label>路况 · 程序
+<select id="road"><option value="dry">总是干地 · 1 天</option><option value="fixed">开局定干湿 · 2 天</option><option value="change">途中可能变天 · 4 天</option></select></label>
+<label>路况提示 · 美术
+<select id="cue"><option value="none">不提示 · 0 天</option><option value="late">冲线后才报 · 1 天</option><option value="sign">岔口前路牌 · 1 天</option><option value="sky">晴雨动画 · 3 天</option></select></label>
+<small>另有 1 天画基础赛道。动画或路牌在选路前显示最终路况。</small>
+<label><input id="replay" type="checkbox">赛后回放 · 程序 2 天</label>
+<label><input id="crowd" type="checkbox">看台观众 · 美术 2 天</label>
+<label>美术何时能做提示
+<select id="handoff"><option value="early">首日拿到干湿样例</option><option value="wait">等程序做完路况</option></select></label>
+</section>
+<section>
+<div aria-live="polite" aria-atomic="true">
+<div class="scores"><div><small>最早交付</small><strong id="day"></strong></div><div><small>测试条件</small><strong id="fit"></strong></div></div>
+<p id="explain"></p>
+</div>
+<div class="row"><h2>逐日安排</h2><small>橙线为交付期限</small></div>
+<table aria-label="两个人每天分别要完成什么"><thead><tr><th>天</th><th>程序</th><th>美术</th></tr></thead><tbody id="schedule"></tbody></table>
+<div id="hint"></div>
+</section>
+</article>
+<details><summary>这些天数和测试条件怎么算的？</summary>
+<p>第一天全组定规则、画面和验收，最后一天合在一起试玩。中间程序、美术各一人，一天只能做一项工作。程序先做路况再做回放，美术先画基础赛道。提示要等程序时，可以先画看台，每天收工都能换活。两边都做完才能验收。</p>
+<p>只有干地时，每次走土坡都更快。固定干湿指既能开干局，也能开湿局。途中变天版允许出发时是干地、到岔口前转湿，或一路不变。路牌和动画都假定赶得上选路。没有提示时，选路前无其他辨别干湿的线索。</p>
+<p>回放是赛后观看，不能提前泄露下一局的路况。计时、路线输入和重开都已具备。这里检查必要条件，实际车速下能不能读懂，仍要请人试。预设按钮只重排工作，保留你选择的测试目标。</p>
+</details>
+<footer>教学假设 · 不含返工、额外设备和发布工作。试着把路牌版的交接推迟，再看哪一天有人在等。</footer>
+</main>
+<script id="rules">
+function plan({road,cue,replay,crowd,handoff,goal}){
+  const base={dry:1,fixed:2,change:4}[road];
+  const cueDays={none:0,late:1,sign:1,sky:3}[cue];
+  const program=Array(base).fill("路况").concat(replay?["回放","回放"]:[]);
+  const art=["基础赛道"];
+  let stands=crowd?2:0;
+  if(cueDays && handoff==="wait"){
+    while(art.length<base){
+      if(stands){art.push("看台");stands--}
+      else art.push("等路况");
+    }
+  }
+  art.push(...Array(cueDays).fill({sign:"路牌",late:"冲线提示",sky:"晴雨动画"}[cue]),...Array(stands).fill("看台"));
+  const rows=[["定规则",handoff==="early"?"定样例":"定画面"]];
+  for(let i=0;i<Math.max(program.length,art.length);i++)rows.push([program[i]||"空闲",art[i]||"空闲"]);
+  rows.push(["共同验收","共同验收"]);
+  const problems=[];
+  if(road==="dry")problems.push("土坡始终快 3 秒，路况不会改变选择。");
+  else if(goal==="change" && road!=="change")problems.push("每局路况从头到尾不变，试不了临时改道。");
+  if(cue==="late")problems.push("冲线才报路况，看到时已经不能改道。");
+  if(cue==="none")problems.push("过岔口前没有辨认路况的线索。");
+  return {rows,days:rows.length,problems};
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+function read(){
+  return {goal:$("goal").value,road:$("road").value,cue:$("cue").value,
+    replay:$("replay").checked,crowd:$("crowd").checked,handoff:$("handoff").value};
+}
+function render(){
+  const s=read(), {rows,days,problems}=plan(s);
+  $("day").textContent="第 "+days+" 天";
+  $("day").className=days<=4?"good":"bad";
+  $("fit").textContent=problems.length?"还缺条件":"具备条件";
+  $("fit").className=problems.length?"bad":"good";
+  $("explain").textContent=(days>4?"晚 "+(days-4)+" 天。":days===4?"刚好四天，没留返工时间。":"能提前一天。")+
+    (problems.join("")||(s.goal==="change"?"可安排两趟都从干地出发，只让一趟途中转湿，观察玩家是否改道。":"可以用一干一湿两局，观察玩家有没有换路。"));
+  $("schedule").replaceChildren();
+  rows.forEach(([p,a],i)=>{
+    const tr=$("schedule").insertRow();
+    if(i===3)tr.className="due";
+    const th=document.createElement("th");th.scope="row";th.textContent=i+1;tr.append(th);
+    for(const [task,role] of [[p,"p"],[a,"a"]]){
+      const cell=tr.insertCell();cell.textContent=task;
+      cell.className=i===0||i===days-1?"":task==="空闲"?"idle":task==="等路况"?"wait":role;
+    }
+  });
+  const saved=key=>days-plan({...s,[key]:false}).days;
+  const waiting=days-plan({...s,handoff:"early"}).days;
+  const hints=[];
+  if(waiting)hints.push("首日给干湿样例，能提前 "+waiting+" 天。");
+  if(s.crowd)hints.push("单砍看台少画 2 天，交付"+(saved("crowd")?"能提前 "+saved("crowd")+" 天。":"日期不变。"));
+  if(s.replay)hints.push("单砍回放少写 2 天，交付"+(saved("replay")?"能提前 "+saved("replay")+" 天。":"日期不变。"));
+  if(!hints.length)hints.push(s.cue==="late"?"把同样一天的提示挪到岔口前，能试的内容会变吗？":
+    s.road==="fixed"&&s.cue==="sign"?"换成「途中变天」的测试目标，看看这四天还够不够。":"先看哪项工作挡住了共同验收，再决定删什么。");
+  $("hint").textContent=hints.join(" ");
+}
+function setPlan(road,cue,replay,crowd){
+  $("road").value=road;$("cue").value=cue;$("replay").checked=replay;$("crowd").checked=crowd;
+  $("handoff").value="early";render();
+}
+$("reset").onclick=()=>setPlan("change","sky",true,true);
+$("cut").onclick=()=>setPlan("change","sky",true,false);
+$("late").onclick=()=>setPlan("fixed","late",false,false);
+$("short").onclick=()=>setPlan("fixed","sign",false,false);
+for(const el of document.querySelectorAll("input,select"))el.onchange=render;
+$("reset").click();
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "code": 0,
+  "seconds": 127.1,
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 31562,
+    "output_tokens": 16151,
+    "cache_read_tokens": 74643,
+    "total_tokens": 47713
+  },
+  "tools": [
+    {
+      "tool": "read_file",
+      "ok": true,
+      "path": "knowledge_base/design/common/short.md",
+      "bytes": 1253,
+      "sha256": "47d96d87f7aab2bb39285114fab9fe2b7765f9c592172e3b83a4523a6d828cc0",
+      "StartLine": 1,
+      "EndLine": 100,
+      "summary": "15 lines, 1253 bytes"
+    },
+    {
+      "tool": "run_command",
+      "ok": false
+    },
+    {
+      "tool": "run_command",
+      "ok": false
+    },
+    {
+      "tool": "run_command",
+      "ok": true
+    }
+  ],
+  "prompt_hash": "69a46089523fc1b8e74f2fd265ebeebabcc7bfbcbe4bfd0d2f32fd4daa293d4d",
+  "response_hash": "7a2d9cd6bd428f08e39e6a49157d878daebe924d31d07739c154e3d7dc3d4704",
+  "chars": {
+    "小岛": 298,
+    "石桥": 318,
+    "镖局": 302
+  }
+}

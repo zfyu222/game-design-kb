@@ -1,0 +1,38 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 8,
+  "task_name": "一招",
+  "task_type": "评审",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 9.3,
+      "usage": {
+        "input_tokens": 6394,
+        "output_tokens": 444,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 15.62,
+      "usage": {
+        "input_tokens": 6370,
+        "output_tokens": 2516,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "决定：保留劈砍。5拍破绽里，只按快刺的话，会在第2、4拍命中，共8血，第三下在第6拍落空。快刺和劈砍混着用能打满：劈砍在第1至3拍命中6血，接快刺在第4至5拍命中4血，共10血；先快刺再劈砍也是10血。劈砍把上限从8抬到10，纯快刺仍有8血保底，值得留。\n\n试玩：找10名没玩过的新手，教学后各打5个木人。若8人以上全程只按快刺、无人打出10血，且多数答不出“何时该劈砍”，我就改主意删掉。",
+  "draft_chars": 193,
+  "draft_sha256": "2b9d6ac7732dcfcd12b6775a87fcfa6c838e454ba9fb7718cca4b608a180b2fa",
+  "total_seconds": 24.92
+}

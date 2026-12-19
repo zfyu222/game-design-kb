@@ -1,0 +1,38 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 7,
+  "task_name": "香铺",
+  "task_type": "研究",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 12.4,
+      "usage": {
+        "input_tokens": 11897,
+        "output_tokens": 702,
+        "cache_read_tokens": 0,
+        "total_tokens": 12599
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 14.88,
+      "usage": {
+        "input_tokens": 11882,
+        "output_tokens": 1457,
+        "cache_read_tokens": 0,
+        "total_tokens": 13339
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "**今日结论：暂不能给新招牌记功。**\n乙版次日买香率虽更高（30% 对 甲版 20%），但同时混进了“隔天送券”和“不同渠道”两个变量：高留存可能是送券刺激或渠道人群更精准，无法证明是招牌起效。\n\n**低成本复测方案（单测招牌）：**\n1. **控变量**：只选**同一渠道**，**两边都不送券**，店内其余内容完全一致。\n2. **分两组**：同天到店玩家随机均分，A组看旧招牌，B组看新招牌（每组凑够约100人即可）。\n3. **定结论**：只对比两组隔天回来买香的比例。若B组明显高于A组，才算招牌有效；若持平或更低，说明上次全靠送券或渠道拉动，招牌应打回重改。",
+  "draft_chars": 274,
+  "draft_sha256": "ca79b70e2cbc4837f6fa8f8db203de64d01e118c42c9314018ac5522da7cd908",
+  "total_seconds": 27.28
+}

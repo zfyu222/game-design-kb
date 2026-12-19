@@ -1,0 +1,20 @@
+{
+  "code": 0,
+  "seconds": 254.8,
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "usage": {
+    "input_tokens": 10895,
+    "output_tokens": 31883,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 512
+  },
+  "tools": [],
+  "prompt_hash": "57f93fbeea6f0b081f87c216e38806b7fff865bfbddfcdd99a42c1248debdc53",
+  "response_hash": "a76d972e6337cb1f6f365808e1dff73c093c96e0d0c350ba21ce1a5e9f685268",
+  "chars": {
+    "小岛": 284,
+    "石桥": 285,
+    "镖局": 307
+  }
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>要不要替玩家做决定？ · 策划练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1e9;color:#173b35;font:17px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(100% - 32px,680px);margin:clamp(16px,6vh,70px) auto}article{background:#fffefa;padding:clamp(18px,5vw,40px);border:1px solid #d7dbd3;border-radius:16px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.9em;font-weight:650}progress{width:32%;accent-color:#116758}h1{font-size:clamp(1.35rem,5vw,2rem);line-height:1.4;margin:.8em 0 .5em}
+label,summary{display:block;font-weight:bold}summary{display:list-item;cursor:pointer}details{border-left:3px solid #b46e2c;padding:6px 14px;background:#f7f5ed;margin:1em 0}
+textarea,button{font:inherit;border-radius:8px;padding:10px 14px}textarea{width:100%;border:1px solid #829b92;margin:.5em 0 .8em;resize:vertical;min-height:7em}
+button{background:#10594c;color:white;border:0;cursor:pointer}button:hover{background:#083e35}a{color:#10594c}small{display:block;margin-top:12px;color:#48605c}
+pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid #ddd;padding-top:14px}p{margin:.6em 0 1em}
+</style>
+<main>
+<header><span>游戏策划　/　换个游戏试试</span><progress id="progress" value="1" max="4" aria-label="练习进度"></progress></header>
+<article>
+<section>
+<h1 tabindex="-1">要让大家等到人齐吗？</h1>
+<p>你在做一款四人赛车游戏。四个朋友约好一起玩，三个人已经进了房间，小周还要过五分钟才到。</p>
+<p>现在，三个人可以先跑一局，两分钟就跑完。小周来了能参加下一局。有同事说，“咱们把开始键关掉吧，等人齐了再开，省得有人落单。”</p>
+<label for="a">你会关掉开始键吗？说一句理由就行。</label>
+<textarea id="a" placeholder="我会……因为……"></textarea>
+<button type="button">记下我的第一反应</button>
+</section>
+<section hidden>
+<h1 tabindex="-1">再想一次，要不要等人齐？</h1>
+<div id="question"></div>
+<details><summary>回看我刚才的回答</summary><pre id="old"></pre></details>
+<p>想查资料可以另开<a href="guide.md" target="_blank" rel="noopener">选课指南</a>，或在本地打开同一目录的 guide.md。也可以直接答。</p>
+<label for="b">现在会关掉开始键吗？什么情况会让你换个做法？查过资料的话，写下看了哪一段、有没有帮助。没查就写“没查”。</label>
+<textarea id="b"></textarea>
+<button type="button">记下想法，换个游戏试试</button>
+</section>
+<section hidden>
+<h1 tabindex="-1">钓上来的鱼，全卖了吗？</h1>
+<p>在一款单人钓鱼游戏里，每次回港，玩家可以自己挑鱼卖，也可以按“一键全卖”。卖掉的鱼买不回来。上周十个玩家里有九个每次都按了“一键全卖”。</p>
+<label for="c">同事想让船一靠岸就自动卖光。你同意吗？知道什么事会让你改主意？</label>
+<textarea id="c"></textarea>
+<button type="button">对照三次回答</button>
+</section>
+<section hidden>
+<h1 tabindex="-1">看看你在哪儿改了主意</h1>
+<pre id="record"></pre>
+<button type="button" id="download">保存回答到本机</button>
+<h2>可以这样想</h2>
+<p>先问三个人想不想先跑。若他们怕误开，可以把按钮写成“带房里这三个人开赛”，让他们自己决定。若四个人事先约定只一起比赛，可以让房主开房时选“人齐再开”。</p>
+<p>钓鱼时，自己点了九次全卖，第十次可能想留条稀有鱼。先让玩家自己点，看看他们什么时候挑着卖。若鱼唯一的用途就是卖钱，价格也不会变，才值得试试自动卖。</p>
+<p>回看答案，能不能说出一次自己愿意按、却不愿游戏每次替自己按的情形？有别的建议也可以，关键是说清你观察到了什么，还有什么需要问玩家。</p>
+</section>
+</article>
+<small>共三次回答。没有标准分数，不会上传。刷新或关页会清空内容，最后可下载文字记录。</small>
+</main>
+<script>
+const steps = [...document.querySelectorAll('section')];
+steps[0].querySelectorAll('p').forEach(p=>document.getElementById('question').append(p.cloneNode(true)));
+const answers = [...document.querySelectorAll('textarea')];
+const byId = id => document.getElementById(id);
+answers.forEach((box,i)=>{
+  const next=steps[i].querySelector('button');
+  box.addEventListener('input',()=>box.setCustomValidity(''));
+  next.onclick=()=>{
+    if(!box.value.trim()){box.setCustomValidity('写一句就好，也可以写哪里没看懂。');box.reportValidity();return}
+    box.readOnly=true;
+    if(i===0)byId('old').textContent=box.value;
+    if(i===2)byId('record').textContent=answers.map((a,j)=>['赛车 · 第一反应','赛车 · 再想一次','钓鱼 · 换题'][j]+'\n'+a.value).join('\n\n');
+    steps[i].hidden=true;steps[i+1].hidden=false;byId('progress').value=i+2;
+    steps[i+1].querySelector('h1').focus();window.scrollTo(0,0);
+  };
+});
+byId('download').onclick=()=>{
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([byId('record').textContent],{type:'text/plain;charset=utf-8'}));
+  link.download='策划练习回答.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+</script>
+</html>

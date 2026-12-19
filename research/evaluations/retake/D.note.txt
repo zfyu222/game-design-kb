@@ -1,0 +1,1 @@
+common/invention.md 让拒绝画像的玩家反过来请老葛画自己。common/topics/order/patterns.md 让只听就走的人回来仍能接事。common/topics/relationships/patterns.md 把后喊定在娘搁下鼓槌、还没碰到舵的时候。

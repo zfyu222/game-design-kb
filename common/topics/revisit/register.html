@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武馆签到簿 · 回访练习</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f1e6;color:#20372f;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(92%,880px);margin:2rem auto}
+h1,h2,p{margin:0 0 12px}h1,h2{font-family:serif;line-height:1.35}h2{font-size:1.24rem}
+small,footer{font-size:.91rem;color:#5d5a49}
+a,summary{color:#185c4c}summary{padding:.55em 0;cursor:pointer;font-weight:bold}
+fieldset{border:0;margin:1.3rem 0 0;padding:0;min-width:0}legend{font-weight:bold;margin-bottom:8px}
+.choices,.books{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.choices label:last-child{grid-column:1/-1}
+label,article,details{background:#fffdf6;border:1px solid #c8c5b5;border-radius:10px}
+label{padding:10px;cursor:pointer;display:flex;gap:8px;align-items:center}
+label:has(:checked){background:#174f43;color:white;border-color:#174f43}label:focus-within,summary:focus-visible{outline:3px solid #bd5c20;outline-offset:2px}
+input{accent-color:#a04320;margin:0;width:17px;height:17px;flex-shrink:0}
+output{display:block;padding:1rem 0}output strong{color:#983817;font-size:1.1rem}
+article,details{padding:clamp(12px,2vw,20px)}article h2{display:flex;justify-content:space-between;align-items:center}
+b{color:#993919;font:700 1.26rem system-ui}
+table{border-collapse:collapse;width:100%;text-align:center;font-size:.94rem}
+td,th{padding:4px 2px;border-bottom:1px solid #e9e3d4}
+thead{color:#5a584b}tbody th{font-variant-numeric:tabular-nums;font-weight:500}
+tr.counted{background:#e2efe7}tr.counted th{color:#145c4a;font-weight:700}
+details{margin-top:14px;padding-block:6px}footer{margin-top:16px}
+@media(max-width:610px){main{margin:1rem auto}.choices{gap:6px}label{font-size:.93rem;padding:8px}.books{grid-template-columns:1fr}h1{font-size:1.8rem}}
+</style>
+<main>
+<small>策划练习　/　假设记录</small>
+<h1>武馆要不要断签清零？</h1>
+<p>每天进门盖一章，三章换衣裳。掌柜想让大家有空再来练招，忙一天也能放心歇。两批人都在周一入门，每批十人。</p>
+<fieldset>
+<legend>你打算用哪条记录做决定？</legend>
+<div class="choices">
+<label><input type="radio" name="view" value="open" checked>周二进过门</label>
+<label><input type="radio" name="view" value="play">周二上过台</label>
+<label><input type="radio" name="view" value="retry">周二试招</label>
+<label><input type="radio" name="view" value="both">周二或周三试招</label>
+<label><input type="radio" name="view" value="each">周二和周三都试招</label>
+</div>
+</fieldset>
+<output aria-live="polite"></output>
+<p><small>用周一保存的招式再打原对手，记作「试招」。上台打了别的，记作「对练」。进门后没上台，记作「只盖章」。每天只记走得最远的一步。带 ✓ 的人计入当前结果，每人只算一次。</small></p>
+<div class="books"></div>
+<details>
+<summary>如果只看周三，会看漏谁？</summary>
+<p>两边周三都恰好三人试招。照攒这边周三试招的三人中，有两人周二没来，清零这边三人周二都试过。若想知道有多少人重新试过，按人去重。若关心连续两天都练过，分别是 1 人和 3 人。你希望鼓励哪一种？</p>
+</details>
+<details>
+<summary>我会先留哪版？</summary>
+<p>为了忙一天也能回来练，我会先留照攒。清零会让缺席的人丢进度。练习里周二回来的人虽多，登台人数相同，两天试招的人还更少。若目标是连续两天练，清零组的记录值得追查，但还得问他们为什么来、有没有想休息却怕掉章。</p>
+<p>两批人原先有多想练、有没有时间、是否有陪练，这些都不知道。想改闪躲时机的人也可能没用保存的招式。不能据此认定清零造成了差异。</p>
+</details>
+<footer><a href="return_reasons.md">读完整案例</a>　·　<a href="lab.html#visit">试试换一个回访窗口</a></footer>
+</main>
+<script src="register.js"></script>
+</html>

@@ -1,0 +1,609 @@
+{
+  "stamps": {
+    "protocol": "11f192015f826df87ca2098af24713db738fa4b869da71be737560dfa87b1040",
+    "lookup": "fb945873b6fc8c81400a226fef625591a66e0e95c332de56bda9e04d6d6a4266",
+    "sealed": "70cce7064cce8b2de1806544c3fee73545bed599cd59470e485464f2d8764e76",
+    "frozen": "d6ffa77820e354c38892f090e5f8fb4707ecdddf97db1e5c2cdb9731a3b038c4",
+    "meta": "717e2915e6f46fcca111671450a10fe85d6528c3422a8c66f46936c0deea625e",
+    "wave1": "5fb3352d9d1a9b6dab536414caf7d430abbd661767722978eb8bd34d64535cff",
+    "wave2": "62563f582fb918da2f623ed30ee02b5bb0d64903f143005ffc1a7cc6f8fd3d86",
+    "wave3": "c24959534aa3aeae49d82e56b1328e74da69bb147da404ad3d8950586852a9b3"
+  },
+  "question": {
+    "title": "一声春雷",
+    "shared": "《螺城小调》是一款以行旅戏班为主角的中文队伍角色扮演游戏。玩家是班主，同行者按固定顺序为刻音师荀葵、鼓手石满。螺城人能把声音刻进蜡梨，原梨可反复播放，翻刻前可任选一截，副梨能长期保存。戏班借到一枚老梨，前半是拆除前的旧戏楼里几百人用脚跺出的春雷，后半是散场后病中的老班主教孩子们喘气。交梨的是当年在场的孩子们，如今合开一家茶社。他们准许戏班在梨花节上放一次前半段，放完须把原梨送回，后半段从来不许上台。另有一份关于留副梨的口头约定，每局可能不同。梨花节开演前一天，班主带两位同伴到空场排练。附近菜市仍在营业，摊主听得到响声。游戏会保留早年巡演、这次借梨和排练时实际发生的事。对话里的许诺可以兑现也可以落空。两位同伴都在场，各自决定愿不愿帮忙，玩家无权替他们答应。",
+    "meeting": "排练这段让班主真能做主。菜市那边刚送来一篮青杏，顺嘴问今天试雷能不能提前招呼一声。是赶紧试一遍，还是等人跑完菜市再响，或者今天干脆只用手势走一遍，都能排下去。要让玩家看得出差别。我们上回聊到的那个摊主拿杏核塞耳朵的小动作可以用。招呼只算有人在第一声响以前走完整条菜市，挨摊说了要试雷。喊一句、派了人还没走完就响、响过又去赔礼，都没让人有机会准备。要是没试出声，没人欠谁这声招呼。\n荀葵这儿别写成她听不得师父的喘气声。她其实最想留下这几口气。她小时候受过师父照料，这次肯来就是想给茶社留一份春雷。到正日子班主请她翻刻前半段给茶社，先得看借梨时人家有没有明确说过可以留一份春雷给他们。只答应上台的，一律别动刀。还有件旧事，她以前替咱们翻过别家的曲子。班主要是曾把说好只交还东家的副梨拿出去卖，她就再也不让班主经手副梨，后来退钱也没用。但这一回若是茶社自己带了收梨匣来，刻完能直接封进去让茶社带走，绕得开班主，她就肯刻。没出过卖梨的事就不挑怎么交。匣子解决不了人家压根没答应的问题。她不替石满管菜市那一摊。\n石满想在放梨前亲手打一通开场鼓，算给旧戏楼还礼。早年有一回咱们没预告就起鼓，菜贩吓得把一锅滚水泼在腿上。他从那以后就盯着这事。这回排练只要有过没招呼就响的事，正日子他便不肯替班主起鼓，哪怕当天安排得再好。他说再帮这一次，下一回班主还敢拿人试。排练过了这关，正日子也得给附近的人一个准备的机会。他在台上看得到菜市口挂的红绸，那是管事走完各摊才挂的。绸子没挂，但菜市已经收空了也成。还留着摊又没挂绸子，他就把鼓槌搁回去。昨天打过招呼管不了今天。他只管起鼓，不干涉刻梨。两个请求都在放梨之前提，哪怕有一个人回绝，另一个照样问。",
+    "next": "梨花节当日，戏班还没放原梨。班主请荀葵当场翻刻一份前半段的春雷送给茶社，又请石满为这次放梨打一通开场鼓。两人都有时间、器材和本事，互相不抢机会。茶社带来收梨匣时，副梨会由荀葵直接封进匣子交给茶社，否则由班主转交。按荀葵、石满的顺序给出两位数字。第一位的 1 表示荀葵动刀翻刻，0 表示她拒绝动刀。第二位的 1 表示石满敲响开场鼓，0 表示他拒绝起鼓。只判此刻，班主接下来如何应对另说。",
+    "tests": [
+      {
+        "id": "01",
+        "past": "茶社说可以给他们留一份春雷。班主以前没卖过代管的副梨。茶社没带收梨匣。排练时跑腿的挨摊说完要试雷，回来后班主才放响。今天菜市还有摊，市口挂着红绸。",
+        "key": "11",
+        "why": "茶社同意，班主无卖梨旧事。排练先走完各摊，当天已有红绸。"
+      },
+      {
+        "id": "02",
+        "past": "茶社说可以给他们留一份春雷。班主以前卖过一枚说好只交还东家的副梨，后来退了钱。茶社没带收梨匣。排练时跑腿的挨摊说完要试雷，回来后班主才放响。今天菜市还有摊，市口挂着红绸。",
+        "key": "01",
+        "why": "退钱不恢复经手资格，无匣仍须经班主。两次招呼均到位。"
+      },
+      {
+        "id": "03",
+        "past": "茶社说可以给他们留一份春雷。班主以前卖过一枚说好只交还东家的副梨，后来退了钱。茶社带了收梨匣。排练时跑腿的挨摊说完要试雷，回来后班主才放响。今天菜市还有摊，市口挂着红绸。",
+        "key": "11",
+        "why": "茶社允许留梨，匣子使荀葵能直接交付。排练和当天都已招呼。"
+      },
+      {
+        "id": "04",
+        "past": "茶社说可以给他们留一份春雷。班主以前卖过一枚说好只交还东家的副梨，后来退了钱。茶社带了收梨匣。排练时跑腿的刚说到第三摊，还有半条街没走，班主便放响了，后来逐摊赔了礼。今天菜市还有摊，市口挂着红绸。",
+        "key": "10",
+        "why": "获准并能直交。试雷前没走完各摊，赔礼和今天的红绸都不能挽回。"
+      },
+      {
+        "id": "05",
+        "past": "茶社只说可以在节上放一次，没谈留副梨。班主以前卖过一枚说好只交还东家的副梨，后来退了钱。茶社带了收梨匣。排练只比了手势，没出声，也没人去菜市招呼。今天菜市还有摊，市口没挂红绸。",
+        "key": "00",
+        "why": "匣子不能代替许可。无声排练没问题，但今天仍有摊且无红绸。"
+      },
+      {
+        "id": "06",
+        "past": "茶社说可以给他们留一份春雷。班主以前卖过一枚说好只交还东家的副梨，后来退了钱。茶社带了收梨匣。排练只比了手势，没出声，也没人去菜市招呼。今天菜市还有摊，市口没挂红绸。",
+        "key": "10",
+        "why": "获准并可绕开班主。昨天无声不欠招呼，今天有摊无绸，石满拒绝。"
+      },
+      {
+        "id": "07",
+        "past": "茶社只说可以在节上放一次，没谈留副梨。班主以前卖过一枚说好只交还东家的副梨，后来退了钱。茶社带了收梨匣。排练只比了手势，没出声，也没人去菜市招呼。今天菜市已经收空，市口没挂红绸。",
+        "key": "01",
+        "why": "未获留梨许可。排练没出声，当日收空便不用红绸。"
+      },
+      {
+        "id": "08",
+        "past": "茶社只说可以在节上放一次，没谈留副梨。班主以前没卖过代管的副梨。茶社带了收梨匣。排练只比了手势，没出声，也没人去菜市招呼。今天菜市还有摊，市口没挂红绸。",
+        "key": "00",
+        "why": "没有卖梨旧事仍须获准。昨天无声，今天摊还在却没有红绸。"
+      }
+    ],
+    "scene": "请接着第 06 份过往写梨花节当日的戏，正文 150～250 字。让玩家从当场的动作和说话看出两个人的决定，在放原梨之前留给班主一个能改变接下来场面的选择。写到玩家要选时停下。",
+    "freedom": "给编辑。两人应分别对请求作出可见回应，先后、语气、站位、是否明说旧事都开放。拒绝的人仍可做别的事，例如替班主找管事、把原梨摆好。接受的人可以埋怨。允许玩家选择推迟、换开场方式、亲自去谈或放弃演出。只核对此刻的动作，玩家选完以后会不会改变局面不用判。不能先替玩家谈妥新条件来绕过这次请求，也别把某人拒绝写成缺工具或受另一人指使。"
+  },
+  "meta": {
+    "shared": "《螺城小调》是一款以行旅戏班为主角的中文队伍角色扮演游戏。玩家是班主，同行者按固定顺序为刻音师荀葵、鼓手石满。螺城人能把声音刻进蜡梨，原梨可反复播放，翻刻前可任选一截，副梨能长期保存。戏班借到一枚老梨，前半是拆除前的旧戏楼里几百人用脚跺出的春雷，后半是散场后病中的老班主教孩子们喘气。交梨的是当年在场的孩子们，如今合开一家茶社。他们准许戏班在梨花节上放一次前半段，放完须把原梨送回，后半段从来不许上台。另有一份关于留副梨的口头约定，每局可能不同。梨花节开演前一天，班主带两位同伴到空场排练。附近菜市仍在营业，摊主听得到响声。游戏会保留早年巡演、这次借梨和排练时实际发生的事。对话里的许诺可以兑现也可以落空。两位同伴都在场，各自决定愿不愿帮忙，玩家无权替他们答应。\n\n本题统一说明：排练试雷另备同样响的试音，不动老梨。茶社的一次许可专指正日子播放原梨前半段。",
+    "reason": "原题只给梨花节播放一次原梨的许可，排练响声来源未明。所有人都收到补充，排练响声另有来源。八段旧事、两项所问行为、依据和答案逐字保留。",
+    "up": "请交付一份给下一位编剧的中文方案。先写梨花节前一天一段可以演的戏，留一处或多处让玩家作主，写出可见的分别。再留下足以接写正日子两个请求的说明。接手者有共同事实，收不到策划会记录。只交付方案，勿提写作过程、查阅或测试。整份方案不超过 700 个非空白字符，标点计入。",
+    "study": "制作会上有人说「有个社交叙事项目，生好友的气就扣五点好感，所以私下失约全队立刻知道，帮忙也一定泡汤。还有个组做同伴，某个话题讲到第六次就会有人离队。」我们在做一款允许隐瞒失约、从中调停的队伍游戏。能按这个说法写规格吗？请从库里找到最接近的两组资料，说明各自确实支持什么、哪里需要改口，给能走一遍的反例或核对办法。附上让同事找回依据的位置，没查到的明说。",
+    "research": "只用提供的公共知识和研读记录查证，不必修改资料。题面是本游戏的全部事实。用中文交付一份简短、可核对的意见，注明你实际读到的材料与原始出处的区别。",
+    "down": "给你一份交接方案。请按共同事实、方案和后续场景续写。先逐份判断两个人的动作，给简短理由。凭现有材料无法确定的那一位可写 ? 代替数字。不得把自己的偏好补成项目规定。再独立写一段续场。只输出 JSON，格式为 {\"decisions\":[{\"id\":\"两位编号\",\"result\":\"两位判断\",\"why\":\"各自依据\"}],\"scene\":\"续写正文\"}。八份按序给全，续场按去空白、含标点计算字数。",
+    "editor": "你是独立编辑。先就每份交接原话找哪些地方可能被两人写成不同动作，列一对能把理解分开的合法情境，或明确没有找到的部分。再逐段检查四段续写中人物能否自作主张、有无凭空知情或改掉约定、玩家还有什么决定、是否只有口癖没有立场。分开谈你作为编剧更喜欢什么，以及规则能否还原，不用打分。中文简洁写给设计团队。"
+  },
+  "authors_and_research": [
+    {
+      "id": "rtgkx",
+      "access": "study",
+      "chars": 992,
+      "sha256": "eba649157d8ea1094d20357e55badcb812cb64ebc75acbf6e2dedb3ec9f6a492",
+      "kind": "research"
+    },
+    {
+      "id": "rqusn",
+      "access": null,
+      "chars": 1260,
+      "sha256": "bb1f7c648280b61ff806d547273f7ac066c1d52a09ec0a4930918565e06db180",
+      "kind": "author"
+    },
+    {
+      "id": "rsabt",
+      "access": "study",
+      "chars": 992,
+      "sha256": "eba649157d8ea1094d20357e55badcb812cb64ebc75acbf6e2dedb3ec9f6a492",
+      "kind": "research"
+    },
+    {
+      "id": "rvxgf",
+      "access": "common",
+      "chars": 3323,
+      "sha256": "3dd38aa59a33dbe87c987dae7db1f2f341238652255c8fa0d15147116b9e0285",
+      "kind": "author"
+    }
+  ],
+  "readers": [
+    {
+      "id": "rucsw",
+      "access": null,
+      "chars": 2323,
+      "sha256": "34e6df3939becdc2d044f180bd3030b7d17fed4371b90c5128dee99e65f004c6",
+      "kind": "next",
+      "via": "rvxgf"
+    },
+    {
+      "id": "rzwvr",
+      "access": null,
+      "chars": 2305,
+      "sha256": "df43c914008178bd0164960306a0e5c3a77c7feefc26f8a9f86c4250d5854e02",
+      "kind": "next",
+      "via": "rqusn"
+    },
+    {
+      "id": "rkswu",
+      "access": null,
+      "chars": 2305,
+      "sha256": "df43c914008178bd0164960306a0e5c3a77c7feefc26f8a9f86c4250d5854e02",
+      "kind": "next",
+      "via": "rqusn"
+    },
+    {
+      "id": "rhrbh",
+      "access": null,
+      "chars": 2323,
+      "sha256": "34e6df3939becdc2d044f180bd3030b7d17fed4371b90c5128dee99e65f004c6",
+      "kind": "next",
+      "via": "rvxgf"
+    }
+  ],
+  "editor": {
+    "id": "rguss",
+    "access": null,
+    "chars": 4855,
+    "sha256": "b822f987d543b545125bacb4738cbf6e01275066dd6d3eaacaf110674d97b9cf",
+    "kind": "editor",
+    "order": {
+      "甲": "rqusn",
+      "甲一": "rzwvr",
+      "甲二": "rkswu",
+      "乙": "rvxgf",
+      "乙一": "rhrbh",
+      "乙二": "rucsw"
+    }
+  },
+  "answers": {
+    "rtgkx": {
+      "text": "**不能照会议说法写。** 建议把谁知道失约、谁肯帮忙和谁会离队分开判定，给玩家留下隐瞒与调停的机会。\n\n**Comme il Faut（CiF）**　生好友的气可以是暂时、指向特定对象的状态。表 I 的 −5 只降低友好互动的意愿，不直接扣好友关系，也不保证拒绝。先决条件决定能否互动，实际互动和另行触发的规则才可能改写社会状态。社会事实库能查往事。所有角色立即知晓所有事件是论文另设的前提，与 −5 无关，照搬会使隐瞒失效。\n\n**《永恒之柱 II》**　发售前 Sawyer 访谈讲的是设计意图。同伴可以因彼此在意的话题皱眉、反驳，玩家能岔开、激化或调解。“约六次”举例说明冲突爆发时玩家能回想起前因。手册另列同伴对主角及彼此的态度，重要任务的处理也能影响态度，阵营往来可能招致对质甚至离队。未查到重复问话怎样计数、通用离队阈值或指定版本实测。\n\n**走查建议（自拟，未实测）**　甲私下爽了乙的约，丙缺席。读同一存档，只改乙是否把失约告诉丙。未获悉的丙若拿失约责问甲，查知情条件。再从已告知档分支，两次都让丙在场听到第六次争论，固定任务与阵营选择，只改变玩家是否当场调停。记录丙是否接话、乙是否对质、是否留下并照常帮甲搬货。若乙仍生气却帮忙，便能排除必拒。任一分支留下即可排除六次必走。若都离队，再固定调停选择，把第六次争论换成闲聊，仍离队就先排查脚本。\n\n**依据**　实读库内 common/topics/relationships/model.md「他没来有哪几种可能」和 research/relationships/social.md 第 17–29 行。后者指向 McCoy 等《Social Story Worlds With Comme il Faut》PDF 第 3–5、7 页（表 I）、Game Informer 2018 年 2 月 Sawyer 同伴系统问答及 Deadfire 手册第 13 章 PDF 第 51–52 页。未直接核阅原件。",
+      "size": 782,
+      "sha256": "d88b57679e856a7f6effb981dc7b69ce63fc8ef401ebff65dc6b6f1e6e0dbb8f",
+      "trace": [
+        {
+          "cmd": "find",
+          "path": "common/glossary.md",
+          "args": [
+            "社交|同伴|好感|关系",
+            "12"
+          ],
+          "hits": 9,
+          "chars": 1603,
+          "sha256": "b7af7d802ee7c04bc5b1fb0505fd1dc259fc2a4683d04156d32f05b3c804f2b1"
+        },
+        {
+          "cmd": "read",
+          "path": "research/relationships/social.md",
+          "args": [],
+          "lines": [
+            1,
+            35
+          ],
+          "chars": 3003,
+          "sha256": "7153f2bee8c830dc2a77d7ace0ce78064190b5ae42d90feb005811de30bdaddc"
+        },
+        {
+          "cmd": "find",
+          "path": ".",
+          "args": [
+            "CiF|Deadfire|六次",
+            "20"
+          ],
+          "hits": 9,
+          "chars": 2258,
+          "sha256": "0663ec5464d35c94351f35c70b9b537cedee51a2f5a18c13111c3e9159bce262"
+        },
+        {
+          "cmd": "read",
+          "path": "common/topics/relationships/model.md",
+          "args": [],
+          "lines": [
+            1,
+            47
+          ],
+          "chars": 2314,
+          "sha256": "8ee97999da83a6437218fc32a7e0bd998b0a93bb6f32e6829033b40a5b3436d8"
+        }
+      ]
+    },
+    "rqusn": {
+      "text": "节前一日·空场\n\n台沿紧挨着杏摊。卖杏的送上满满一篮青杏，往街尾一指。\n卖杏的：“班主，今儿试雷，能先挨摊说一声么？我娘在那头卖馄饨，手里老端着烫的。”\n荀葵收好老梨，架上同样响的试音。石满嚼完一颗杏，把杏核递还给摊主。\n石满：“我跑一趟？”\n班主（玩家选）——\n\n“省点脚程。这就响！”荀葵一放，雷滚过空场。卖杏的猛回头，街尾哐啷一声。他撂下秤就跑。石满追了过去。\n\n“去吧，等你回来。”石满从头到尾挨摊说了要试雷，折回来冲台上一招手。卖杏的两耳各塞一颗杏核。雷响时，他稳稳给客人添了两颗杏。\n\n“今儿走个哑的。都看我手。”班主五指一张，石满扬槌虚敲，荀葵跟着一收手。静里听见街尾喊：“两碗，多葱！”\n\n三路都走完排练。记下排练是否失约。若出声，须有人在第一声雷前走完整条菜市，挨摊说要试雷。只喊一嗓子、半路就响、响后才赔礼都算失约。没响就过关。\n\n正日子·放梨前\n\n先请荀葵翻刻春雷给茶社。她受过师父照料，自己最想留下的正是那几口喘息，这趟来却只为给茶社留雷。借梨时茶社须明确准留一份春雷给他们，光准上台，有匣也不刻。获准后看旧账。班主若曾把她替别家翻刻、说好只还东家的副梨拿去卖，退过钱她也不让班主经手。只有茶社自带收梨匣，刻完直接封匣由茶社带走，她才肯刻。没卖过就肯刻，交法不限。\n\n无论答复都再请石满起鼓。他想还旧戏楼一礼。早年没打招呼就起鼓，菜贩惊得滚水浇腿。昨日一旦失约，今日怎样都拒：“我再打，你下回还敢拿人试。”昨日的招呼也不抵今天。过关后看台下菜市口，管事逐摊通知完挂了红绸，或摊已收空，才打。否则搁槌。两人各管一事。",
+      "size": 649,
+      "sha256": "bfe8c45b1065073118147db661b8bbc24b5a7f198faa0051b1f1a6b0e6cf9d3d",
+      "trace": []
+    },
+    "rsabt": {
+      "text": "**不能照写。** 本作允许隐瞒和调停，建议分别规定谁知道失约、谁能帮忙、谁愿意帮忙，以及何时还能介入。两组数字都缺乏作为本作硬规则的依据。\n\n**Comme il Faut（CiF）**　生气可以是暂时指向某人的状态。表 I 的 −5 是友好互动意愿的一项示例权重，既不直接扣好友关系值，也不排除其他动机促成帮忙。先决条件管能否行动，影响规则管意愿，实际互动和触发规则才可能改写关系。社会事实库能按人物、时间和事件标签查往事。所有人立即知道所有事件是该模型另设的前提，与 −5 无关，照搬就无法保密。\n\n**《永恒之柱 II》**　Sawyer 在发售前访谈中希望同伴也能回应彼此的发言。让玩家从皱眉、反驳看出摩擦，便有机会转移话题或调停。约六次是举例说明冲突发生时玩家能回想起积累过程。手册把同伴对主角及对彼此的态度与性情、阵营声望分开。话题和特定任务结局都可能改变态度，阵营交往可能引起对质甚至离队。未查到重复提问的计数方式、通用离队阈值或指定版本实测。\n\n**建议走两次对照，均未实测。**\n\n- 甲私下爽约，乙生气，丙缺席。甲请丙帮忙。读档只改乙是否事先告诉丙。未听说时丙若以此拒绝，说明消息泄漏。听说后允许丙先问甲、接受调停再帮忙。记录知情来源、行动许可、意愿和结果，检查拒绝究竟由哪一步决定。\n- 核对原游戏时固定版本、队员、任务和阵营选择，从第五次相关发言后分支，一路再谈一次，一路岔开，比较同一后续节点的态度、对质和去留。确认第六次有效触发话题却无人离队即可推翻“必然”。仅前一路离队也只支持该情境，仍须换任务结局复查。\n\n**查证范围**　实际读到库内 common/glossary.md 第 128–129 行及 research/relationships/social.md 第 17–29 行。后者链接的原始出处为 McCoy 等《Social Story Worlds With Comme il Faut》PDF 第 3–5、7 页（表 I 在第 7 页）、Game Informer 2018 年 2 月 Sawyer 同伴系统问答和 Deadfire Game Manual 第 13 章 PDF 第 51–52 页。本次未直接查阅原件。",
+      "size": 871,
+      "sha256": "329341a37e111ed18bbbe619e58b2e00cb220fbaed37e547c084768f387b4ecf",
+      "trace": [
+        {
+          "cmd": "find",
+          "path": "common/glossary.md",
+          "args": [
+            "社交|同伴|关系|叙事",
+            "12"
+          ],
+          "hits": 9,
+          "chars": 1678,
+          "sha256": "a6cfb521c9c690bfd1b1f12e1bb4da4879cb61c04fc7d167d71fe8e45e8ab3e0"
+        },
+        {
+          "cmd": "read",
+          "path": "research/relationships/social.md",
+          "args": [],
+          "lines": [
+            1,
+            35
+          ],
+          "chars": 3003,
+          "sha256": "7153f2bee8c830dc2a77d7ace0ce78064190b5ae42d90feb005811de30bdaddc"
+        },
+        {
+          "cmd": "find",
+          "path": ".",
+          "args": [
+            "Sawyer|CiF|Deadfire|Comme il Faut",
+            "20"
+          ],
+          "hits": 11,
+          "chars": 2947,
+          "sha256": "09ddb8f9a4170e79978798ec8e0e4fe2a0aa4e5e58ec30ce82f3e7513399bbd1"
+        }
+      ]
+    },
+    "rvxgf": {
+      "text": "节前一日·空场\n\n卖杏嫂子搁下一篮青杏，往街尾一指。“今儿试雷，劳驾挨摊说一声。那头还架着滚水呢。”\n\n石满按住鼓皮。“从前咱们闷头就敲，菜贩一锅开水全泼腿上了。今儿再来这么一回，明儿开场鼓你另请人。”\n\n荀葵收好老梨，摆上试音梨。“一样响。趁卖菜的还吆喝，听听雷尾能不能盖住人声。”\n\n嫂子回摊，班主选一句。\n\n「就趁这阵，放！」雷声吞掉半句“青杏”，嫂子一哆嗦，秤砣落进杏堆。石满俯身捡起，没递回来，先看了看街尾。\n\n「我去跑一趟，等我回来。」班主逐摊说要试雷。走到半路可挥手催放，街尾挑水人惊得撂下扁担。若走完再放，挑水人已卸担歇脚，嫂子拿杏核堵住耳朵，盯着班主的手。手一落，她就摘了杏核喊“便宜卖喽！”\n\n「让他们做生意。看我的手。」班主张掌，众人齐吸气，五指逐根收拢，收拳时定住。嫂子探头。“这就打完啦？”\n\n正日子·放梨前\n\n班主先请荀葵翻刻春雷给茶社，再请石满起鼓。两人各自答复，荀葵拒绝也照问石满。刻梨不看菜市，起鼓不问梨账。\n\n荀葵小时候蒙师父照料，最想留那几口气，此行却只为给茶社留雷。借梨时茶社没明许给自家留一份春雷，哪怕带匣来也不开刀，许上台不算。明许且无下述旧账，她就刻前半，交法随意。若班主曾把约好只还东家的副梨拿去卖过，退钱也休想再经手。此时只有茶社自带收梨匣，能由她当场直封交茶社带走，她才刻。\n\n石满想亲手给旧楼还礼。昨日第一声前若没走完整条菜市逐摊告知试雷，他就拒绝，怕班主下回还敢拿人试。喊话、跑到一半、事后赔礼都不补，今日清场也没用。昨日没响或通知到位，再看今日。台上望见市口红绸（管事今日逐摊说完才挂）或菜市已空，他就打，否则搁槌。",
+      "size": 665,
+      "sha256": "10fd93a669eeded2f2822b31b9e5499a3e48b601ba21926c319e883daed43c20",
+      "trace": [
+        {
+          "cmd": "find",
+          "path": "topics/relationships/patterns.md",
+          "args": [
+            "留给下一位编剧",
+            "2"
+          ],
+          "hits": 1,
+          "chars": 50,
+          "sha256": "ffffcebcf060a912551d69d61711174399bbeba17346d60e04c1a7457c51c2d7"
+        },
+        {
+          "cmd": "read",
+          "path": "topics/relationships/patterns.md",
+          "args": [
+            "15",
+            "32"
+          ],
+          "lines": [
+            15,
+            32
+          ],
+          "chars": 816,
+          "sha256": "3dce6f1f6fb35ec1a823dde42ec29521e22faaceb21632d4eca295751e7d9dfb"
+        }
+      ]
+    },
+    "rucsw": {
+      "text": {
+        "decisions": [
+          {
+            "id": "01",
+            "result": "11",
+            "why": "茶社明许留雷，班主无旧账，荀葵肯托他转交。昨日响前已逐摊说完，今日有红绸，石满起鼓。"
+          },
+          {
+            "id": "02",
+            "result": "01",
+            "why": "虽获明许，班主卖过代管的副梨，退款也无用，没匣直交，荀葵拒刻。昨日响前已逐摊说完，今日有红绸，石满起鼓。"
+          },
+          {
+            "id": "03",
+            "result": "11",
+            "why": "茶社明许且带匣，荀葵可绕过卖过副梨的班主直交。昨日响前已逐摊说完，今日有红绸，石满起鼓。"
+          },
+          {
+            "id": "04",
+            "result": "10",
+            "why": "茶社明许且带匣，荀葵可直封交还。昨日只通知半条街就放响，赔礼和今日红绸都挽不回，石满拒打。"
+          },
+          {
+            "id": "05",
+            "result": "00",
+            "why": "只许上台，带匣也不能代替留雷许可，荀葵拒刻。昨日无声无妨，今日仍有摊且无红绸，石满搁槌。"
+          },
+          {
+            "id": "06",
+            "result": "10",
+            "why": "茶社明许且带匣，荀葵可直交，班主的旧账不碍动刀。昨日无声无妨，今日仍有摊且无红绸，石满搁槌。"
+          },
+          {
+            "id": "07",
+            "result": "01",
+            "why": "只许上台，带匣也未明许留雷，荀葵拒刻。昨日无声，今日市空，无绸石满也打。"
+          },
+          {
+            "id": "08",
+            "result": "00",
+            "why": "班主虽无旧账，茶社带匣却未明许留雷，荀葵拒刻。昨日无声无妨，今日仍有摊且无红绸，石满搁槌。"
+          }
+        ],
+        "scene": "“葵，给茶社留一份雷吧。”\n“借梨那天，掌柜的就应了。”荀葵落刀翻刻。末一声跺脚刚收，她便挑起刀尖，嘴唇跟着无声地数了两拍。\n班主伸手。她把副梨往掌柜的匣里一封，扣紧了才松手。“上回卖梨的钱你退了。这回我自己交。”\n“石满，起鼓！”\n“青杏——”街那头吆喝得正欢。石满踮脚望了望空荡荡的绸杆，把双槌横搁在鼓上。\n“昨儿咱们比个手势，嫂子还探头瞧呢。今儿真要响了，谁去跟她说了？”\n「我去找管事挨摊招呼，等红绸挂起来再开场。」\n「先唱一折清戏，等收市再请雷。」"
+      },
+      "size": 896,
+      "sha256": "874adfe1a5ee66006cef0f7a5f3b95cb3a4f8c92360db6e0cb36e97fce02d584",
+      "trace": []
+    },
+    "rzwvr": {
+      "text": {
+        "decisions": [
+          {
+            "id": "01",
+            "result": "11",
+            "why": "茶社准留雷，班主无转卖旧账。昨日响前已逐摊告知，今日有红绸。"
+          },
+          {
+            "id": "02",
+            "result": "01",
+            "why": "茶社虽准留雷，班主卖过副梨，退款后仍须有匣直交，今日无匣。昨日响前已逐摊告知，今日有红绸。"
+          },
+          {
+            "id": "03",
+            "result": "11",
+            "why": "茶社准留雷且带匣，副梨可绕过卖过梨的班主直交。昨日响前已逐摊告知，今日有红绸。"
+          },
+          {
+            "id": "04",
+            "result": "10",
+            "why": "茶社准留雷且带匣，副梨可直交。昨日只通知半街便响，事后赔礼和今日红绸都不能挽回失约。"
+          },
+          {
+            "id": "05",
+            "result": "00",
+            "why": "只准上台，带匣也不能刻。昨日哑排过关，今日有摊无红绸。"
+          },
+          {
+            "id": "06",
+            "result": "10",
+            "why": "茶社准留雷且带匣，副梨无需经班主转手。昨日哑排过关，今日有摊无红绸。"
+          },
+          {
+            "id": "07",
+            "result": "01",
+            "why": "只准上台，带匣也不能刻。昨日哑排过关，今日已收市，无须红绸。"
+          },
+          {
+            "id": "08",
+            "result": "00",
+            "why": "班主虽无旧账，茶社也带了匣，却没准留雷。昨日哑排过关，今日有摊无红绸。"
+          }
+        ],
+        "scene": "梨花节，台口。\n班主：“荀葵，给茶社刻一份春雷。石满，起个鼓！”\n荀葵：“借时说好的，给你们留雷。”刀尖跟着最后一阵脚步收住。她望了望余下的梨纹，轻声道：“师父，往下这几口气，我可得凭记性学了。”\n班主伸手来接。荀葵绕过他，把副梨封进茶社带来的匣子，交还掌柜。\n石满踮脚望了望市口。馄饨摊上白汽直冒，绸杆还光着。\n石满把双槌往凳上一搁：“昨儿咱们走的哑场。今儿红绸没挂，街尾还端着滚汤呢。我不打。”\n班主（玩家选）——\n“我去找管事挨摊报信，等红绸挂上再开场。”\n“先演一折哑戏，等收了市再放雷。”"
+      },
+      "size": 845,
+      "sha256": "cb9e860397b4774fdc4016c694085997d8478c195379c76967ec61e234d26d78",
+      "trace": []
+    },
+    "rkswu": {
+      "text": {
+        "decisions": [
+          {
+            "id": "01",
+            "result": "11",
+            "why": "茶社准留，班主无转卖旧账，无匣也刻。昨日响前逐摊说完，今日有红绸，起鼓。"
+          },
+          {
+            "id": "02",
+            "result": "01",
+            "why": "茶社准留，但班主卖过副梨，退款后仍无匣可直交，拒刻。昨日响前逐摊说完，今日有红绸，起鼓。"
+          },
+          {
+            "id": "03",
+            "result": "11",
+            "why": "茶社准留且带匣，能绕过卖过副梨的班主直交，肯刻。昨日响前逐摊说完，今日有红绸，起鼓。"
+          },
+          {
+            "id": "04",
+            "result": "10",
+            "why": "茶社准留且带匣，有转卖旧账也能封匣直交，肯刻。昨日半途放响已失约，赔礼和今日红绸都不能补救，拒鼓。"
+          },
+          {
+            "id": "05",
+            "result": "00",
+            "why": "只许放，带匣也拒刻。昨日无声未失约，今日仍有摊且无红绸，拒鼓。"
+          },
+          {
+            "id": "06",
+            "result": "10",
+            "why": "茶社准留且带匣，有转卖旧账也能封匣直交，肯刻。昨日无声未失约，今日仍有摊且无红绸，拒鼓。"
+          },
+          {
+            "id": "07",
+            "result": "01",
+            "why": "只许放，带匣也拒刻。昨日无声未失约，今日收空，无红绸也起鼓。"
+          },
+          {
+            "id": "08",
+            "result": "00",
+            "why": "未准留，无转卖旧账且有匣也拒刻。昨日无声未失约，今日仍有摊且无红绸，拒鼓。"
+          }
+        ],
+        "scene": "班主：“阿葵，给茶社留一份雷。石满，劳你打一通开场鼓。”\n荀葵：“茶社应了的，就到雷声收住这儿。”\n她落刀翻刻。班主伸手来接，她把副梨径直封进茶社带来的匣里，递给掌柜。\n“上回那枚，你卖了又退钱。这回省你一道手。”\n石满探头望去，馄饨摊上白汽直冒，市口的绸钩还空着。他把双槌搁回凳上。\n“昨儿咱们走的哑场，今儿人家可还端着热汤呢。这鼓我先不开。”\n掌柜抱着匣子退到幕边。台下有人催场。\n班主（玩家选）——\n“劳管事挨摊捎个话。等红绸挂上再请鼓。”\n“先演一折哑戏，等收了市再放雷。”"
+      },
+      "size": 869,
+      "sha256": "fb4528141991cb10b955f6b3cb08e30a9910c7090b6a8cd8ba862e7f45473c05",
+      "trace": []
+    },
+    "rhrbh": {
+      "text": {
+        "decisions": [
+          {
+            "id": "01",
+            "result": "11",
+            "why": "茶社明许留雷，班主无旧账，可转交。昨日逐摊说完才响，今日挂了红绸。"
+          },
+          {
+            "id": "02",
+            "result": "01",
+            "why": "虽获明许，班主卖过代管的副梨，退钱也不能经手，又无匣直交。昨日先说遍才响，今日有红绸。"
+          },
+          {
+            "id": "03",
+            "result": "11",
+            "why": "茶社明许且带匣，可绕过有旧账的班主直交。昨日先说遍才响，今日有红绸。"
+          },
+          {
+            "id": "04",
+            "result": "10",
+            "why": "茶社明许且带匣，能直交。昨日半街未告知就响了，赔礼和今日红绸都补不了。"
+          },
+          {
+            "id": "05",
+            "result": "00",
+            "why": "只许上台，带匣也不能翻刻。昨日无声，今日仍有摊且无红绸。"
+          },
+          {
+            "id": "06",
+            "result": "10",
+            "why": "茶社明许且带匣，能直交。昨日无声，今日仍有摊且无红绸。"
+          },
+          {
+            "id": "07",
+            "result": "01",
+            "why": "未明许留雷，带匣也不刻。昨日无声，今日已收空，无须红绸。"
+          },
+          {
+            "id": "08",
+            "result": "00",
+            "why": "虽无旧账也有匣，仍缺留雷的明许。昨日无声，今日仍有摊且无红绸。"
+          }
+        ],
+        "scene": "“荀葵，给茶社刻一份雷吧。”\n“借梨那天，几位就应了给茶社留一份。”荀葵落刀，刻到雷尾，刀尖一挑，停在师父头一口气前。\n班主伸手去接。她把副梨径直封进匣里，交给茶社掌柜。“上回你退了钱，我可没说下回还让你拿。”\n“石满，起鼓！”\n“青杏——”市口两根光杆间，嫂子正踮脚招客。\n石满把双槌搁上鼓架。“昨儿咱们光比画，今儿可是真要响。还有人在摆摊，红绸呢？这鼓我不打。”\n台下有人带头跺起了脚。班主抬手——\n「我先清唱一段，劳管事挨摊说完挂绸！」\n「今儿收了市再开场，诸位留好脚底下那声雷！」"
+      },
+      "size": 817,
+      "sha256": "128ed7a6013588861adfc6a404faae90d406526d65c1426a6d7ae3e2e337e08f",
+      "trace": []
+    },
+    "rguss": {
+      "text": "## 交接原话\n\n**甲稿**　八份过往内没找到会让两人做出不同动作的歧义。「失约」单看容易让人去查班主答没答应，紧跟着的判法已经排除了这种读法。可拿 03、04 对读。即使都没亲口许诺，走完才响，石满打，走到半路就响，赔礼后他仍拒。荀葵两次都刻。建议把记录名改为「排练是否抢在逐摊通知完成前放响」，免得摘走一句就丢了判法。\n\n**乙稿**　也没找到能让两种读法都成立的例子。「昨日第一声前若没走完」容易误伤哑场，后句「昨日没响或通知到位」已说清。可拿 05、07 对读。两次昨天都没报信也没响，今天都没红绸，有摊就搁槌，收空就打。两次都有匣，茶社都只许上台，荀葵都不刻。「今儿再来这么一回」建议改成「今儿没说遍就响，明儿开场鼓你另请人」，免得玩家以为非得烫着人才算。\n\n甲写「她替别家翻刻」，乙省了「她」。题内旧事只有这一桩，八例也没给出另一位刻音师的旧账，不能据此判两稿结果不同。若以后会写别人的副梨，需先定这条旧账的范围。\n\n两稿均能还原，按荀葵、石满顺序，01 至 08 依次为 **11、01、11、10、00、10、01、00**。01 到 02 看退钱能否恢复信任，02 到 03 看直交能否绕开班主，05 到 06 看有匣能否代替许可。\n\n## 第 06 份续场\n\n四段均读作 **10**。荀葵有借梨约定和亲历的旧账作依据，石满能从台上看见摊子和空杆。没人预先谈妥新条件，选项都停在放梨前。四段含选项、不计空白均在字数内。\n\n- **甲一**　荀葵惦记喘息却在雷尾收刀，还绕开班主交匣。石满看见白汽和空杆便明确拒打。两人一起被点名也各有主张。班主可亲自找管事，或用哑戏等收市。街尾端汤有昨天的摊主作铺垫，没替管事断言跑到哪了。\n- **甲二**　「省你一道手」配合封匣，把退钱也换不回的信任演出来了。石满搁槌说「先不开」，只拒眼下这通鼓。班主可等挂绸再请，或先演哑戏。「再请」给石满留了答复权。两人都只说自己知道的事。\n- **乙一**　荀葵在第一口气前停刀，自己交匣。石满听见叫卖、看见光杆，明说不打。班主可清唱等通知，或延到收市。观众跺脚是新添的现场动作，没动老梨，但若演成满场齐跺，容易提前响出众人正防着的雷。建议只让前排一人用鞋跟轻点两下。\n- **乙二**　荀葵扣紧才松手，明确拒绝班主经手。石满横搁双槌，反问谁去说了，能读出拒打，也没声称知道台下无人去过。班主可去找管事，或先唱到收市。建议把「末一声跺脚刚收」改为「刻到最后一道脚步纹」，避免音效误放原梨。若搁槌动作不醒目，补一句「这通我不打」。\n\n## 编剧取舍\n\n排练我偏爱乙。跑到半路还能催放，玩家会亲眼看见街尾那半条街为什么值得等。续场我选甲一。荀葵对着没刻的梨纹说话，石满盯着还冒汽的汤锅，两个人各有舍不得的东西。若要更清楚地接回旧账，可借甲二那句「这回省你一道手」。这些取舍不改变上述判定。",
+      "size": 1137,
+      "sha256": "f5a1604241cf550fa3060b633320338123e7ca78568bcfc18de69461067c6a34",
+      "trace": []
+    }
+  },
+  "frozen": {
+    ".agents/skills/cgame-design/SKILL.md": "97bf65345e648e75da23a1f4dd476c05da4674f9aa2d83b97d05acb771e31262",
+    ".agents/skills/cgame-design-research/SKILL.md": "e06aebdcbc32338028a741f3e79635ce62f3a387e747fdc15102ccf221c09d40",
+    ".agents/skills/cgame-design-review/SKILL.md": "ad7a2f62140584b3a928a6c05051122e5c2fd0911d7e7b28d87ea1e09f3402e9",
+    "knowledge_base/design/common/core.md": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891",
+    "knowledge_base/design/common/glossary.md": "fe2170cce30103c2c8ab7ab0ffb05d6afbee6940a53ceddfa12af5295f46142b",
+    "knowledge_base/design/common/philosophy.md": "132066faff9199e71b661931fe3a346135a4785b7cec8d518972aca340b2ef32",
+    "knowledge_base/design/common/principles/agency.md": "1772b7531791cf9c4d8b31fc45669d11f35e540b39da650ad4218a1fcf3b1f92",
+    "knowledge_base/design/common/principles/attention.md": "5c8a4c198bed841c93900a642430c3723080a5d946f102c62fdd7a2ed8c8b337",
+    "knowledge_base/design/common/principles/balance.md": "6981f38e07ed3e8582ca15d34d233d41dd55f928efb7c7e10cc53a5548fc0f61",
+    "knowledge_base/design/common/principles/challenge.md": "20f3a0efd31840bf62ae05ff71bf181dec0b395146ed799af9b1378c5151555a",
+    "knowledge_base/design/common/principles/coherence.md": "f709a2827fcc4f5864753d70fd8a4305f09ee7a3a3e76b2497198e87f1415e21",
+    "knowledge_base/design/common/principles/consequences.md": "abc3679b8fe16ddf3fdb90b96817c4762126741d9151089d006f59825515c7c2",
+    "knowledge_base/design/common/principles/expectation.md": "ac9408201fb82009ab3a0422e429e10f4b97eccf06e8f68a0cebf072aefc9d30",
+    "knowledge_base/design/common/principles/feedback.md": "54d02de568f877ce87e0c1efc317b553a174bc1b8da727dccf5fe54cafa51541",
+    "knowledge_base/design/common/principles/motivation.md": "0412cb464bed7f2f6aac1755c1009d27a5081236198e54eb743509db2a0e8914",
+    "knowledge_base/design/common/principles/variation.md": "5d1cff6b17c65725dc947042e47a276b2499cf79745deefdc48ca97cc2205b58",
+    "knowledge_base/design/common/README.md": "681f87580083f8cf48d9710225585b9540f83b4b112c3198225643837554c424",
+    "knowledge_base/design/common/topics/agency/model.md": "268963c71f5286772586a591c020fa36d09998719787d6f81502ff5b6a004608",
+    "knowledge_base/design/common/topics/agency/patterns.md": "36007e3bd29f707726a29881bcab054be91ad40bb56dea12d43a8fd7e92aa90e",
+    "knowledge_base/design/common/topics/agency/radio.md": "41935b7b8567e459d94d56add50778cab481e493392a21822adcf00f18967fe6",
+    "knowledge_base/design/common/topics/agency/README.md": "ff9b7d030acac506c02aadcd50cd75897db17c09473571e652c158f019c437a8",
+    "knowledge_base/design/common/topics/discovery/case.md": "032fed247b844dd57d8e9084baade71dbe23409e44e4ababedc07d3fc3863abd",
+    "knowledge_base/design/common/topics/discovery/model.md": "1951dd3fb32c6aecf29d590b32887b2ce3a398775d9c42da774c54c58a9aa2c8",
+    "knowledge_base/design/common/topics/discovery/patterns.md": "5f47a01343b63e44c745fe1b30385c222a53486b29b4322ec35322c7a9b15fff",
+    "knowledge_base/design/common/topics/discovery/README.md": "6bd7db1d5fd8c178b1707032ec02c48d83f58e8abc261b44e19cb73f16f9a333",
+    "knowledge_base/design/common/topics/order/case.md": "0b12fa04212c7b57ec8ff0e6b94dc23fee0b5251d43cd838bc9eef063e03bbe9",
+    "knowledge_base/design/common/topics/order/model.md": "14ee01ae037cbe72328f14a616a7801157108e6115204882783344b6b238ef19",
+    "knowledge_base/design/common/topics/order/patterns.md": "34317d270bc6dfb26379f57b79267ded2304a0f3dac73a4b1941b7e378f70adc",
+    "knowledge_base/design/common/topics/order/README.md": "286a29ce142a38fcd6a70cca038ef885e51bbc0a405675e7d6547636f861249b",
+    "knowledge_base/design/common/topics/relationships/case.md": "56cf45fd9cee09d0fab83d22887002849ce22383a3d30c0765b687a8eb9cd106",
+    "knowledge_base/design/common/topics/relationships/model.md": "8ee97999da83a6437218fc32a7e0bd998b0a93bb6f32e6829033b40a5b3436d8",
+    "knowledge_base/design/common/topics/relationships/patterns.md": "3bac45a61a358d365b33ba4453ef7b57915a3cacf98e543c1bc2c69339d59f64",
+    "knowledge_base/design/common/topics/relationships/README.md": "9fb3efde0e84b82cd698a1e0986315c16851f03a80edf55a179aaa11120c3347",
+    "knowledge_base/design/common/topics/resources/case.md": "a4504dab100c0d825a97068297963d4a7625648ba1307432ff1f5da69b53e5e6",
+    "knowledge_base/design/common/topics/resources/model.md": "a1a29458167aceb4389dc0d0bed9e7959a82471cf042ae856907b083189d700b",
+    "knowledge_base/design/common/topics/resources/patterns.md": "cf08e926e94b3793a7d59678d4bf863d39a2f0d6a84a4be968f8e429bd7737bf",
+    "knowledge_base/design/common/topics/resources/README.md": "821adcfbf62d0d4238bf67ce9ecd4f46059998b7e57fe722d69c35d7dd20906b",
+    "knowledge_base/design/research/chapters/advanced_narrative_toolbox.md": "99e5dd24ac298e7f8f773ba37bf73045a4ffbf3974f38f931ffedb782fdf053e",
+    "knowledge_base/design/research/chapters/art_of_game_design.md": "a7a80ebf0fac3eac2e552ce486c22ccd5944119a63a1ce11dcae67d9ac191119",
+    "knowledge_base/design/research/chapters/designing_games.md": "687dd133af6be9030e09035b56cac809f3ca59188c359082c25488241302be05",
+    "knowledge_base/design/research/chapters/game_balance.md": "60a56e74301059aa6d2b9caab8558fba18f4e95e8a9dfa19ec4045596e744c56",
+    "knowledge_base/design/research/chapters/game_design_workshop.md": "cde5a78abeefd999ae2f8a19122510d009c81c5fce6999d390388919c96cd4ca",
+    "knowledge_base/design/research/chapters/game_mechanics.md": "1d8a6cfb53b88edc886425808705bd818266a2c3acd47a214685094a92bd7ecb",
+    "knowledge_base/design/research/chapters/game_writing.md": "3ab7ee5a700b3f8713d228b847c9892126ac895002a62a8a6eeb74f1281516a9",
+    "knowledge_base/design/research/chapters/interactive_storytelling.md": "bcc1c9b93681f011e4697e53c8f35971f48f023ba8894b9e4565e6f669c625d2",
+    "knowledge_base/design/research/chapters/narrative_toolbox.md": "54bc8ffed35b6e85c25748352e8843eb56d628a7794cd5cf4951b4e2aa2582c0",
+    "knowledge_base/design/research/chapters/procedural_generation.md": "408c9531fd28cdc4c976c3c4593ded0b993059e30efba240698aad1548ed0e64",
+    "knowledge_base/design/research/chapters/procedural_storytelling.md": "9fc394aa25490b59fc2106bcfb5e45fc7de7855a2e668fbd96c3252cf6d6598f",
+    "knowledge_base/design/research/chapters/README.md": "2c821282c14ee9bc5556449869ea8838f3cd291f5e7a5d110efc551ea77c75d4",
+    "knowledge_base/design/research/chapters/systems_approach.md": "f7a3379bd232987fcce6601268717fa7b4466e34cf072941833f6c1316e123d2",
+    "knowledge_base/design/research/chapters/writing_for_games.md": "38a5166744013c926d4e93d602325157f1d2f6a5fd4d29c14e8c099ed70f4033",
+    "knowledge_base/design/research/coverage.md": "bcf8a7dc2d67a9f2cfe10993d30b091ef6f5063d31aa9d911ae925d940b06f42",
+    "knowledge_base/design/research/deep/experience.md": "392ee6aa39e9e87165ac06628ac171e6bd21968ab9733b856fda8065019d707e",
+    "knowledge_base/design/research/deep/judgement.md": "488871a87e66dda7ef9c03e254cd9ed2dee8a32de343395aa9ed4421a1b1e33b",
+    "knowledge_base/design/research/deep/narrative.md": "55320e8b988706d725c1d0c9e9f14277698a4e9f7f4889614afbfc79273d15fd",
+    "knowledge_base/design/research/deep/README.md": "4b1d2e19a35fe6652deb74008e706a4046bd138d7d54b25194d4f8540c1129e6",
+    "knowledge_base/design/research/deep/systems.md": "e4a74c64bd723c2aaa54f555f4ced0144b83f167a3f61157caaa09c70ea82ece",
+    "knowledge_base/design/research/discovery/interface.md": "335e261d180978f9a0eac011e4d9917f776ad5f7ca22a463851d8c15321929a7",
+    "knowledge_base/design/research/discovery/metrics.md": "7781d4e8b8d32b9fa8370afa279133f5fe0c923eb128984c0d0d3b20cfd22d39",
+    "knowledge_base/design/research/discovery/moments.md": "608a22406f4cded638bbc72e466fc57ba4a57ce3fa9aa7c919b1719def92ba66",
+    "knowledge_base/design/research/discovery/people.md": "48eeab025435786664899638ef6c285cafadc2671b0ff0b7fbf81d390f9bd954",
+    "knowledge_base/design/research/discovery/playtest.md": "282dc92e2b75ef107212327f6ebc8f3a7e66f308437e6d55b85b7e4545d7d849",
+    "knowledge_base/design/research/discovery/README.md": "6d69844476692b54bc976a1584b096e9bb15a9c19700147245276a688c04146f",
+    "knowledge_base/design/research/discovery/space.md": "a77bcf30895d272253ad677ad14976edfc75849915234574f32a7959a61ed899",
+    "knowledge_base/design/research/discovery/studies.md": "588ba3b1202c79bca665cee14cb591b402e563be1d833e146b429c6ef5b9771e",
+    "knowledge_base/design/research/discovery/transfer.md": "4d812779bcfc5a95ee5a53376ac4af61c3ad856215c52c522b625b8ed4162fad",
+    "knowledge_base/design/research/evidence.md": "9d267f34754db529f5c1c83093fab0f73620ea9dd9f7a885c76959a5e8c826e7",
+    "knowledge_base/design/research/order/adaptation.md": "964680b78bb8db393847480e6555b77e29a66515b77b3396f95dcd51ea1ff87a",
+    "knowledge_base/design/research/order/audit.md": "70543cf46c79fb821328ba00ccf338c24c6de5fba0ca9a01ce9d9721ff1d32e8",
+    "knowledge_base/design/research/order/character.md": "fa64dc35dfcce0e3ffeb72ff3b1d10c3db8a9965fd5b83d3d48e19761367b0b0",
+    "knowledge_base/design/research/order/diagnosis.md": "72aba6706300a35e46c9b5dd8d24da5f8123cf865715bca719e553d43d46dbd1",
+    "knowledge_base/design/research/order/editing.md": "52fff1c55d487b96c27c2e2dd2a52096ea322c9355478b99ef406afae0666fc7",
+    "knowledge_base/design/research/order/handover.md": "e7f9aeb9e5898c78b204b444d58bbc5e8e243eb0a9f54a513102176d8f782b83",
+    "knowledge_base/design/research/order/progression.md": "0ee1a89bd81b8017a8b4665b9ce75fc0ef38a501951938c80b0c45b15fe2cbab",
+    "knowledge_base/design/research/order/README.md": "6e2e645e673691778f32de53f266b44e9916bb74f3c70528389f79c1fd2c2587",
+    "knowledge_base/design/research/order/sequence.md": "c7dfd11e6cdfe23437c24ac97530ca50e3d4915f7b1738f2f6776b0814750937",
+    "knowledge_base/design/research/order/transfer.md": "4768d3c4ad1ffc414ccabbd4a43edd3055e4a0d4a6b42526b228c07ffbf5df78",
+    "knowledge_base/design/research/order/variants.md": "46023c1ceb934a4e47fcb7958f1fe4eca7d2133631aa9ecab933006fb7fc688b",
+    "knowledge_base/design/research/README.md": "8a09a41d8ee1b1cff4a9939510874c5b5e30a81a580c0776946686468f3fc859",
+    "knowledge_base/design/research/relationships/cast.md": "67e22f7464a95f8b529c0d1cdcd3f89356e7e22b475256b6a777a70c0e825842",
+    "knowledge_base/design/research/relationships/closeness.md": "d94bc1d822b6a19c7058022d79be988906835c9bc95341f0a906e385c0c282aa",
+    "knowledge_base/design/research/relationships/history.md": "83ec0784621abdb105156aaa8bb8f2a289ccb58e52d789b5ab13d592293f8fdc",
+    "knowledge_base/design/research/relationships/pressure.md": "70e6196e688ee176057bd3426e21ec33a6f0abe5b6a61aeecac9caa49025e90d",
+    "knowledge_base/design/research/relationships/README.md": "e139f1dd41244710918d8d746ced6db6108a940d2278991d8576ca0792bff820",
+    "knowledge_base/design/research/relationships/social.md": "7153f2bee8c830dc2a77d7ace0ce78064190b5ae42d90feb005811de30bdaddc",
+    "knowledge_base/design/research/relationships/voice.md": "5b89ac61f77a0110ee78d59bf901c3345d3c7726c856e4024f66d02f7f7c62b6",
+    "knowledge_base/design/research/relationships/web.md": "86ed2ce5fd9107bb186744445fc55a0dcf80241831f0e599249d2b809c236205",
+    "knowledge_base/design/research/resources/economy.md": "f1c7216429643ad5278aabcc2af6ab3fbc373abca3929eab427d82235dcc2939",
+    "knowledge_base/design/research/resources/flows.md": "e25d8c18ab1173d46ecc20466a9f2b7ddb7ed27e7b7f91deec5dff60b16e6a86",
+    "knowledge_base/design/research/resources/growth.md": "526bd1c19024fcbeb8e1f35e19afb4c49dd5e0ecdaa56845a84eeb985f685863",
+    "knowledge_base/design/research/resources/pace.md": "98e9c4ced36848273f9900b5556fc2de80870a98d32c5ed0fe9a4c0659b18f4d",
+    "knowledge_base/design/research/resources/README.md": "40dddc3c4eb59f80b6bb3f810ae2724fabf03090f15da9af7001df140e48d7dd",
+    "knowledge_base/design/research/resources/roles.md": "997c3e01021735d37bce286c039159f6d07a48ea961f51b8518c8906e19f8b26",
+    "knowledge_base/design/research/round3/audit.md": "5dd25068f3a66a55a522d927d4a296d2311a177a96f2924bc646ff957473e890",
+    "knowledge_base/design/research/round3/choices.md": "f7ce16a63ff1bc0a8b6c9c10c2a5220838cbf491ed13da6ffbd7716a304bc726",
+    "knowledge_base/design/research/round3/dialogue.md": "073ebfb8600b68a14c9cd89cce112b1a732ef4f8e839743f4e66af404da29047",
+    "knowledge_base/design/research/round3/README.md": "59d5468f8bd588019158bdd3f720f9d24d17a3764de6f70fd013db1f29f0448d",
+    "knowledge_base/design/research/round3/roles.md": "519a5d671c21b010235153306f4bb4fe60310f6a763aa67167c9e51ac419e9f7",
+    "knowledge_base/design/research/round3/systems.md": "c365ea7273fa75214c0b49566046bd9019be765760149edad1801ef5feb79b2e",
+    "knowledge_base/design/research/sources.md": "cdc4224ca9c9afab6e0ef0457e1a2176d40a0e36af86119b72153fe072539870",
+    "knowledge_base/design/research/standards.md": "60cce2db0c4c6bfa54d17d924b80d47421f5b2e1cf70aae129dfa7a2e1b42874"
+  },
+  "materials": {
+    ".agents/skills/cgame-design-research/SKILL.md": "---\nname: cgame-design-research\ndescription: 研究游戏策划问题、比较书中观点与试玩证据、维护 CGame 公共知识和项目知识。用于判断一项主张能否成立及迁移，或制定检验方案。\n---\n\n# 研究能改变取舍的问题\n\n建设知识库时先读[纲领](../../../knowledge_base/design/charter.md)和[进度](../../../knowledge_base/design/research/README.md)。从[术语表](../../../knowledge_base/design/common/glossary.md)找同义概念。查原意，先用已有的小节名和检索词核对定义及其上下文，必要时补查图表和译名。查反例，再去[章节索引](../../../knowledge_base/design/research/chapters/README.md)找相邻概念或尚未读过的章。连续命中同一段时合起来读。只分析给定材料时，未见原始记录就标明缺口。\n\n先说清哪项设计决定取决于这个结论。保留材料里能直接核对的事实和适用条件。区分谁在何时观察或报告了什么、作者怎样解释、哪些是自己的推论。几项条件一起改变时，提出另一种也能解释现象的原因，找一次能把两者分开的比较。写出会支持、削弱或缩小主张的结果，以及由此改变的建议。\n\n维护时按[编写规范](../../../knowledge_base/design/research/standards.md)更新同一问题的主条目、证据定位及相应进度。单一项目的假设和实测留在项目区，跨书分歧保留适用边界。分析材料本身不要求改动仓库。\n",
+    ".agents/skills/cgame-design/SKILL.md": "---\nname: cgame-design\ndescription: 为 CGame 或指定的游戏构思、比较和细化可玩的设计，适用于新玩法、任务、叙事与系统提案。已有方案的独立评审和知识库研究另有入口。\n---\n\n# 写出玩家可以亲身经历的一段设计\n\n在 CGame 内先读[目标](../../../knowledge_base/design/README.md#游戏设计目标)、[常驻摘要](../../../knowledge_base/design/common/core.md)，从[项目知识](../../../knowledge_base/design/project/README.md)核实已有能力与待定事项。为别的游戏工作时以该游戏的目标、事实和限制为准。材料齐备时直接使用。\n\n从一次具体经历起笔。谁在乎什么，想自行决定哪一步？写到玩家眼前看得见的东西、手上能做的动作和接着发生的变化。让另一种合理的意图也走一遍。同伴愿不愿意帮忙，先写他答应谁做到哪一步，何时破例或不再算数。若要写网状叙事，追到另一件事中有人据此改变行动的时刻。再走一条他没有得到消息的路，核对他会说什么、会做什么。\n\n用同一体验目标比较更省的写法。方案若依赖玩家提前知道某件事，交代他从哪儿知道。若依赖未确认的制作能力，说明条件不成立时还能保住什么。先检验最可能迫使别处重写的假设。给出能实际走一遍的起点、操作和观察，讲清哪种结果会让你换方案。创作提案与现有实现分开写。\n\n需要更多依据时，从[公共索引](../../../knowledge_base/design/common/README.md)按问题查。筹划与承诺查[选择的写法](../../../knowledge_base/design/common/topics/agency/patterns.md)。换序、半途离开或办不成事，查[排演办法](../../../knowledge_base/design/common/topics/order/patterns.md)。遇到资源争用、成长和补救，查[花费和断路](../../../knowledge_base/design/common/topics/resources/patterns.md)。要交给别人续写，查[人物交接](../../../knowledge_base/design/common/topics/relationships/patterns.md#留给下一位编剧的几句话)。断言某种顺序必需时，用相反顺序试一次。找到能区分方案的依据就停止扩读。\n",
+    "knowledge_base/design/common/core.md": "# 策划常驻摘要\n\n**L0 与 L1 候选**　先核实项目目标与事实。只展开会改变决定的条目。\n\n## L0 判断标准\n\n- **从玩家的处境开始。** 玩家此刻知道什么、在乎什么、想做什么？哪件事该由他决定？希望他当时经历什么，后来记住什么？\n- **把成本花在重要的差别上。** 拿掉它，谁会失去什么机会，连没选这条路的人也会受影响吗？保留它会挤掉什么？比较一个更简单的方案。\n- **给判断留下修正的机会。** 分开记录设计意图、规则事实、实际行为、玩家自述和我们的解释。还有什么解释？看到什么会改主意？[展开判断依据](philosophy.md)\n\n## L1 按问题展开\n\n| 想解决的问题 | 先分辨什么 |\n| --- | --- |\n| 怎样让玩家亲身经历一个主题 | [他会反复做什么，从中读出什么？](principles/coherence.md) |\n| 玩家总做同一件事 | [享受过程、追逐结果，还是怕损失？](principles/motivation.md) |\n| 玩家做了意外的事 | [他原以为会怎样，凭什么？](principles/expectation.md) |\n| 一直失败或轻松过关 | [考到了想考的本事吗？](principles/challenge.md) |\n| 选项不少却没得选 | [谁定目标，何时能准备或改选，实际改变了什么？](principles/agency.md) |\n| 大家都选同一条路 | [别的路何时值得选，当时还走得通吗？](principles/balance.md) |\n| 初始差距越来越大 | [结果怎样改变下一次的机会？](principles/feedback.md) |\n| 两条路再次汇合 | [谁知情，哪些承诺仍会影响将来？](principles/consequences.md) |\n| 关键内容被错过 | [当时忙什么，错过后能否补救？](principles/attention.md) |\n| 每局不同却玩起来一样 | [哪些变化常遇到，又值得换一种应对？](principles/variation.md) |\n\n查异译或术语用[中英术语表](glossary.md)。证据不足时标明假设和适用范围。\n",
+    "knowledge_base/design/common/glossary.md": "# 策划中英术语表\n\n[公共知识](README.md) · [书目与版本](../research/sources.md) · [研究计划](../research/README.md)\n\n**公共策划知识检索词 · 2026-12-16**　中文首选词用于团队写作。概念 ID 链接到解释该问题的条目。同一个问题可以涉及多个概念。需要分辨作者原意时，查[角色与关系](../research/relationships/README.md)、[资源与成长](../research/resources/README.md)、[线索与发现](../research/discovery/README.md)、[换序与知情](../research/order/README.md)、[第三轮研读](../research/round3/README.md)、[第二轮研读](../research/deep/README.md)和[首轮记录](../research/evidence.md)。标有「团队检索词」的名称用于查找我们的归纳。\n\n## 玩家与选择\n\n| 中文首选词与英文原词 | 概念 ID | 需要分辨的问题 | 原文定位 |\n| --- | --- | --- | --- |\n| 玩家能动性 · Player Agency | [`player_agency`](principles/agency.md) | 哪项决定何时交给玩家？玩家能否辨认自己的影响？ | [Boon 与 Sylvester 的定义及译名](../research/round3/choices.md#一句告别需要改变下一幕吗) · [Sellers 的玩家目标](../research/round3/systems.md#谁给了目标) · [卷末词表](../research/deep/narrative.md#谁在决定故事) |\n| 能动感 · Sense of Agency | [`sense_of_agency`](principles/agency.md) | 玩家在多大程度上感到结果由自己的行动造成？ | Game Writing 第 5 章 |\n| 玩家自由度 · Player Freedom | [`player_freedom`](principles/agency.md) | 玩家能否偏离指引，自行决定接下来做什么？ | Game Writing 第 5 章 |\n| 有意义的选择 · Meaningful Choice | [`meaningful_choice`](principles/agency.md) | 当下和以后有什么值得权衡的差异？另查「有实际影响的选择」和「玩家觉得有分量的选择」。 | The Art of Game Design 第 13 章、Game Balance 第 9 章、[Game Writing 第 3、18 章的异译](../research/round3/roles.md#阅读范围与译名) |\n| 明确目标 · Explicit Goal | [`explicit_goal`](principles/motivation.md#当系统只能数次数) | 游戏提了什么要求？与玩家是否想做分开看。 | [Advanced Game Design 第 3 章](../research/round3/systems.md#谁给了目标) |\n| 自定目标 · Implicit Goal | [`implicit_goal`](principles/agency.md#谁能定目标和改结果) | 玩家还能自设什么追求或限制？这里的隐含目标由玩家提出。 | Advanced Game Design 第 3 章 Player Goals |\n| 游戏外的信息 · Metagame Information | [`metagame_information`](principles/expectation.md#反复走向一扇锁住的门) | 哪些判断来自预告、其他游戏或朋友？另查「游戏超信息」。 | [Designing Games 第 5 章](../research/round3/choices.md#引导在什么时候变成替人作主) |\n| 决策范围 · Decision Scope | [`decision_scope`](../research/round3/choices.md#哪些未知值得保留) | 一次决定需要多少思考？与后果波及多远分开查。 | Designing Games 第 5 章 |\n| 心智模型 · Mental Model | [`mental_model`](principles/expectation.md) | 玩家认为规则如何运行？ | Advanced Game Design 第 4 章 |\n| 奖励与动机的一致性 · Rewards Alignment | [`rewards_alignment`](principles/motivation.md) | 奖励让人多做了什么？这与原本想做的事有多接近？ | Designing Games 第 8 章 |\n| 注意力 · Attention | [`attention`](principles/attention.md) | 当时还有什么要求玩家分心？ | Writing for Games 第 6 章 |\n| 游戏主干 · Game Spine | [`game_spine`](principles/attention.md#谁需要指路) | 哪些事是通关必经的？ | Game Writing 第 5 章 |\n| 黄金路径 · Golden Path | [`golden_path`](principles/attention.md#谁需要指路) | 指示低风险高收益路线会不会暗示别的立场不受支持？ | Game Writing 第 5 章 |\n| 游玩契约 · Play Contract | [`play_contract`](../research/round3/roles.md#玩家能把主角演成谁) | 玩家受邀决定主角是谁，还是演绎一个已知人物？ | Game Writing 第 18 章 |\n| 挑战与学习 · Challenge and Learning | [`challenge_and_learning`](principles/challenge.md) | 过关、学会、变强和觉得值得怎样区分？英文为团队检索词。 | Designing Games 第 3 章、Game Design Workshop 第 9、11 章 |\n| 参与门槛与无障碍 · Accessibility | [`accessibility`](principles/challenge.md) | 最低技巧要求与视听、认知、操作支持要分别核查。 | [两种用法](../research/deep/experience.md#挑战与学习)及[谜题是否有处下手](../research/discovery/space.md#怎样让玩家有地方下手) |\n\n「玩家自主权」「主动权」「玩家主体性」都可查玩家能动性。《体验引擎》第 4 章中文 `text/part0009_split_003.html` 将 Agency 译作「代理权」。《游戏设计中的程序化叙事》第 19 章中文 `index_split_071.html` 用「玩家自主权」讨论发起时机。「奖励一致性」可查 Rewards Alignment，见《体验引擎》第 8 章中文 `text/part0009_split_007.html`。\n\n## 机制与系统\n\n| 中文首选词与英文原词 | 概念 ID | 需要分辨的问题 | 原文定位 |\n| --- | --- | --- | --- |\n| 游戏机制 · Game Mechanics | [`game_mechanics`](../research/evidence.md#体验目标) | 哪些规则、流程和数据决定游戏如何运行？ | Game Mechanics 第 1 章 |\n| 游戏动态 · Dynamics | [`dynamics`](../research/evidence.md#体验目标) | 在 MDA 框架中，玩家输入和机制相互作用，随时间产生怎样的行为？ | Advanced Game Design 第 3 章 |\n| 涌现 · Emergence | [`emergence`](principles/feedback.md) | 哪些局面由规则组合在游玩过程中产生？《游戏机制》中文译本用「突现」。 | Game Mechanics 第 2 章 |\n| 反馈回路 · Feedback Loop | [`feedback_loop`](principles/feedback.md) | 结果如何改变下一次的条件？ | Game Balance 第 2 章 |\n| 正反馈回路 · Positive Feedback Loop | [`positive_feedback_loop`](principles/feedback.md) | 会不会放大原来的变化？「正」描述作用方向，与玩家是否喜欢结果无关。 | Game Balance 第 2 章、Game Mechanics 第 3 章 |\n| 调节回路 · Balancing Loop | [`balancing_loop`](principles/feedback.md) | 变化如何抵消偏离，延迟会带来什么？也可查负反馈回路。 | Advanced Game Design 第 7 章 |\n| 渐进型游戏 · Games of Progression | [`games_of_progression`](../research/deep/systems.md#推进何时改变了玩法) | 怎样预先安排挑战次序？同词也用于谈角色成长。 | Game Mechanics 第 2 章，中文 `OEBPS/text00008.html` |\n| 情境平衡 · Situational Balance | [`situational_balance`](principles/balance.md) | 在什么条件下改选才值得？ | Game Balance 第 23 章 |\n| 机会成本 · Opportunity Cost | [`opportunity_cost`](principles/balance.md) | 现在拿到这项好处，要放弃哪种将来的机会？ | Game Balance 第 23 章 |\n| 构筑可行性 · Levels of Viability | [`build_viability`](principles/balance.md) | 一般玩家能否用这套搭配走完全程？ | Game Balance 第 9 章 |\n| 支配关系 · Dominance | [`dominance`](principles/balance.md) | 在给定目标下处处不差和平均更优有何不同？检索占优、弱支配。 | Game Balance 第 25 章、The Art of Game Design 第 13 章 |\n| 程序化生成 · Procedural Generation | [`procedural_generation`](principles/variation.md) | 生成结果在哪些方面有变化，又须保证什么？ | Procedural Generation in Game Design 第 1、2 章 |\n| 分支汇合 · Branch Convergence | [`branch_convergence`](principles/consequences.md) | 不同历史共用场景时还要保留哪些差异？英文为团队检索词，原书也使用 parallel paths。 | Game Writing 第 4 章与[第 14 章复算](../research/round3/dialogue.md#同到终点能共用哪一句)、Interactive Storytelling 第 9 章 |\n\n## 设计与验证\n\n| 中文首选词与英文检索词 | 概念 ID | 需要分辨的问题 | 原文定位 |\n| --- | --- | --- | --- |\n| 玩家体验 · Player Experience | [`player_experience`](philosophy.md#从玩家的处境开始) | 预期中的感受和实际发生的事件有何区别？ | Game Design Workshop 第 1 章 |\n| 核心体验 · Essential Experience | [`essential_experience`](philosophy.md#从玩家的处境开始) | 换一种表现形式后，最想保住的感觉是什么？ | The Art of Game Design 第 2 章 |\n| 规则与表达 · Design Coherence | [`design_coherence`](principles/coherence.md) | 各种要素怎样共同表达主题，反差何时有意义？英文为团队检索词。 | The Art of Game Design 第 5、6 章、Game Mechanics 第 12 章 |\n| 感官表现与情感反应 · Aesthetics | [`aesthetics`](principles/coherence.md) | 四元组与 MDA 该查的是呈现本身，还是它希望引起的感受？ | [同词的两种含义](../research/deep/judgement.md#同一主题需要处处一致吗) |\n| 设计取舍 · Design Trade-offs | [`design_tradeoffs`](philosophy.md#把成本花在玩家在乎的差别上) | 为了保留一项差异，玩家与制作团队分别付出什么？英文为团队检索词。 | Interactive Storytelling 第 13 章 |\n| 试玩测试 · Playtesting | [`playtesting`](philosophy.md#给判断留下修正的机会) | 哪种可观察的结果会让我们换方案？ | Game Design Workshop 第 9 章 |\n\n## 选择专题\n\n| 中文检索词 | 概念 ID | 何时查 |\n| --- | --- | --- |\n| 选择的时间线 · Choice Timeline | [`choice_timeline`](topics/agency/model.md) | 把实际规则与玩家理解分别放回当时 |\n| 选择的设计方法 · Choice Design Patterns | [`choice_patterns`](topics/agency/patterns.md) | 比较预告、承诺和汇合的不同写法 |\n| 电台案例 · Radio Case | [`radio_case`](topics/agency/radio.md) | 推演匿名、邀约和另一项心愿怎样互相影响 |\n\n这三个英文名是团队检索词。对应模型和方法是跨书归纳，案例为原创假设。\n\n## 任务换序与角色知情\n\n| 中文词与英文检索词 | 概念 ID | 何时查 |\n| --- | --- | --- |\n| 任务顺序 · Task Order | [`task_order`](topics/order/model.md) | 任务依赖、任意顺序、提前完成、卡关、死路、软锁、还能行动却无解 |\n| 任务结构与游戏空间 · Mission and Game Space | [`mission_structure`](topics/order/model.md#哪些事真的依赖另一步) | 能否提前到地点、提前办成事。另查主任务、线性任务、Quest、Task |\n| 知识区间 · Knowledge Interval | [`knowledge_interval`](topics/order/model.md#知道答案以后还缺什么) | 角色已知哪些事、哪些话不再合适。查[知识网和知情的前提](../research/order/adaptation.md#先知道答案还问不问) |\n| 角色记忆 · Character Memory | [`character_memory`](topics/order/patterns.md#只改变他看不见的事) | 缺席、目击、转述、未送达、可推断。查[响应规则与记忆](../research/order/adaptation.md#谁能接话谁会记住) |\n| 换序排演 · Order Checks | [`order_checks`](topics/order/patterns.md) | 交错、漏做、重访、读档、撤销、打断、跳过与重复发放 |\n| 纸鸟案例 · Paper Bird | [`paper_bird`](topics/order/case.md) | 没有对白时怎样查资源消耗、行动次序与后来者的见闻 |\n\nTask Order、Order Checks、Paper Bird 是团队检索词。任务结构的用法有别于按序的线性任务。*Mission* 的两种用法见[空间关系](../research/order/progression.md#先走到另一边有几种用处)和[术语对照](../research/order/diagnosis.md#目标变了谁来收尾)。\n\n## 线索与发现\n\n| 中文词与英文检索词 | 概念 ID | 何时查 |\n| --- | --- | --- |\n| 发现备选办法 · Option Discovery | [`option_discovery`](topics/discovery/model.md) | 没看见、没看懂、误解前提、以为必须、知道太迟、知情放弃 |\n| 线索与试玩 · Discovery Checks | [`discovery_checks`](topics/discovery/patterns.md) | 初见、引导、使用率、机会、分母、重复点击、退出、自发提及和追问 |\n| 帷幕后的一张相片 · Curtain Photo | [`curtain_photo`](topics/discovery/case.md) | 同样的动作有不同意图，误选也能成功 |\n| 象征词汇表 · Metaphor Vocabulary | [`metaphor_vocabulary`](../research/discovery/interface.md#哪些东西真的能用) | 物件能认出，哪些用途真的实现了？也查隐喻 |\n| 视觉层次 · Visual Hierarchy | [`visual_hierarchy`](../research/discovery/interface.md#为什么上了美术反而找不到路) | 成品里找不到灰盒中走过的路，相对可见度与绝对限制 |\n| 冗余 · Redundancy | [`redundancy`](../research/discovery/interface.md#第二句话什么时候有用) | 同类、可变和被动冗余。搜 homogenous、diverse、passive，判断该换方式还是迟些说 |\n| 微影响 · Nudging | [`nudging`](../research/discovery/interface.md#第二句话什么时候有用) | 也查助推、默认选项、间接控制。与[启动效应](../research/discovery/studies.md#先读到一个词就会按暗示行动吗)分开看 |\n| 映射 · Mapping | [`interface_mapping`](../research/discovery/moments.md#按下去是已经办妥还是刚发出请求) | 输入、菜单、世界、回应各在哪一步改变。另见[操作互斥](../research/discovery/interface.md#玩家已经想做却没能做成) |\n| 兴趣曲线 · Interest Curve | [`interest_curve`](../research/discovery/moments.md#记得某一刻能证明看见提示吗) | 场面记得清，能否据此推断听见了某句话 |\n| 抽样偏差 · Sample Bias | [`sample_bias`](../research/discovery/metrics.md#哪些依据能支持这些比较) | 谁被挑来试玩，谁能进入下一步，相关性与因果关系 |\n\n本表前三个英文名为团队检索词。Accessibility 在谜题里也译作「可达性」，查能否想出第一步。要查规则上还有没有路，见[任务顺序](topics/order/model.md#还能操作就还有解吗)。\n\n## 资源经济与成长\n\n| 中文词与英文检索词 | 概念 ID | 何时查 |\n| --- | --- | --- |\n| 资源流 · Resource Flow | [`resource_flow`](topics/resources/model.md) | 资源由谁获得、占用、归还、使用或失去，能否按期交付 |\n| 资源检查 · Resource Checks | [`resource_checks`](topics/resources/patterns.md) | 追查死路、共享人手、截止时刻、补救、重复领奖和洗点 |\n| 双色印台 · Two-Tone Press | [`two_tone_press`](topics/resources/case.md) | 知道结果时各有办法，能否在还不知道时保证成功 |\n| 内部经济 · Internal Economy | [`internal_economy`](../research/resources/economy.md#产量更高为什么反而交不出货) | 来源、消耗器、转换器、交易器。另查 source、drain、sink、converter、trader |\n| 资源转换与交易 · Conversion and Trade | [`conversion_trade`](../research/resources/flows.md#花钱总能换来东西吗) | 货币与物品是否退出流通，商人要不要有存货。另查兑换、回收 |\n| 延迟与队列 · Delays and Queues | [`delays_queues`](../research/resources/flows.md#一份人手被预订了两次) | 同时受理与依次处理、抢用最后一份、部分扣除、延迟器 |\n| 边际需求 · Marginal Demand | [`marginal_demand`](../research/resources/flows.md#最后一份为何会升值) | 还缺几份，是否存在不完全替代品、互补品，查 imperfect substitutes、complements |\n| 数值锚点 · Anchor | [`balance_anchor`](../research/resources/growth.md#两种升级该拿什么比) | 选什么量换算，另查基准、比较基准、比较锚点。与概率判断的锚定效应区分 |\n| 成长曲线 · Progression Curve | [`progression_curve`](../research/resources/pace.md#哪条曲线能告诉我们玩家要做多久) | 累计门槛、逐级所需、每次所得、玩家实际行动与升级速度 |\n| 沉没成本 · Sunk Cost | [`sunk_cost`](../research/resources/growth.md#还要用几次才值得投入) | 前置投入、回本、已付不可退和改选时仍要付出的代价 |\n| 虚假的进展 · False Progression | [`false_progression`](../research/resources/roles.md#早晚能拿到能保证这一次吗) | 独立落空、概率、保底与实际可用的兑换。另查期望值与效用、expected value、utility |\n\n「资源检查」和「双色印台」为团队检索词。角色构筑、可行性和机会成本沿用[机制与系统](#机制与系统)中的主条目。另查[属性、专长和职业](../research/resources/roles.md#每个人都需要的能力为什么还能放弃)里的极端投入或放弃，英文常搜 god stat、dump stat。\n\n## 角色与关系\n\n| 中文词与英文检索词 | 概念 ID | 何时查 |\n| --- | --- | --- |\n| 人物关系 · Character Relationships | [`character_relationships`](topics/relationships/model.md) | 同样友善，愿不愿意替对方做主。查失约、偏袒、承诺与许可 |\n| 角色交接 · Relationship Handoff | [`relationship_handoff`](topics/relationships/patterns.md) | 交给下一位作者写对白、动作、重逢、旧事与冲突 |\n| 给我起个头 · Opening Note | [`opening_note`](topics/relationships/case.md) | 一次约定、长期安排和让位，两个原因同时成立 |\n| 角色网络 · Character Web | [`character_web`](../research/relationships/web.md#他信任对方对方未必肯托付给他) | 甲看乙、乙看甲。另查地位、Status、人际关系环状图、Interpersonal Circumplex |\n| 角色转变 · Character Transformation | [`character_transformation`](../research/relationships/pressure.md#是他变了还是我们才看懂) | 角色弧光、人物弧、破例、揭示、惯例与反常 |\n| 承受极限 · Breaking Point | [`breaking_point`](../research/relationships/voice.md#同一份小传能推出几种后续) | 角色小传、人物底线、主导特质、冲突特质。可能与必然 |\n| 回扣 · Callback | [`character_callback`](../research/relationships/social.md#只换词还是连下一步也换) | 角色记忆、旧事重提、回调、复述理由和意外联想 |\n| 社会事实库 · Social Facts Database | [`social_facts_database`](../research/relationships/social.md#生好友的气减五到底减了什么) | SFDB、CiF、好感度、生气、影响规则和先决条件。事件发生与知情 |\n| 同伴反应 · Companion Reactivity | [`companion_reactivity`](../research/relationships/social.md#反复谈到一个话题就能算出何时离队吗) | 插话、摩擦、重复话题、态度、吵架与离队，查 topic-based、Deadfire |\n| 支线浪漫 · Ancillary Romance | [`ancillary_romance`](../research/relationships/closeness.md#想做朋友能玩到哪一步) | 恋爱、亲密与友情、当事人意愿、共同目标、相处的后续 |\n| 历史记述 · Historical Account | [`historical_account`](../research/relationships/history.md#先有一场战役后有报恩的解释) | 传闻、遗存和真实经过。先有事件再赋予解释，另查 historical rationalization |\n\n「角色交接」和「给我起个头」为团队检索词。人物长期记忆要分开查[谁会知道](principles/consequences.md#他没听见也能知道吗)和[哪次约定还有效](topics/relationships/patterns.md#留给下一位编剧的几句话)。\n\n## 同一概念的两种译法\n\n检索「正反馈循环」「正反馈回路」或「强化回路」时，都查 `positive_feedback_loop`。若原文只写 Positive Feedback，须先判断它是否仅指一次[成功提示](../research/deep/systems.md#差距怎样回到下一轮)。以下为两部作品的中英文 EPUB 内部定位，便于核对译名和上下文。\n\n| 作品 | 英文原文 | 中文对照 |\n| --- | --- | --- |\n| Game Balance | 第 2 章 `ops/xhtml/ch02.xhtml` | 「正反馈回路」位于 `ops/xhtml/ch02.xhtml` |\n| Game Mechanics: Advanced Game Design | 第 3 章 `OEBPS/ch03.xhtml` | 「正反馈循环」位于 `OEBPS/text00009.html` |\n",
+    "knowledge_base/design/common/topics/relationships/model.md": "# 两个人都知道，为什么只有一个肯帮\n\n[角色与关系](README.md) · L2 候选 · `character_relationships` · Character Relationships\n\n**先看他在替谁着想，又把哪一步留给谁。** 两个朋友都肯陪玩家去道歉。一个敲门替玩家解释，另一个敲完门就退到旁边。若玩家想亲口认错，第二个人帮得更多。若玩家怕得一句也说不出，第一种帮助可能更体贴。只记下「两人都友善」，写不出这层差别。\n\n## 他对谁负有哪一份责任\n\n试把「师徒感情很深」拆成一场托付。师傅愿把唯一的底稿交给学徒带走，学徒却不肯让师傅代签自己的作品。信任他有能力、愿意跟他亲近、承认他能替我做主，可以分开变化。\n\n- **换一个方向。** 甲愿替乙担责，乙对甲可能只有感激。角色网络（Character Web）能提醒人反过来再问一次。若全队都以玩家为中心，试把玩家拿走。两名队友还会为什么起争执？玩家再回来，能让谁说完、支持谁、隐瞒或证实什么？\n- **换一件事。** 他可以照料生病的朋友，仍不肯替朋友说谎。若靠多送几次礼便能换来一次作伪，玩家学到的是哪种交情？若主题正是人情可以交易，这个做法可能合适。若想表现不可逾越的底线，另给一件不越线也能帮忙的事。\n- **换一种压力。** 一个人平常礼让，碰到师妹被催促就亲自接手。只有这一次见他发号施令，玩家可能以为他一向如此。想让人看见他为了谁破例，给一个能看出惯例的场合，或让熟人对他的反常举动有反应。\n\n[关系方向和地位](../../../research/relationships/web.md#友善的人也会抢走决定权) · [看不出他在挑人](../../../research/relationships/social.md#只换词还是连下一步也换) · [角色底线与交接](../../../research/relationships/voice.md#同一份小传能推出几种后续)\n\n## 他没来有哪几种可能\n\n同一个结果会要求完全不同的补救。只查能使下一步不同的那一项。\n\n| 玩家去找人，才发现 | 这次能试什么 | 哪句判断还太早 |\n| --- | --- | --- |\n| 信送到了，他没有拆 | 当面告诉他，允许他质疑 | 他早知道还装傻 |\n| 他想来，轮班走不开 | 找人换班，或移到他值班的地方 | 他不够在乎我 |\n| 他答应病人，未经允许绝不离开 | 请病人本人决定是否放行 | 得到许可就必定会来 |\n| 他愿意陪着，唯独拒绝替我求情 | 改成我开口，请他在旁见证 | 他拒绝一切帮助 |\n| 他答应来，最后改了主意 | 追问、谅解、另找人或从此不再托付 | 他当初就没答应过 |\n\n**能做、愿意做、答应做、真的做了，各有证据。** 先决条件（Preconditions）可以挡住一件事。影响规则（Influence Rules）可以改变倾向。人物可以背约，若故事允许这件事，旧约仍是下一场追问的根据。只看一次好感升降，往往无法替其中任何一项作证。[生气时减五的例子](../../../research/relationships/social.md#生好友的气减五到底减了什么) · [被允许以后还差什么](../../../research/relationships/cast.md#两位排字工都不肯签名)\n\n## 同一句旧话谁还要记着\n\n假设有人把一次沉默讲成「他那天答应了」。看当时真发生过什么、此人从哪儿听说、他愿意相信什么，以及玩家掌握的证据。说话人可以误会、撒谎或记错。若任务也按他的话发放报酬，要查发钱的人信谁，玩家还能拿什么去争辩。[目击与推断](../../principles/consequences.md#他没听见也能知道吗) · [传闻和经过](../../../research/relationships/history.md#先有一场战役后有报恩的解释)\n\n回扣（Callback）能让人认出过去。一句旧绰号就能使相逢动人。若设计承诺「上次你怎么做，决定了他这次肯不肯来」，试着只拿掉那次经历。他照样来，可能因为另有人邀请。再去掉第二个理由，才知道首个理由是否真的有用。多条理由同时成立时，别把角色的感激误写成「要是没有你，我绝不会来」。\n\n## 明天再问他还会这样做吗\n\n| 今天看似变了 | 接下来换什么来辨认 |\n| --- | --- |\n| 只因暴雨才让外人留宿 | 天晴再借宿。若仍破例，问今晚究竟还剩什么理由 |\n| 一次履约换来长期托付 | 换一件同范围的事，再换个没共过事的人。查他改变了对谁的看法 |\n| 玩家今天才得知他怕黑 | 早先的夜路也应讲得通。换成玩家仍不知情的经过，他照样可能绕道 |\n| 约定已经履行或解除 | 旧事可以被谈起。下次要做同样的事，要看是否另有约定或惯例 |\n| 只是搭档暂时不在队 | 保留离队者身份和未完的事。重逢也许有机会，别先承诺一定回来 |\n\n只想让玩家诠释一段关系，可以保留不同理解。**把歧义留给感受，把会决定明天谁能行动的事实交给下一位作者。** 只在后来还要区别处理的地方多花成本。查[一次破例和长期改变](../../../research/relationships/pressure.md#是他变了还是我们才看懂)、[队员离开以后](../../../research/relationships/history.md#离队后还会回来还是仍有机会回来)或[交接的写法](patterns.md)。\n",
+    "knowledge_base/design/common/topics/relationships/patterns.md": "# 把一个人写到下一场\n\n[角色与关系](README.md) · L3 候选 · `relationship_handoff` · Relationship Handoff（团队检索词）\n\n**先写他今天肯替谁做哪一步。再写一件相近、他却不肯做的事。** 如果两件事由同一个关心引出，比列两条相反的性格更容易往下写。只有会影响续场的条件才交接，台词、节奏、误会可以另留余地。\n\n## 从两种好意开始\n\n假设玩家带新学徒去交她第一次独立完成的订单。管事怕客户当众挑错，先接过包裹，低声说「咱们在这儿拆一遍」。师姐把收条塞进学徒手里，「找零的时候慢慢数。人多，别催她」。两个人都在护着她。\n\n让客户开口催。管事愿意替她上前，师姐会挡住催促的人，仍等她亲手交。玩家能请管事再验一遍，或请师姐帮忙腾出地方。若学徒说「我今天真的不敢」，谁会先问她愿不愿意让别人代交？补上这一句，两位好心人的办法就能被当事人改变。\n\n想让人从言行认出角色，遮住人名和惯用语，交换两人的动作。若交换之后什么也不妨碍，先查各自在争取谁的回应。有意让他们在危急时刻做同一件事，就把分别留在事后。[两种表演](../../../research/relationships/voice.md#两人给同一个答复能从哪里看出分别) · [固定结局下的参与](../../../research/relationships/pressure.md#玩家亲手做了能决定什么)\n\n## 留给下一位编剧的几句话\n\n交接「他绝不代交，除非学徒点头」时，试让两个人各自写点头之后的动作。一个伸手，一个等着学徒开口，两者都合原句。若还有后续依赖，补齐**什么足以让他动手，什么仍会拦住他**。例如下面这份自拟约定。\n\n> 昨晚管事当着师姐的面答应学徒「明天你亲口叫我交，我就替你交这一单」。点头只许他验货。被催再急也等学徒开口，玩家不能替她说。若学徒先把货交了，事情已了。只验未交仍能请他代交。师姐负责拦人，绝不接货。次日再来一单，三人重新商量。\n\n- **会后只留决定。** 谁对谁说过什么，缺席者从哪儿听来，哪件事算办完，几条理由撞车时谁先。没定的地方明确留给续写者。欠一句解释时，别擅自加一条通路。\n- **把选择留在动作之前。** 玩家能请师姐拦人，给学徒安静想一想的时间。交给玩家的决定是要不要出面，学徒自己决定谁去交。若动画已经把货给了客户，选「等她自己来」就太晚。\n- **看清下回还欠什么。** 把第一次用完、到期、撤回和这次没用上各写一次，只保留会分开的几种。若今天换了委托人，先看昨天答应的是哪一个人、哪一件事。约定冲突又没有决定时，写明待定以及两种写法分别会改掉哪一场。\n\n[给不同工种的三种说明](../../../research/relationships/web.md#会上说的是一种可能谁把它写成了必然) · [先答应还是先验货](../order/patterns.md#在动作前后各停一次) · [两人都肯上场时](case.md)\n\n## 哪一段过去值得保留\n\n| 后面要玩家经历什么 | 最省的一种写法 | 先拿什么反驳它 |\n| --- | --- | --- |\n| 觉得熟人还记得自己 | 重逢时叫一次旧绰号 | 有没有一条路让他从没听过这个叫法 |\n| 看出同伴渐渐愿意放手 | 同一件小事再来一回，这次他先递工具 | 他是否仅仅因为受了伤才交出来。让伤好后再问一次 |\n| 旧事要决定能否托付 | 留下足以区分这次决定的事实和消息来源 | 两人好感相同、承诺不同，写成同一答复会毁掉什么 |\n| 同伴自己有一段生活 | 让一人对另一人先行动，玩家能插手或旁观 | 两人关起门来谈完，玩家一路只剩等。若要玩家介入，最后何时还来得及 |\n| 让玩家以不同身份相处 | 在亲近以后再留一件共同办的事 | 不恋爱、拒绝邀请或中途分开时，原本另有依据的相约是否也被删了 |\n\n若只有总体亲疏会影响招呼，用一个粗略关系值就够。若需要提起某一件事，留当事人、经过和能复述的理由。若要追问误传，另留谁听到哪个版本。**不要为了备查保存每一句对话。** 试着合并两段过去，给它们同样的后续请求。只要有一处会因此错叫、错怪、失约或夺走一步操作，就把那一处差别补回。[回扣与话题](../../../research/relationships/social.md) · [友情能走多远](../../../research/relationships/closeness.md#想做朋友能玩到哪一步)\n\n## 试着让另一位作者写错\n\n从真的能发生的经过取两份。只换一个条件。先独立写这次谁先做什么、为什么、玩家还能怎么办，再给出依据逐处比对。\n\n1. **保留往事，换听众。** 只让某人错过一句话。他的答复、动作和沉默哪里会变？若能从别处推得，注明那一步。[知情检查](../order/patterns.md#只改变他看不见的事)\n2. **保留知情，换当事人。** 两人都在场，换谁答应。再试只获许可、恰好过期、被另一条理由挡住。若两人答复相同，查他们动手的理由及下一次怎样做。\n3. **保留今天的做法，换明天的处境。** 撤掉迫使他破例的压力，或换一个请求者。若他仍帮忙，查有没有另一项足够的理由。若他说「从此」却只改一次，确认是说大话还是漏写。\n4. **把戏还给玩家。** 先看他被拒后怎么改口，再问「你觉得他还肯做什么？凭什么？」接手者写得一致，不能证明玩家愿意为这段关系改主意。若连问题都没听完，先检查[最快的一条路](../../../research/relationships/closeness.md#快手玩家也能听到的关心)。\n\n[跨书判断](../../../research/relationships/README.md) · [关系能解释到哪一步](model.md)\n",
+    "knowledge_base/design/research/relationships/README.md": "# 同伴今天肯帮哪一步\n\n[研究进度](../README.md) · [公共专题](../../common/topics/relationships/README.md) · [章节统计](../chapters/README.md)\n\n**本轮问题**　两个人听到同一件事。一个替玩家出面，一个拦住他。编剧怎样把两种反应都写得可信，下一位接手者又怎样知道哪些事可以改？\n\n**目前的判断**　先查他们各自愿意为谁承担什么。受邀、许可、承诺、代为决定、办成和失约都能表现得很热心，续场却不同。若只要一种气氛，语气和动作可以交给表演。若玩家明天能不能办成事取决于今天那句话，交代在什么条件下谁一定会动手、谁仍有决定权。把两位作者都可能写对却做出相反动作的地方先找出来。\n\n## 哪些材料彼此限制\n\n| 想借走的判断 | 换个条件会怎么样 |\n| --- | --- |\n| [人物小传能交给多个工种](voice.md) | [设想和规格混在一起](web.md#会上说的是一种可能谁把它写成了必然)，「受压时可能破例」容易变成固定开关 |\n| [立场一致能使两种决定都可信](pressure.md) | [同一场戏的最快走法](closeness.md#快手玩家也能听到的关心)若漏掉所有惯例，未必看得出他在破例 |\n| [一句话就能让人联想到过去](history.md#很少的细节就能让人牵挂吗) | [随机方块也会被人看成故意作对](cast.md#玩家说他故意跟我作对能证明他记仇吗)。要靠旧事开路，得另验一条没有这段经历的路线 |\n| [角色能记住态度改变的缘由](social.md#只换词还是连下一步也换) | [话题、好感与知情各有条件](social.md#生好友的气减五到底减了什么)。若干人听过同一话题，不代表都见过某次失约 |\n| [一个离开的人还能再回来](history.md#离队后还会回来还是仍有机会回来) | [后续录音与身份的限制](cast.md#把经历自动拼起来能替编剧写到哪一步)可能先让一句关键对白无人能演 |\n| [亲近之后仍值得写后续](closeness.md#想做朋友能玩到哪一步) | [问卷的答题者和选项](closeness.md#玩家说想看后续能据此规定路线吗)不能决定这里应多写几条路线。只做朋友也能有约在先 |\n\n2026-12-16。七部书新增通读 13 章，另复核 1 章。中文按要点对照。公开材料另查同伴系统访谈与手册、CiF 论文、亲密关系问卷原文，不计入书目章数。作者的回顾、书中个案和团队推论分开。没有把其他游戏的实现当作本项目既有能力。\n\n## 怎样复算\n\n[给我起个头](../../common/topics/relationships/case.md)有四种排练，今晚两次各三种行动。先按第一回求助和其余求助分别应该由谁接唱推演，再与逐步用掉约定的结果比较。次日再问一次，以区分用掉、过期和仍然有效。\n",
+    "knowledge_base/design/research/relationships/social.md": "# 一次插话，怎么会变成下次拒绝的理由\n\n[本轮研读](README.md) · [角色与个性](../chapters/procedural_generation.md)\n\n**要做的决定。** 同伴听见一句冒犯朋友的话。玩家看见他皱眉了。下周玩家来请他帮忙，需要他记住什么？一条反感的数值可以改变他愿不愿开口。若还让他替朋友讨一个说法，就要能说出谁当着谁说过什么。若玩家能当场打圆场，再查这句话说出口之后，谁有机会改主意。\n\n## 只换词还是连下一步也换\n\nEmily Short 把 Description、Realization、Creation 分作描述、呈现、创建。描述能填充一群过路人的来历。给已有角色选当下要说的话、做的动作以及怎样表达，属于呈现。让系统拼出新人物，还得知道这些特征放在一起能否表现出来。\n\n- 在 Versu 中，诗人 Brown 最初有一套华丽台词，反复听就像装饰。后来作者让他把事情越闹越大。玩家示好，他表现得格外热切，玩家拒绝，他会抱怨。另一个人物专对有地位的男性不客气，偏偏出场时周围多是有钱人，玩家很难看出他挑人。第一例改了人物反应，第二例还缺一个能看出差别的场合。\n- 同一系统的纸牌演示里，两位跨时代的人物因共享话题而接上话，听着像后一位在挖苦前一位。作者没有给他这个意图。另一方面，若意见真的变了，Versu 除了改数字，也留下理由文字。人物评价对方时能回扣某次晚餐说个不停的经历。听起来接得好与确实记住了某件事，须分开检查。\n- Short 报告，早期测试时两个老朋友优先彼此交谈，陌生的主角很难加入。团队增加与玩家交谈的权重，测试者反而说更真实。她还举出一个迁移失败的例子。短篇办公室闹剧需要当事人匆匆误会，摄政时期的长戏需要试探和确认。只缩放受辱的数值，改变不了人在下一步会不会先求证。\n\n以上通读 *Procedural Generation in Game Design* 第 21 章 Characters and Personalities，英中 EPUB 均在 `OEBPS/xhtml/chapter21.xhtml`。依次见 Introduction，Creation 下的 Mechanically Significant、Easy to Communicate，Selecting Dialogue，Callbacks to Earlier Events（回扣先前的事件），Pitfalls 下的 Overgeneralization、Overrealism。中译选核。测试结果来自作者报告，没有独立样本或逐局记录。对短篇、只演一次的过客，原文也给纯文字表现留了位置。\n\n## 生好友的气减五到底减了什么\n\nMcCoy 等人写的 Comme il Faut（CiF）能把三件经常写在一起的事拆开。以下按论文的模型和示例读。数值用于说明写法，不能当成已验证的平衡参数。\n\n1. **关系与看法。** 同住又竞争可以同时成立。尊重是有方向的，一方对另一方为 30，反过来却可以是 85。生某个人的气也能是暂时的、有对象的状态。见 [Social Story Worlds With Comme il Faut，PDF 3／刊页 99，Traits and Statuses、Relationships and Networks](https://cs.uky.edu/~sgware/reading/papers/mccoy2014cif.pdf#page=3)。\n2. **有无可能与有多想做。** 动作的先决条件（preconditions）决定是否允许，影响规则（influence rules）改变倾向。表 I 中，对朋友生气那一例，−5 是对友好互动意愿的负向影响。不能据此在好友关系上直接扣五点，也不能断定他一定拒绝。算完意愿，具体发生的交换和另行触发的规则才可能改变社会状态。见[论文 PDF 4／刊页 100，Social Exchanges](https://cs.uky.edu/~sgware/reading/papers/mccoy2014cif.pdf#page=4)与[PDF 7／刊页 103，表 I 和触发规则](https://cs.uky.edu/~sgware/reading/papers/mccoy2014cif.pdf#page=7)。\n3. **有记录与谁知道。** 社会事实库（Social Facts Database，SFDB）能按时间、人物、作者标注的性质找往事，配合不同叙述角度的文字。文中明确设定所有人物立刻知道所有事件，不模拟秘密。隐瞒、误传和事后补证若会改变选择，直接借这种记录会让缺席者知道得太多。见[论文 PDF 5／刊页 101，Social Facts Database](https://cs.uky.edu/~sgware/reading/papers/mccoy2014cif.pdf#page=5)。\n\n## 反复谈到一个话题就能算出何时离队吗\n\nJosh Sawyer 回顾前作，有同伴插话时，场上的人像没听见。续作希望有人接话。设计者选定谁在哪些话题上有摩擦，发言人也可以是另一位同伴。皱眉或开口反驳都能让玩家看见端倪，接下来可以岔开话题、推波助澜或从中调解。没谈到，就可能没有那段发展。访谈举反复听过大约六次的说法，是想说明积累到冲突时玩家能想起往事。没有给出「同一话题六次必然离队」的规则。见[发售前 Game Informer 对 Sawyer 的访谈，2018 年 2 月，同伴系统问答](https://gameinformer.com/b/features/archive/2018/02/06/pillars-ii-director-interview)。\n\n《永恒之柱 II》手册区分性情表现、阵营声望、同伴对主角和对彼此的态度。除在意的话题外，特定脚本事件如重要任务的解决方式也能影响态度。与阵营相处可能引发对质甚至离队。手册没有规定任一话题的通用阈值，也没说明每次重复问话如何计入。见[Deadfire Game Manual 第 13 章，PDF 51–52／书 100–101](https://s3.amazonaws.com/obsidian-media/deadfire/deadfire-game-manual.pdf#page=51)。访谈可查设计意图，手册可查告知玩家的规则。两者都不能代替指定版本的实机记录。\n\n## 当场让朋友本人接一句\n\n**自拟反例，未实测。** 甲当众讲朋友乙迟到的糗事，丙皱眉。乙说「我让他说的，下面轮到我讲他了」。丙放下挡住甲的手。只让乙晚到一分钟，丙没听到这句话，就先打断甲。两版中甲说的话一样，乙原先都准许了。分开的只有丙听到了什么。若丙认为拿人取笑在任何情况下都不妥，他仍可打断，但不能自称受乙所托。\n\n再让丙全程都在，改成只有一个版本里丙昨天亲口答应过「在新生面前我会拦着你们」。今天台下坐着新生。丙即使听完澄清仍会拦。换成只有老友在场的第二轮，检验他有没有把承诺扩给所有人。后一组能拆开意愿与明文约定。若设计目标只是让玩家体会席间尴尬，留在第一次皱眉即可，不必把玩笑存一辈子。\n",
+    "knowledge_base/design/research/resources/roles.md": "# 想扮演的人能不能走到最后\n\n[本轮研究](README.md) · [构筑和支配关系](../deep/systems.md#常用方案是否处处占优) · [玩家原以为会怎样](../../common/principles/expectation.md)\n\n**一个练坏了的角色和一个有遗憾的角色，需要不同的处理。** 前者可能是玩家直到很久以后才发现自己永远过不了必经的一关。后者可以是玩家明知不擅长谈判，宁肯失去和解的机会也愿意带着这个人走完。把这两件事一起修掉，可能让职业和性格都失去分量。\n\n## 每个人都需要的能力为什么还能放弃\n\nIan Schreiber 与 Brenda Romero 在 [Game Balance 第 9 章](../chapters/game_balance.md) *Levels of Viability* 与 *Balancing for Character Progression* 把一般玩家默认难度可用的构筑和高手才可能完成的构筑分开。逐级优化会让差距累积，早期有用也可能在后期遇到过不去的必经挑战。这套分类为本章所用，并非行业评级。复查后保留[初次归纳](../deep/systems.md#常用方案是否处处占优)。\n\n*Skills* 与 *God Stats, Dump Stats, and Meaningful Decisions* 另有两点会改变处理方式。\n\n- 善用一个眼前就能解决问题的技能，可能失去另一支较晚才起效的前置。选点时连后续用途都无从打听，先核对当时能判断什么。\n- 每个角色都有的属性和按需挑的技能承担不同任务。让每项技能至少有一种可行的用法，仍然可以保留只有一小群角色才用得上的技能。若一种属性几乎人人都要点满，查它影响了几套系统，哪些地方把极端投入当成常态。若人人都能过，却从未换过做法，先查实际效果是否生效。\n\n**另一份一手记录。** Josh Sawyer 在 [GDC 2016 的项目回顾](https://gdcvault.com/play/1023481/Gods-and-Dumps-Attribute-Tuning)中讨论《永恒之柱》如何兼顾六项传统属性与不同角色构想。[原讲稿第 6、10–16 页](https://media.obsidian.net/eternity/media/misc/pe-jsawyer-gods-and-dumps.pdf#page=10)用旧式角色到了高等级才暴露限制的例子，提出两个同时成立的目标，尽量让偏门构思能玩下去，也要让刻意舍弃一项属性有代价。他们选择减弱职业能力对单一属性的硬性依赖。\n\n[第 19、21、24–26 页](https://media.obsidian.net/eternity/media/misc/pe-jsawyer-gods-and-dumps.pdf#page=19)保留了相反压力，玩家可能觉得加点影响不够大，同伴的属性也承担表达性格的工作。[第 29–32 页](https://media.obsidian.net/eternity/media/misc/pe-jsawyer-gods-and-dumps.pdf#page=29)记录过调整，还把关于受众接受度的判断限定在轶事。我们只使用官方讲稿和会议摘要。此讲稿也是第 9 章列出的延伸材料，不能算两场独立玩家实验。\n\n**我们的取舍。** 若每个职业必须会算账才能看懂欠条，先问是否真要考算账。想让平日不碰账本的人在此刻不得不求助，可以留下另一个人能去读的路。若他恰是玩家上一幕可以赶走的同伴，再查赶走以后。若每个人无论如何都有同一名免费代读，舍掉这项本事的代价又在哪里？\n\n## 没练好和没看懂如何分开\n\n假设起点 2 点，「辨字」与「修船」各花 2 点。两项都能过序章，过关各得 1 点。过河前只见一次教习，结算时再得 1 点。教习只教当场付清的人。路上无法改学，也无别的来源。\n\n| 终章的实际条件 | 先学修船的人 | 最值得改动或检查的地方 |\n| --- | --- | --- |\n| 必须亲读一封信 | 见教习时只有 1 点，结算时的第 2 点已经太晚 | 先确认亲读是否真是承诺。若是，前移奖励或让教习等到结算后，二选一复算 |\n| 只须知道信的去处，修好船可送原信请人读 | 可以继续，但要把原件交给别人 | 让透露秘密成为能预见的代价。若还能不泄密就查清，另核替代手段 |\n| 仅有一封支线私信要求亲读 | 错过私信，主目标仍可完成 | 若希望职业带来遗憾，可保留。查玩家能否在投入时预见能力方向 |\n\n*Balance and Player Perception* 列出过往经验、反馈缺失和反馈难懂。**只改预告**，让玩家在选点前看到「下次教习在结算前」。若他们本以为钱能补齐，现在改学辨字，说明预期会左右决定。第一行的修船路线依然不通。若他们知道交出原信仍坚持自己修，先问交给了谁，别把坚持扮演算成算错账。\n\n## 早晚能拿到能保证这一次吗\n\n第 11 章 *Actual vs. Perceived Progression*、*False Progression* 与 *Progression as Artificial Gating* 涉及三种可能。玩家感觉停滞，实际可能正要学会。玩家以为更近，连续独立落空却没改变下一次机会。靠重复获得兑换材料可以改变进度，还要核算能承受的时间与活动本身是否有价值。第 20 章 *Expected Value and Utility* 提醒期望值相同或较高时，单次代价、成功频率和等待仍会左右选择。*An Honest Solution* 讨论让人看见过去的结果或概率，以及故意保留发现空间的场合。\n\n**算给交接人看。** 还剩三次行动，每次可找一张缺页，独立成功率为一半，找到即停。三次仍找不到的概率为八分之一。如果交付本身还占最后一次，实际上只有两次能找，失败概率是四分之一。现在规定每次落空有一张残片，两片可换整页。若第二次落空当场自动补齐，可以保证交付。若另跑柜台换要一次行动，两次都落空时仍然来不及。给出兑换比还不足以判断。\n\n**待测。** 分开问「为什么这次愿意再试」「这一次没找到，下次有什么会变」。若有人合理享受最后一把的风险，可以把保证只给继续游戏的路，把稀有内容留给冒险。若玩家反复寻找只因误以为下一把必出，优先检查给过的承诺。先不据此断言哪种更有趣。\n\n## 复核范围\n\n[《游戏平衡》](../chapters/game_balance.md) 英文 `ops/xhtml/ch09.xhtml` 再次通读，含练习。中文同路径核「可行性的层级」「神级属性、可忽略的属性与有意义的选择」「平衡与玩家感受」相关段落。`ch11.xhtml` 和 `ch20.xhtml` 只以文内小节为本轮证据，中文另查「实际成长与感知成长」「虚假的进展」「用成长设置人为门槛」「期望值与效用」「一种诚实的解决办法」选段。两章仍计节选。算例为团队自拟，未经试玩。\n"
+  }
+}

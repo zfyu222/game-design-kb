@@ -1,0 +1,55 @@
+{
+  "diagnostic": "forced_query",
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 6,
+  "task_name": "带路",
+  "task_type": "研究",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 10.87,
+      "usage": {
+        "input_tokens": 11893,
+        "output_tokens": 376,
+        "cache_read_tokens": 0,
+        "total_tokens": 12269
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 11.16,
+      "usage": {
+        "input_tokens": 12297,
+        "output_tokens": 510,
+        "cache_read_tokens": 0,
+        "total_tokens": 12807
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 18.74,
+      "usage": {
+        "input_tokens": 13105,
+        "output_tokens": 1920,
+        "cache_read_tokens": 0,
+        "total_tokens": 15025
+      },
+      "errors": []
+    }
+  ],
+  "query": "双人信息不对称解谜中仅一人有对应表、另一人按指挥点门过十关后，限时十分钟用原房间单人重测如何验证是真学会规律还是只听指令或死记硬背？",
+  "summary": "只有十分钟，先让人看什么 · 这十分钟怎么用　common/topics/choices/pitch.md\n假设你想请发行商安排一次双人试玩，最担心两人根本不用说话也能通关。 > 这是一款给喜欢一起解谜的朋友玩的双人电脑游戏。你们得把一架钢琴抬下楼。楼梯转弯时，走在前面的人看得见台阶，看不见后面的琴腿会不会撞上扶手。后面的人看见了，得赶紧叫他停。 先放两段同一拐…\n课程依据 research/choices/pitch.md\n信息、预期与学习 · 一次成功也能教错　common/principles/expectation.md\n验证　先观察一次自然尝试，之后问「你当时觉得接下来会怎样？」若需要知道精确的瞬时判断，在另一次可比的初见中听口述，标注提问影响。若玩家预测准确，仍采取看似错误的行动，查他想保住什么。能换个情境独立使用规律，再去判断是否学会。 要查玩家是在什么时候想到了另一…\n多人合作 · 三个码头，只准说一句行不行 · 换成双人音乐游戏　common/topics/coop/case.md\n鼓手和吉他手都看得见整张谱。鼓手从没问过吉他手下一拍弹什么。要不要把谱切成两半，逼他们互相报拍子？ 先听他们在玩什么。如果乐趣是两人把难段合准，听到搭档慢下来就跟着收一点，已经有彼此响应。逼他们开口可能反倒盖住节拍。如果想练即兴接奏，可以让一人临时留出两拍…\n课程依据 research/coop/README.md",
+  "choice": "2",
+  "read": "principles/expectation.md",
+  "read_chars": 1499,
+  "read_sha256": "91a11603d1e30c7af8979693f275c779f8cd46f465061873ed4251259b9b901e",
+  "draft": "结论：别让学徒原样重打原房间，否则分不清是“懂规律”还是“背位置”。\n\n**十分钟怎么测：**\n1. **换情境测（5分钟）**：保留原对应规律，但打乱门的位置或换一组新数字（单人测需把墙上对应表也给他看），让“死记硬背”失效。\n2. **先观察再追问（3分钟）**：全程不提示，看他自然选一次；选完立刻问：“你刚才为什么选这扇？觉得接下来会怎样？”\n3. **快速复测（2分钟）**：若怀疑他蒙对了，再换一组新数字试一次。\n\n**怎么判断：**\n- **真学会了**：换位置或新数字后能独立选对，且能说清对应理由。\n- **没学会**：一换配置就卡住，或选对了却说不出依据——说明之前只是听师父报点、记住了原房间位置。",
+  "draft_chars": 296,
+  "draft_sha256": "a1f9f639982ab7d41cd863a0d97cfe5f17f59dc63d7e787219e5a901486feb7e",
+  "total_seconds": 40.77
+}

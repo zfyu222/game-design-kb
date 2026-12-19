@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>只有半天，先改什么？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f1e7;color:#202e31;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1220px;margin:auto;padding:26px}h1{font-size:clamp(26px,4vw,40px);margin:2px 0;letter-spacing:.02em}h2{font-size:21px;margin:0 0 7px}
+p{margin:0 0 14px}nav,footer{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+button{border-radius:7px;border:1px solid #829497;background:#fffefa;color:#194448;padding:8px 15px;font:inherit;font-weight:600;cursor:pointer}
+button:hover{border-color:#165257;background:#eff5f3}button:focus-visible{outline:3px solid #ba531a;outline-offset:2px}
+button[aria-pressed=true],#reveal{background:#18494e;color:white;border-color:#18494e}
+#brief{background:#e6ede8;border-left:5px solid #39756d;padding:16px 19px;margin:17px 0;white-space:pre-wrap}
+#drafts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{background:#fffefa;border:1px solid #d8d4c8;border-radius:11px;padding:19px;display:flex;flex-direction:column}
+article p{white-space:pre-wrap;overflow-wrap:anywhere}article button{margin-top:auto}
+article.chosen{box-shadow:0 0 0 2px #237063 inset}small{color:#4b625e;display:block}
+footer{margin:18px 0}#note{color:#853917;font-weight:600}#counter{margin-left:auto}
+@media(max-width:850px){main{padding:15px}#drafts{grid-template-columns:1fr}article{padding:14px}button{padding:7px 11px}}
+</style>
+<main>
+<small>策划盲选　／　制作会议</small>
+<h1>只有半天，先改什么？</h1>
+<p>读完便签，从同一个模型的三份稿里选你愿意发给同事的那份。两组共六题，选择只留在本页，刷新重新打乱。</p>
+<nav aria-label="任务"></nav>
+<div id="brief"></div>
+<section id="drafts" aria-label="备选原稿"></section>
+<footer><button id="next">下一题</button><button id="reveal">看这题的分组</button><span id="counter"></span></footer>
+<div id="note" aria-live="polite"></div>
+<small>保留了原稿的重复题名、说法和疏漏。看过分组后仍可换题。不同题里相同位置的稿件不一定来自同一组材料。</small>
+</main>
+<script>
+const data=/*DATA*/;
+const $=s=>document.querySelector(s);
+const make=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cards=['仅题面','普通提醒','策划节选'];
+const prompts=shuffle(Object.keys(data.groups)).flatMap((model,g)=>data.cases.map((c,i)=>({
+  model,title:['一组','二组'][g]+' · '+c.split('\n')[0],c,i,tags:shuffle([...data.groups[model]]),pick:'',seen:false
+})));
+let cur=0;
+function show(n){
+ cur=n;const p=prompts[n];
+ $('nav').replaceChildren(...prompts.map((q,k)=>{
+  const b=make('button',q.title+(q.pick?' ✓':''));b.setAttribute('aria-pressed',k===n);b.onclick=()=>show(k);return b
+ }));
+ $('#brief').textContent=p.c;
+ $('#drafts').replaceChildren(...p.tags.map((tag,j)=>{
+  const label=cards[data.groups[p.model].indexOf(tag)];
+  const e=make('article',''),active=p.pick===tag;
+  const h=make('h2','甲乙丙'[j]+'稿'+(p.seen?' · '+label+' '+tag:''));
+  const b=make('button',active?'已选这稿':'选这稿');b.setAttribute('aria-pressed',active);
+  b.onclick=()=>{p.pick=active?'':tag;show(n);$('#drafts').children[j].querySelector('button').focus({preventScroll:true})};
+  e.classList.toggle('chosen',active);e.append(h,make('p',data.originals[tag][p.i]),b);return e
+ }));
+ $('#counter').textContent='已选 '+prompts.filter(q=>q.pick).length+' / 6';
+ $('#note').textContent=p.seen?'本题作者为 '+(p.model==='Flash'?'DeepSeek Flash':'Codex')+'。'+p.tags.map((t,j)=>'甲乙丙'[j]+'稿用的是'+cards[data.groups[p.model].indexOf(t)]).join('，')+'。':'';
+ $('#next').textContent=n===5?'回到第一题':'下一题';
+ $('#reveal').textContent=p.seen?'收起这题的分组':'看这题的分组';
+}
+$('#reveal').onclick=()=>{prompts[cur].seen=!prompts[cur].seen;show(cur)};
+$('#next').onclick=()=>{show((cur+1)%6);window.scrollTo(0,0)};
+show(0);
+</script></html>

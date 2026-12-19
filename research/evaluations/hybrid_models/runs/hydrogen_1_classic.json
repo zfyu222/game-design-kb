@@ -1,0 +1,38 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 1,
+  "task_name": "夜渡",
+  "task_type": "设计",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 12.34,
+      "usage": {
+        "input_tokens": 11880,
+        "output_tokens": 701,
+        "cache_read_tokens": 0,
+        "total_tokens": 12581
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 19.87,
+      "usage": {
+        "input_tokens": 11875,
+        "output_tokens": 2282,
+        "cache_read_tokens": 0,
+        "total_tokens": 14157
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "**急件接单前检查办法**\n接急件前，改用“马车视角”跑寻路：\n1. **剔除无效路**：把栅栏和夜间停运的渡船当成死墙，只留陆路。\n2. **按车体寻路**：记录“位置+朝向”。直行/倒车需2格宽；拐弯或掉头必须有3×3空地。\n3. **查到入库停稳**：车能完整开进仓库才算通过，只到仓门不算；不通则禁接急件。\n\n**骗过旧检查的图例**（S起点 W仓库 #墙 |栅栏 ~渡口 .路）\n```\n######\n#S..|#\n#~##.#\n#.W..#\n######\n```\n人能从S走渡口`~`或钻栅栏`|`到W，旧检查直接放行；但夜间渡船停运、栅栏卡车，且路只有1格宽、无3×3掉头空地，马车根本进不去。",
+  "draft_chars": 282,
+  "draft_sha256": "b7b92e1081370e6f1d99a4b5e4a6be3e862e35793b31cb5937d30d81fd6a31c8",
+  "total_seconds": 32.21
+}

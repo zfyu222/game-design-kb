@@ -1,0 +1,80 @@
+.wrap{width:min(920px,92%)}
+.night{position:relative;isolation:isolate;background:#0e3033;color:#fff8e8;overflow:hidden}
+.night .wrap{position:relative;padding:24px 0 28px}
+.valley{position:absolute;z-index:-2;right:0;top:0;width:max(57vw,690px);height:100%;max-width:900px;mask-image:linear-gradient(to right,transparent 3%,#000 56%)}
+.night:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0e3033 20%,rgba(14,48,51,.96) 36%,rgba(14,48,51,.58) 55%,transparent 75%)}
+h1{font-size:clamp(38px,4.2vw,50px);margin:8px 0 10px}
+.night p{max-width:51%;line-height:1.8;font-size:15px;color:#f8efdc;text-wrap:pretty}
+#screen{margin-top:26px}
+#screen>.sheet{max-width:670px;margin-inline:auto;padding:26px 30px;display:grid;gap:16px}
+#screen>.start-sheet{gap:15px}
+.start-sheet h2{font-size:28px;letter-spacing:.025em;margin-bottom:1px}
+.start-sheet p,.ending p{line-height:1.85}
+.privacy{padding:12px 16px;background:#edefe5;border-radius:9px;font-size:14px}
+.privacy strong{display:block;margin-bottom:3px}
+.solid,.outline,.plain{padding:9px 17px;min-height:44px}
+.solid{font-size:15px;letter-spacing:.04em}
+.solid:disabled{color:#525f58;background:#e5e9de}
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.sites .place:last-child:nth-child(odd){grid-column:1/-1}
+.sites .place{padding:15px 17px}
+.place h3{display:flex;align-items:center;gap:10px}
+.place h3:before{content:"";height:10px;width:10px;background:var(--warm);transform:rotate(45deg);margin-left:2px}
+.sites .choices{margin-top:12px}
+.choice{width:100%}
+.choice small{font-size:14px}
+.again-link{font-size:14px;color:#2f635b;text-decoration:underline;text-underline-offset:5px;min-height:40px;padding:6px}
+.scene p{font-size:19px;text-wrap:pretty}
+.scene-top h2{font-size:24px}
+.ticket{color:var(--soft);font-size:12px;letter-spacing:.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row .ticket{margin-left:auto}
+.outcome .row,.scene-top,.question>.row:first-child{gap:9px}
+.ending .caption{display:flex;align-items:center;gap:4px 12px;justify-content:space-between;flex-wrap:wrap}
+.scene-top .plain,.question .plain{white-space:nowrap}
+.bell{border-top:1px solid var(--line);padding-top:18px;justify-content:flex-start;gap:9px 16px}
+.question textarea{display:block;width:100%;background:#fffef9;border:1px solid #85988a;border-radius:8px;padding:12px;color:var(--ink);font:inherit;line-height:1.8;resize:vertical}
+textarea:focus-visible,input:focus-visible{outline:3px solid #a15728;outline-offset:4px}
+.reference{font-size:14px;color:#48554e;border-left:3px solid #b99a61;padding:4px 12px}
+.question h2{font-size:23px;line-height:1.55}
+.question .fine{margin-top:-8px}
+.outcome .row{justify-content:space-between}
+.outcome .meter{margin:0}
+.outcome .solid{justify-self:start}
+.preview{padding:13px 16px;border:1px solid var(--line);border-radius:8px}
+.preview ol{margin-top:10px;padding-left:22px;font-size:14px;overflow-wrap:anywhere}
+.preview li+li{margin-top:6px}
+.opt{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer}
+.opt input{margin:0;width:19px;height:19px;accent-color:var(--deep)}
+h2:focus{outline:none!important}
+@media(max-width:880px){
+ .night:after{background:linear-gradient(90deg,#0e3033 12%,rgba(14,48,51,.96) 31%,rgba(14,48,51,.68) 54%,transparent 76%)}
+ .night p{max-width:56%}
+}
+@media(max-width:680px){
+ .wrap{width:91%}
+ .night .wrap{padding:18px 0}
+ .night p{max-width:69%;line-height:1.7;font-size:14px}
+ .night:after{background:linear-gradient(90deg,#0e3033 0%,rgba(14,48,51,.87) 45%,rgba(14,48,51,.63) 68%,rgba(14,48,51,.05) 91%)}
+ .valley{width:100%;right:-48px}
+ h1{margin:5px 0}
+ #screen{margin-top:16px}
+ #screen>.sheet{padding:19px 17px;gap:13px}
+ .start-sheet h2{font-size:23px}
+ .question h2,.scene-top h2{font-size:20px}
+ .sites{grid-template-columns:minmax(0,1fr);gap:11px}
+ .stack{gap:12px}
+ .scene p{font-size:17px}
+ .scene-top{flex-wrap:wrap}
+ .scene-top h2{width:100%}
+ .scene-top .ticket{margin-left:0;margin-right:auto}
+ .sites .place{padding:13px}
+ .solid,.plain,.outline{padding:8px 12px}
+ .scene-top .plain{padding:6px 3px}
+ .start-sheet .solid{width:100%;text-align:center}
+ .privacy{padding:10px 12px}
+ .start-sheet p{line-height:1.7}
+ .start-sheet .row{gap:8px}
+ .start-sheet .row p{margin-inline:auto}
+ .choice strong{font-size:16px}
+ footer{margin-top:20px}
+}

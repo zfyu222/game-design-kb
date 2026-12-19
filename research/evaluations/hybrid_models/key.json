@@ -1,0 +1,282 @@
+{
+  "1": {
+    "task_name": "夜渡",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "00ad11ad1d08061872c51433f02b03bae19e70ab2551e868564d512c1d222f89"
+      },
+      "B": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "f440fb597fd6bfb5abc5c09242ead50dda24d4a47517fbded170f5cd05493c7d"
+      },
+      "C": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "f7c2fefad234df5a3d0efb78afdc40834e5b880b897ceac0f4df4eae777a92ff"
+      },
+      "D": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "a2560b30ae57691d21006b074914cc5ea74898abf602e78eefb9345f7ce71c59"
+      },
+      "E": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "d4847055b61efdb7d39eab3dc78259d2e9c817366620f3b0168b362fba6bbef1"
+      },
+      "F": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "b7b92e1081370e6f1d99a4b5e4a6be3e862e35793b31cb5937d30d81fd6a31c8"
+      }
+    }
+  },
+  "2": {
+    "task_name": "换座",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "6beb56f3df01e784a5985120f711f9c55b01e2e0ccbb370dc6f8b53efe38b6a3"
+      },
+      "B": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "0d8231f9e151151af1318aec4a862ea00f90c6022a4cc5d4410ce3276c0416fe"
+      },
+      "C": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "fd338572fb906089a511e72a68b8df0c4a145fc51c82ffb7615a8b172c926838"
+      },
+      "D": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "7b27747250f2d6feae2adca664beb4f99db54f1514071e0778748f1ff542e83a"
+      },
+      "E": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "f742f4f0d79bba3b81ae0b7e98fa972fcd85f4585fe4592d17d04f2c7507eb50"
+      },
+      "F": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "235e82a473b345e0c33394071dc7c9fd118c4ae2b0319ba2f082199668da254f"
+      }
+    }
+  },
+  "3": {
+    "task_name": "夜袭",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "b3f9987ba7819e5c6c00f81f49526806304e90465f6ab8477670b909dcade5b8"
+      },
+      "B": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "5bfa756ab8239b3ecbf346759a8fb2e453aaeb9ba81e81a022b6bea2f44e5072"
+      },
+      "C": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "1da31929079806a728c5773c6526b3b32b28511c01cbe742d68e483734cd3549"
+      },
+      "D": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "a73cacee440e30cfc2f1efbb5f4c061856938a232a3d09c4751feea834ad6a65"
+      },
+      "E": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "f2fd83e80d6493fc0ed4397ea8aa54ece12af101622784b5611723e8bd25bc1a"
+      },
+      "F": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "f461ac52d72071e0c51b1b7ff86498b71424fd02260d70af2c2f30fcb0d8c365"
+      }
+    }
+  },
+  "4": {
+    "task_name": "口信",
+    "items": {
+      "A": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "b49e856ca084aaa54825482097cfa39a80b2dca69f7ed6d2285bd92930273bc7"
+      },
+      "B": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "e829262ad09f851f5fa31652b6040d1861111a7c270f703d28f9725b4898b815"
+      },
+      "C": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "36bd679bf8b81470df2b467947d98b40a9e076c839fef000a598f461138dff6a"
+      },
+      "D": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "971f96f89815b435096e7d26b4756d0759473300b30980729e87b06a0eec1298"
+      },
+      "E": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "f50e9bab4cb2c0b9f14ae541d47ecb292baac0efcbfc6246a837d72146fe42e7"
+      },
+      "F": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "8c04d58b7759ae22e21e8775b84f731064514896bf6c222e984c1e3ea2b0e31a"
+      }
+    }
+  },
+  "5": {
+    "task_name": "竹签",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "c426b23c00032421a2d8bfb95affc71c4b9f213f8c6cddb7040e94bc764e995b"
+      },
+      "B": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "c90f12c086ada320fc1a0af52e8181e8dbda7ed9441828927989f4a540ce70a3"
+      },
+      "C": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "a5cdf6b47e1679e5edde659de050aa301ad7a41bd6568e7c634962e908489b72"
+      },
+      "D": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "068231295513c1773a0ec71b208f18e72871cea17fb3bdb698b2fd43a2a99c71"
+      },
+      "E": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "64850fb812c62c5509f87f196e8d47b31b666ccda734d38234b6ce5acb2e40e9"
+      },
+      "F": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "8ca2ff09e8c755b9e13ffd45edc436352edb6d4ad06f3ecbb27ad87d838828d7"
+      }
+    }
+  },
+  "6": {
+    "task_name": "带路",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "e8158c25ed36d5f5194972600c02e0765aaaf0391a22dfd53703c930e145bb46"
+      },
+      "B": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "5185540111446b51b139c4bd80d70cfca99fd167dafdddd5ee295675019b7ae6"
+      },
+      "C": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "6a0c20be09d6ed4f5ee0e4b1456e8a8c2a4f319d32d7927b6dca64bd433bc915"
+      },
+      "D": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "febf2e1b2d8757025d111e21e4b1bea83d8769a172726d35d169ea8fc1d8f194"
+      },
+      "E": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "c160605f8998ffd60c11e35aa0afa187a2052e7e61b85a8e51b4c7cca880978c"
+      },
+      "F": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "033a5b57c96d1ac92a4bea458b0c00a57dd88d0c7e4dbdb92da6a3b2f25c3d6c"
+      }
+    }
+  },
+  "7": {
+    "task_name": "香铺",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "245f55403c32de48ebd3130a62684dcedb336002134078946c066af76ba57e77"
+      },
+      "B": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "afe12d604714a7b37a96968c36382aa058f3a982431bb3a783f5e9960c0cf6e7"
+      },
+      "C": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "ec37c6b8241ad9acd9314b2cb844e13a0b673c8881d5216a2fea3f7d02857482"
+      },
+      "D": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "ca79b70e2cbc4837f6fa8f8db203de64d01e118c42c9314018ac5522da7cd908"
+      },
+      "E": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "53c68ce1b818e025f47da5fe53f9f557ea0b4d538bb374381c410151c19030aa"
+      },
+      "F": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "a67ea64a7ea83b5bc17ed9d89db1fc9ff91734ef91d96b17bc4ade0c6f12f620"
+      }
+    }
+  },
+  "8": {
+    "task_name": "一招",
+    "items": {
+      "A": {
+        "model_key": "flash",
+        "method": "closed",
+        "draft_sha256": "2a9f3f33a52d717dc5ad85979fcf3a414a5213b016f82d2bf000aa9accbe7185"
+      },
+      "B": {
+        "model_key": "hydrogen",
+        "method": "hybrid",
+        "draft_sha256": "89517dc74204195a58d1c78c1a0f6cd218e6f946bad623929054d620bbc958c8"
+      },
+      "C": {
+        "model_key": "flash",
+        "method": "hybrid",
+        "draft_sha256": "7d65d0e165388c6622eec6689e0f0fd53583993a73549ddda13ec859757aa295"
+      },
+      "D": {
+        "model_key": "hydrogen",
+        "method": "closed",
+        "draft_sha256": "2967e15198e2b2a2eecceb46b594acf5f123869d40487f078e80e140100231fe"
+      },
+      "E": {
+        "model_key": "flash",
+        "method": "classic",
+        "draft_sha256": "2b9d6ac7732dcfcd12b6775a87fcfa6c838e454ba9fb7718cca4b608a180b2fa"
+      },
+      "F": {
+        "model_key": "hydrogen",
+        "method": "classic",
+        "draft_sha256": "dd46647138d9da99a2443c371d75ef8f827508089b7025a32476ac790e86e2f3"
+      }
+    }
+  }
+}

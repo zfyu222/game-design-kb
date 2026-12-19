@@ -1,0 +1,6 @@
+{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
+{"args": ["read", "AGENTS.md", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 3515, "sha": "eb162abfe81a20762a94e04fd9562eef4a21c43cf7c922a30b7d3d084c342cb7"}
+{"args": ["read", "knowledge_base/design/project/README.md", "knowledge_base/design/common/threads.md", "knowledge_base/design/common/topics/order/patterns.md"], "length": 7270, "sha": "28c66c1c4b63011210f26a29442ff813fff3fb38c0aa23f53ad898b784fd6973"}
+{"args": ["route", "设计", "镇上有六个人，各有一件事，六件事彼此牵连。玩家可以从任何人开始，也可以不管比武。希望换个顺序、帮不同的人，能发现新办法，改变别人接下来能做的事，也看得见自己留下的麻烦。"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
+{"args": ["read", "knowledge_base/design/common/topics/discovery/patterns.md#让玩家自己想出办法"], "length": 593, "sha": "c88f56040cf6b3fdceb6bbb9a6599b0ec65a7b9ba355a840fd09e9513e5ff1e3"}
+{"args": ["read", "knowledge_base/design/common/threads.md#从两份委托找出一个动作"], "length": 485, "sha": "0cb2a8163ae4673a916afe5f2a0e86e38983209c86244ea1fbae6e9e0a2594d1"}

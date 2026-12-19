@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>竹林挡箭 · 策划练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f2e9;color:#163a36;font:17px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,860px);margin:4vh auto}header,nav,.row{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header{justify-content:space-between}h1,h2,p{margin:0 0 .65em}h1,h2{font-family:serif}h1{font-size:2.2em;margin:0}h2{font-size:1.48em}
+small,footer{font-size:.86rem;color:#4a635f}nav{margin:1rem 0;gap:.35em}a{color:#136253;text-underline-offset:4px}
+button,nav a{display:inline-block;padding:.55em .95em;border:1px solid #79988d;color:inherit;background:white;border-radius:7px;font:inherit;cursor:pointer;line-height:1.45;min-height:44px;text-decoration:none;touch-action:manipulation}
+nav a{flex:1;text-align:center;background:transparent;border-color:transparent;white-space:nowrap}
+[aria-current],button[aria-pressed=true],.primary{background:#18483f;color:#fff}button:hover,nav a:hover{box-shadow:0 0 0 2px #84ae9a}
+:focus-visible{outline:3px solid #ba5529;outline-offset:3px}section{background:#fffdf8;border:1px solid #dcdace;padding:clamp(16px,4vw,36px);border-radius:13px}
+.row{margin:.75em 0}.cards{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1em 0}.cards button{min-height:130px;background:#f4f1e7;border-color:#cdc8b6}
+.cards b{display:block;font:700 1.55em/2 serif}output{display:block;padding:1em;background:#e7eee8;border-left:4px solid #408474;margin:1em 0}
+footer{margin:1.2em 0}svg{display:block;width:100%;max-height:290px;border-radius:8px;background:var(--sky)}
+#signal{font:700 1.7em/2 serif;text-align:center}#signal.ready{background:#ffe3b5;color:#743511}
+@media(max-width:550px){body{font-size:16px}main{margin:1em auto}nav a{flex:1 0 42%;padding:.45em}h1{font-size:1.75em}.cards{gap:.5em}.cards button{padding:.25em}header small{font-size:12px}}
+</style>
+<main>
+<header><h1>竹林挡箭</h1><small>策划练习　／　同一场景，四个问题</small></header>
+<nav aria-label="切换练习">
+<a id="p" href="#paper">01　挡哪支</a><a id="t" href="#timing">02　来得及吗</a>
+<a id="r" href="#resume">03　回来以后</a><a id="m" href="#mood">04　林中动静</a>
+</nav>
+<section id="paper">
+<h2>两支箭，只能挡一支</h2>
+<p>点一张牌挡住那支箭，另一支会扣血。先试试一直挡第二支，再试试只挡重箭。</p>
+<div class="row"><button id="swap">对调顺序</button><button id="hide" aria-pressed="false">遮住预告</button><button id="draw">随机暗抽</button></div>
+<div class="cards"><button id="first">第一箭<b id="a"></b>挡这支</button><button id="second">第二箭<b id="b"></b>挡这支</button></div>
+<output id="loss"></output>
+<small>每次点击独立结算。自己换过顺序还能凭记忆猜。点「随机暗抽」重新发牌并遮住预告，每轮重新抽。</small>
+</section>
+<section id="timing" hidden>
+<h2>看到「出箭」再按</h2>
+<p>按一次开始，等信号出现，再按同一处格挡。按早了也算失手。可用键盘聚焦按钮后按空格或回车。</p>
+<div class="row">允许时间<button id="fast" aria-pressed="true">600 毫秒</button><button id="slow" aria-pressed="false">1000 毫秒</button></div>
+<output id="signal">准备好了吗</output>
+<div class="row"><button class="primary" id="hit">开始练习</button><button id="cancel">重置</button></div>
+<p id="elapsed" role="status"></p>
+<small>信号更新到按下之间的页面计时，含屏幕与输入误差。到界算晚，信号出现 3 秒后结束。只试视觉提示。</small>
+</section>
+<section id="resume" hidden>
+<h2>中断回来，手上还有机会吗</h2>
+<p>这一局只能挡一次。甲、乙两局的第一箭处理不同。试着只根据下面的恢复画面回答。</p>
+<div class="row"><button id="one" aria-pressed="true">前情甲</button><button id="two" aria-pressed="false">前情乙</button><button id="detail" aria-pressed="false">显示剩余次数</button></div>
+<output id="screen"></output>
+<div class="row"><button id="yes">还能挡</button><button id="no">不能挡</button><button id="unknown">看不出来</button></div>
+<p id="reason" role="status"></p>
+<small>只比较画面能否区分两种前情。没有真实存档，也没有测试你的记忆。</small>
+</section>
+<section id="mood" hidden>
+<h2>下一刻，你猜会发生什么</h2>
+<p>先听一段，给自己留一句第一印象。每次只换画面或声音，听听你的猜测有没有变。</p>
+<svg viewBox="0 0 740 242" role="img" aria-label="竹林深处有一条小路，远山前挂着一轮圆月" id="grove">
+<defs>
+<g id="stem" fill="currentColor"><path d="M-7 10L-6 -64H6L7 10ZM-6 -66L-5 -147H5L6 -66ZM-5 -149L-5 -315H5L5 -149Z"/>
+<path d="M0 -65Q42 -110 87 -106Q40 -105 0 -60M38 -94Q60 -83 87 -85Q57 -76 38 -94M48 -98Q70 -122 103 -118Q70 -115 48 -98M18 -82Q54 -73 60 -50Q47 -65 18 -82M0 -148Q-25 -177 -66 -176Q-28 -171 0 -144M-28 -165Q-59 -165 -75 -142Q-56 -155 -28 -165M-42 -172Q-66 -197 -88 -195Q-60 -187 -42 -172"/></g>
+<g id="cluster"><use href="#stem" transform="translate(40 244) rotate(8)"/><use href="#stem" transform="translate(115 246) rotate(-6) scale(.8)"/><use href="#stem" transform="translate(166 248) rotate(12) scale(1.25)"/><use href="#stem" transform="translate(238 244) rotate(-4) scale(.93)"/></g>
+</defs>
+<circle cx="426" cy="69" r="39" fill="var(--moon)"/>
+<path fill="var(--far)" d="M0 70L124 33 258 113 310 89 386 141 495 75 631 130 740 81V242H0Z"/>
+<g color="var(--ink)" opacity=".29"><use href="#cluster" transform="translate(115 -25) scale(.87)"/><use href="#cluster" transform="translate(640 -25) scale(-.86 .88)"/></g>
+<path d="M0 157Q330 205 740 158V242H0" fill="var(--ink)" opacity=".78"/>
+<path d="M355 176Q458 181 380 198T423 242H290Q252 219 353 199T355 176" fill="var(--sky)" opacity=".73"/>
+<g color="var(--ink)"><use href="#cluster"/><use href="#cluster" transform="translate(750 0) scale(-1 1) rotate(2)"/></g>
+</svg>
+<div class="row"><button id="day" aria-pressed="true">画面甲</button><button id="night" aria-pressed="false">画面乙</button><span id="palette"></span></div>
+<div class="row"><button id="tone1">播放声音一</button><button id="tone2">播放声音二</button><button id="stop">停止</button></div>
+<output id="audioStatus">点击后才会发声。两段合成音各约两秒。</output>
+<small>这里只比较气氛。色调成套变化，声音的音高、音色和间隔也有差异。没有实际出箭。</small>
+</section>
+<footer><a id="lesson" href="case.md">看本题解析</a>　·　自拟教学示例，刷新后重置，无记录上传。</footer>
+</main>
+<script id="rules">
+function arrows(reversed){return reversed?[3,1]:[1,3]}
+function damage(reversed,block){return arrows(reversed)[1-block]}
+function result(ms,limit){return ms<0?'抢先了':ms>=3000?'没有按下':ms<limit?'挡住了':'晚了一步'}
+function restore(used,detail){return '第二箭，伤 3 点。'+(detail?(used?'挡箭机会已用完。':'还可挡 1 次。'):'')}
+function answer(used,detail){return !detail?'unknown':used?'no':'yes'}
+</script>
+<script>
+const $=id=>document.getElementById(id),press=(id,v)=>$(id).setAttribute('aria-pressed',String(v));
+let rev=false,hidden=false;
+function paper(){
+ ['a','b'].forEach((id,i)=>$(id).textContent=hidden?'？':'伤 '+arrows(rev)[i]+' 点');
+ press('hide',hidden);$('loss').textContent=hidden?'只有牌背。假如不知道顺序，你还有依据吗？':'要少掉血，你会挡哪支？'
+}
+$('draw').onclick=()=>{hidden=true;rev=Math.random()<.5;paper()};
+$('swap').onclick=()=>{rev=!rev;paper()};
+$('hide').onclick=()=>{hidden=!hidden;paper()};
+['first','second'].forEach((id,i)=>$(id).onclick=()=>{
+ $('loss').textContent='挡了第'+(i?'二':'一')+'支，掉了 '+damage(rev,i)+' 点血。两支箭依次伤 '+arrows(rev).join('、')+' 点。'
+});
+let used=false,detail=false;
+function resume(){
+ press('one',!used);press('two',used);press('detail',detail);
+ $('screen').textContent=restore(used,detail);$('reason').textContent='现在，只看这一屏能确定吗？'
+}
+$('one').onclick=()=>{used=false;resume()};$('two').onclick=()=>{used=true;resume()};
+$('detail').onclick=()=>{detail=!detail;resume()};
+['yes','no','unknown'].forEach(id=>$(id).onclick=()=>{
+ $('reason').textContent=(id===answer(used,detail)?'判断有据。':detail?'再看剩余次数。':'单凭画面无法确定。')+
+ (used?'第一箭已经挡过，不能再挡。':'第一箭硬挨了，还能挡。')+(!detail?'换到另一局，恢复画面完全一样。':'')
+});
+let limit=600,timer,active=false,start=null;
+function end(){
+ clearTimeout(timer);active=false;start=null;$('signal').className='';
+ $('fast').disabled=$('slow').disabled=false;$('hit').textContent='开始练习'
+}
+function reset(){end();$('signal').textContent='准备好了吗';$('elapsed').textContent=''}
+function finish(ms){
+ end();$('signal').textContent=result(ms,limit);
+ $('elapsed').textContent=ms>=0&&ms<3000?'用时 '+Math.floor(ms)+' 毫秒，允许 '+limit+' 毫秒。':'这一轮没有有效用时。'
+}
+$('cancel').onclick=reset;
+for(const id of ['fast','slow'])$(id).onclick=()=>{reset();limit=id==='fast'?600:1000;press('fast',limit===600);press('slow',limit===1000)};
+function act(){
+ if(active){finish(start===null?-1:performance.now()-start);return}
+ active=true;$('fast').disabled=$('slow').disabled=true;$('signal').textContent='等一等…';
+ $('elapsed').textContent='';$('hit').textContent='格挡';
+ timer=setTimeout(()=>{$('signal').textContent='出箭！';$('signal').className='ready';start=performance.now();timer=setTimeout(()=>finish(3000),3000)},850+Math.random()*1450)
+}
+$('hit').onpointerdown=e=>{if(e.isPrimary&&e.button===0)act()};
+$('hit').onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!e.repeat)act()}};
+$('hit').onclick=e=>{if(e.detail===0)act()};
+function paint(n){
+ press('day',!n);press('night',n);$('palette').textContent=n?'冷蓝深影':'浅金青影';
+ const colors=n?['#425277','#d8e7f8','#303b5b','#101e32']:['#eed8a7','#fff6ca','#a4b195','#264b44'];
+ ['sky','moon','far','ink'].forEach((k,i)=>$('grove').style.setProperty('--'+k,colors[i]))
+}
+$('day').onclick=()=>paint(false);$('night').onclick=()=>paint(true);
+let ac,group,run=0;
+function stopSound(){run++;if(group){group.disconnect();group=null}$('audioStatus').textContent='声音已停止。'}
+async function play(n){
+ stopSound();const token=run;
+ try{
+ ac??=new AudioContext();await ac.resume();if(token!==run)return;
+ group=ac.createGain();group.gain.value=.12;group.connect(ac.destination);
+ const notes=n?[[0,155],[.29,146],[1.27,155],[1.52,110]]:[[0,392],[.51,494],[1.02,587],[1.53,494]];
+ notes.forEach(([offset,hz],i)=>{
+ const t=ac.currentTime+offset,o=ac.createOscillator(),g=ac.createGain();
+ o.type=n?'triangle':'sine';o.frequency.value=hz;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(1,t+.025);
+ g.gain.exponentialRampToValueAtTime(.001,t+.46);o.connect(g);g.connect(group);
+ if(i===3)o.onended=()=>{if(token===run)$('audioStatus').textContent='声音'+(n?'二':'一')+'播完了。下一步想往前走，还是停下来看看？'};
+ o.start(t);o.stop(t+.48)
+ });
+ $('audioStatus').textContent=n?'正在播放声音二 · 低音，间隔有变化':'正在播放声音一 · 高音，间隔均匀';
+ }catch{$('audioStatus').textContent='当前无法播放。声音一是间隔均匀的高音，声音二是间隔有变化的低音。'}
+}
+$('tone1').onclick=()=>play(false);$('tone2').onclick=()=>play(true);$('stop').onclick=stopSound;
+function page(){
+ const ids=['paper','timing','resume','mood'],target=ids.includes(location.hash.slice(1))?location.hash.slice(1):'paper';
+ reset();if(group)stopSound();
+ ids.forEach((id,i)=>{$(id).hidden=id!==target;const a=$('ptrm'[i]);if(id===target)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $('lesson').href=target==='resume'?'../venue/case.md':target==='mood'?'../atmosphere/case.md':'case.md';
+ window.scrollTo(0,0)
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){reset();if(group)stopSound()}});
+paper();resume();paint(false);page();window.onhashchange=page
+</script>
+</html>

@@ -1,0 +1,38 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 8,
+  "task_name": "一招",
+  "task_type": "评审",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 11.5,
+      "usage": {
+        "input_tokens": 11903,
+        "output_tokens": 411,
+        "cache_read_tokens": 0,
+        "total_tokens": 12314
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 14.21,
+      "usage": {
+        "input_tokens": 11881,
+        "output_tokens": 1823,
+        "cache_read_tokens": 0,
+        "total_tokens": 13704
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "**决定**：保留劈砍，不删。它是打满5拍破绽、拉开操作上限的关键招式，新手不用是因为还没学会算拍子，不是招式没用。\n\n**算例**：木人露5拍破绽时，单按快刺只能出2下（2+2=4拍），打8血，第5拍空着浪费；若用“快刺+劈砍”或“劈砍+快刺”，刚好2+3=5拍卡点收招，能打10血，比纯按快刺多25%伤害。\n\n**能让我改主意的试玩**：找一组纯新手试玩10分钟，在明确告诉他们“2+3能打满5拍”之后，如果绝大多数人依然宁愿少打2血也只按快刺，或者因为手忙脚乱频繁超时空挥、导致实际场均伤害还不如纯按快刺（低于8血），我就同意删掉劈砍。",
+  "draft_chars": 267,
+  "draft_sha256": "dd46647138d9da99a2443c371d75ef8f827508089b7025a32476ac790e86e2f3",
+  "total_seconds": 25.71
+}

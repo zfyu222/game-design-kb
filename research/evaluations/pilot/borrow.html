@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>谁肯借我车？ · 试一次任务验收</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2ec;color:#1a323a;font:16px/1.7 "Microsoft YaHei",system-ui,sans-serif}main{max-width:935px;margin:auto;padding:42px 22px}h1{font-size:clamp(30px,5vw,48px);margin:4px 0 8px;line-height:1.3}h2{font-size:1.14rem;margin:0 0 8px}p{margin:4px 0 14px}.eyebrow{font-size:.83rem;color:#19615a;font-weight:700;letter-spacing:.1em}.box{padding:24px;background:#fffefa;border:1px solid #d4d7cf;border-radius:14px;margin:22px 0}.score{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}#count{font-size:2.2rem;color:#963e17;font-weight:800;line-height:1.3}#count.full{color:#106356}#marks{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin:14px 0 22px}#marks span{background:#24675f;height:9px;border-radius:2px}#marks .no{background:#ffe8d6;border:1px dashed #a84212}fieldset{border:none;padding:0;margin:0}legend{padding:0 0 9px;font-weight:700}label{display:inline-flex;align-items:center;gap:4px;padding:9px 14px;border:1px solid #adb8b4;border-radius:7px;cursor:pointer;margin:0 5px 8px 0}label:has(:checked){background:#123f41;color:white}input{accent-color:#24675f;margin:0 4px 0 0}table{border-collapse:collapse;width:100%;text-align:left;margin:12px 0 15px;font-size:.95rem}th,td{padding:9px;border-bottom:1px solid #d4d7cf}thead{background:#edece6}tr.diff{background:#ffecdb;color:#803208}#why{background:#f4f2eb;padding:15px;border-radius:8px;margin:0}details{padding:14px 0;border-top:1px solid #ccd0c8}summary{cursor:pointer;font-weight:700}small{font-size:.86rem;color:#47575c}li{margin:5px 0}b{color:#105451}button{font:inherit;border-radius:8px;border:1px solid #1e6559;padding:7px 12px;background:#edf5ed;color:#114841;cursor:pointer}:focus-visible{outline:3px solid #a1380f;outline-offset:3px}
+@media(max-width:590px){main{padding:20px 13px}.box{padding:15px}label{padding:8px;margin-right:2px}th,td{padding:7px 3px;font-size:.88rem}ol{padding-left:22px}}
+</style>
+<main>
+<div class="eyebrow">CGame　/　策划验收练习</div>
+<h1>谁肯借我车？</h1>
+<p>周一你答应小林按时送货，结果迟到了。小赵不在场，没听到你答应。周二，小林不肯借车给你，小赵愿意借。</p>
+<p>你手里有一张调车单，<strong>只让指定的人当天必须借车</strong>。周三单子失效。假如你把单子给了本来就肯借的小赵，小林会改主意吗？</p>
+<section class="box" aria-label="试着改一个存档">
+<div class="score"><div><h2>六个存档能查出多少种错误？</h2><small>沿用第一份基础稿。只改第一个存档，其他五个不动。</small></div><div id="count" role="status"></div></div>
+<div id="marks" aria-hidden="true"></div>
+<fieldset><legend>周二，调车单给谁？</legend>
+<label><input type="radio" name="ticket" value="X" checked>不用单子</label>
+<label><input type="radio" name="ticket" value="L">给小林</label>
+<label><input type="radio" name="ticket" value="Z">给小赵</label>
+</fieldset>
+<table><thead><tr><th>谁肯借车</th><th>正确规则</th><th>有问题的版本</th></tr></thead><tbody id="actual"></tbody></table>
+<p id="why" aria-live="polite"></p>
+</section>
+<h2>为什么六份方案都没查出来？</h2>
+<p>六份方案都测了有人被迫借车，却都没测到这个组合。<b>把单子给愿意借的人，检查另一个人会不会也跟着改主意。</b> 测试时只看单子上的人，两版永远一样。</p>
+<details><summary>看这六个存档</summary><ol id="saves"></ol></details>
+<details><summary>看十六种故意写错的规则</summary><ol id="list"></ol></details>
+<small>这是一道模拟题。问题版本的表格只展示第 16 种错误。总数按六个存档、全部十六种错误重新算。没有统计真人玩家。</small>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const problems=['问详情也算承诺','拒绝也算承诺','补送就算准时','没送就不算接过活','答应就算失信，哪怕准时','不在场也知道承诺','旁听者总是听不见','有人旁听时反而只有他记得','单子不起作用','出单让双方都借车','单子用错了人','周三单子还有效','小赵从不拒借','小林从不拒借','不用单子两人就都愿意借','指定本来就愿意的人，另一人也被迫借车'];
+const names={L:'小林',Z:'小赵',X:'不用'};
+const text={Q:'问详情',R:'拒绝',Y:'答应',T:'准时',D:'迟到',N:'没送'};
+const files=['LYD0X','ZYN0X','LYN1L','ZYT1X','LQD1X','ZRN1X'];
+function run(code,bug=0){
+ const [who,p,d,b,k]=code;
+ const willing=['L','Z'].filter(id=>{
+   const knows=bug===6 || (id===who?!(bug===8&&b==='1'):b==='1'&&bug!==7);
+   const broke=(p==='Y'||(p==='Q'&&bug===1)||(p==='R'&&bug===2))&&
+      (d!=='T'||bug===5)&&!(d==='D'&&bug===3)&&!(d==='N'&&bug===4);
+   return !knows||!broke||(bug===13&&id==='Z')||(bug===14&&id==='L')||(bug===15&&k==='X');
+ });
+ function yes(day,id){
+   if(willing.includes(id))return true;
+   if(k==='X')return false;
+   if(day===3)return bug===12&&k===id;
+   if(bug===16&&willing.includes(k)||bug===10)return true;
+   return bug===11?k!==id:bug!==9&&k===id;
+ }
+ return [2,3].map(day=>['L','Z'].filter(id=>yes(day,id)).map(id=>names[id]).join('、')||'都不借');
+}
+function update(){
+ const choice=document.querySelector('input:checked').value;
+ files[0]='LYD0'+choice;
+ const hit=problems.map((_,i)=>files.some(c=>run(c).join()!=run(c,i+1).join()));
+ const count=hit.filter(Boolean).length;
+ el('count').textContent=count+' / 16';el('count').classList.toggle('full',count===16);
+ el('marks').innerHTML=hit.map(h=>'<span class="'+(h?'':'no')+'"></span>').join('');
+ const correct=run(files[0]),wrong=run(files[0],16);
+ el('actual').innerHTML=correct.map((v,i)=>'<tr class="'+(v===wrong[i]?'':'diff')+'"><th>'+['周二','周三'][i]+'</th><td>'+v+'</td><td>'+wrong[i]+'</td></tr>').join('');
+ el('why').textContent={X:'两版都只有小赵肯借。试试把调车单给他。',L:'小林被指定，周二必须借。小赵本来就愿意，两版看起来一样。换给小赵试试。',Z:'查到了！单子上写的是小赵，跟小林没关系。问题版本却让小林也借了车。这一条替换还保住了原来的 15 项。'}[choice];
+ el('list').innerHTML=problems.map((v,i)=>'<li>'+(hit[i]?'已检出':'未检出')+'　'+v+'</li>').join('');
+ el('saves').innerHTML=files.map(([w,p,d,b,k])=>'<li>找'+names[w]+'，'+text[p]+'，'+text[d]+'，另一人'+(b==='1'?'在场':'不在场')+'，调车单'+(k==='X'?'不用':'给'+names[k])+'。</li>').join('');
+}
+document.querySelector('fieldset').onchange=update;
+update();
+</script>
+</html>

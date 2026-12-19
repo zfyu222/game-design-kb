@@ -1,0 +1,21 @@
+{
+  "mode": "closed",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "reverse": false,
+  "seconds": 58.0,
+  "usage": {
+    "input_tokens": 12388,
+    "output_tokens": 10819,
+    "cache_read_tokens": 0,
+    "total_tokens": 23207
+  },
+  "tools": [],
+  "chars": {
+    "送药": 351,
+    "钟楼": 341,
+    "山庄": 314
+  },
+  "sha256": "8baa4e8da6339f654d8551830b07bfb78de2764f82527c2b13d8d66eb7053275",
+  "prompt_hash": "05aa1b17c2be6c320fa92aed0e7f16adfecb4cb7840940405d00722f6e946d18"
+}

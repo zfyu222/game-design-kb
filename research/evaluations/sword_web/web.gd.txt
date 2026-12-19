@@ -1,0 +1,250 @@
+extends "res://sword.gd"
+
+const TRAVELER=preload("res://game/actors/traveler.gd")
+const HELP="点选或按数字    ·    E / Esc / 点空白  离开"
+var stone=TRAVELER.new()
+var status=Label.new()
+var choices: Array=[]
+var reading_stone=false
+var trees=Node2D.new()
+
+func _ready() -> void:
+	stone.position=Vector2(524,143)
+	stone.name="Shi"
+	stone.modulate=Color(1.25,0.77,1.28)
+	$Actors.add_child(stone)
+	$HUD.add_child(status)
+	status.position=Vector2(337,37)
+	status.add_theme_font_size_override("font_size",11)
+	status.add_theme_color_override("font_color",Color("e9f2da"))
+	var title=Label.new()
+	title.position=Vector2(337,12)
+	title.text="师弟阿石的心事"
+	title.add_theme_font_size_override("font_size",17)
+	title.add_theme_color_override("font_color",Color("ffdc99"))
+	$HUD.add_child(title)
+	super()
+	$HUD/Area.text="师妹林岚的木剑"
+	for target_actor in [scout,stone]:
+		var label=Label.new()
+		label.text="林岚" if target_actor==scout else "阿石"
+		label.position=Vector2(-12,9)
+		label.add_theme_font_size_override("font_size",11)
+		label.add_theme_constant_override("outline_size",4)
+		label.add_theme_color_override("font_outline_color",Color("122021"))
+		target_actor.add_child(label)
+	$Forest.add_child(trees)
+	trees.draw.connect(grove)
+	_refresh()
+
+func grove() -> void:
+	for point in [Vector2(430,126),Vector2(460,137),Vector2(414,158),Vector2(446,173),Vector2(421,192)]:
+		trees.draw_rect(Rect2(point.x-4,point.y-24,8,24),Color("473733"))
+		for layer in range(3):
+			var foot=point-Vector2(0,10+15*layer)
+			var w=24-4*layer
+			trees.draw_colored_polygon(PackedVector2Array([foot+Vector2(-w,0),foot+Vector2(0,-36),foot+Vector2(w,0)]),Color("143736").lightened(0.04*layer))
+
+func _nearby() -> Node2D:
+	if player.position.distance_to(stone.position)<=REACH:
+		return stone
+	return super()
+
+func _physics_process(delta:float) -> void:
+	super(delta)
+	if not dialogue.visible and _nearby()==stone:
+		hint.text="E  ·  和阿石说话"
+
+func _unhandled_input(event:InputEvent) -> void:
+	if not dialogue.visible and event is InputEventMouseButton and event.pressed and event.button_index==MOUSE_BUTTON_LEFT:
+		if make_input_local(event).position.distance_to(stone.position+Vector2.UP*8)<24:
+			target=stone
+			destination=stone.position
+			walking=true
+			queue_redraw()
+			return
+	super(event)
+
+func show_page(kind:String,line:String,options:Array,help:String) -> void:
+	super(kind,line,options,help)
+	var extra=16 if kind=="web" and "\n" in line else 0
+	$HUD/Dialogue/Line.size.y=40 if options.is_empty() else 26+extra
+	dialogue.size.y+=extra
+	dialogue.position.y-=extra
+	for i in range(4):
+		rows[i].position.y=66+extra+28*floori(i/2.0)
+	$HUD/Dialogue/Continue.position.y+=extra
+
+func talk(line:String,items:Array) -> void:
+	assert(items.size()<=4)
+	choices=items
+	var labels=[]
+	for pair in items:
+		labels.append(pair[1])
+	show_page("web",line,labels,HELP)
+
+func close_box() -> void:
+	choices=[]
+	super()
+
+func _interact(actor:Node2D) -> void:
+	if not actor:
+		return
+	reading_stone=actor==stone
+	if actor==relic or (actor==scout and quest<Quest.FOUND):
+		super(actor)
+		return
+	_stop()
+	hint.hide()
+	dialogue.show()
+	$HUD/Dialogue/Speaker.text="师弟  ·  阿石" if reading_stone else data.speaker
+	if reading_stone:
+		stone_menu()
+	else:
+		lin_menu()
+
+# 练剑沿用 quest 和 leader。阿石的决定与两次传话各自存放。
+enum Fate { OPEN, STAY, OUT }
+enum Tip { NONE, WATCH, FEINT, OFFER }
+var met=false
+var fate=Fate.OPEN
+var tip=Tip.NONE
+var delivered=false
+var reported=false
+var trust_lost=false
+var accepted=false
+
+func _refresh() -> void:
+	super()
+	if not met:
+		status.text="去右边的松树下找阿石"
+	elif fate==Fate.OPEN:
+		status.text="阿石还在犹豫" if tip==Tip.NONE else "回去跟阿石聊聊"
+	else:
+		status.text="✓  阿石明天上场" if fate==Fate.STAY else "✓  阿石决定退赛"
+		if not reported:
+			status.text+="  ·  可给林岚捎个话"
+	if quest==Quest.COMPLETE and met and not reported and (tip==Tip.NONE or fate!=Fate.OPEN):
+		$HUD/Objective.text="✓  木剑已还  ·  可以再找林岚"
+	stone.marker="!" if not met else ("?" if fate==Fate.OPEN else "")
+	stone.queue_redraw()
+
+func stone_menu() -> void:
+	if fate!=Fate.OPEN:
+		if trust_lost:
+			result(("我明天会上场。" if fate==Fate.STAY else "我已经退了。")+"下回我可不敢跟你说心里话了。")
+		else:
+			var again=[]
+			var greeting="明天记得来看我啊！我还藏了一招，想不想试试？" if fate==Fate.STAY else "我明天在台下给师姐叫好。你听听，我这么喊行不行？"
+			again.append(["extra","来，接你一招。" if fate==Fate.STAY else "喊一声我听听。"])
+			if tip==Tip.OFFER and not delivered:
+				again.append(["admit","我把你怕上台的事告诉林岚了。"])
+			again.append(["leave","我先走了。"])
+			talk(greeting,again)
+		return
+	var line="明天的比武，我不想去了。台下那么多人，万一手一抖，剑掉了……\n别告诉林岚啊。我昨天还笑她拿不稳剑呢。"
+	if met:
+		line="你来了。明天上不上场，我还是拿不定主意。"
+	met=true
+	_refresh()
+	var items=[["private","我背过身，你先练一招？"],["rest","真想退的话，我支持你。"]]
+	match tip:
+		Tip.NONE: items.append(["ask","我问问林岚怕不怕，不提你。"])
+		Tip.WATCH: items.append(["watch","林岚说，别看台下，盯着剑。"])
+		Tip.FEINT: items.append(["feint","试试林岚那招，先骗我出手。"])
+		Tip.OFFER: items.append(["tell","我跟她说了。她想陪你去。"])
+	items.append(["leave","你慢慢想，我先走了。"])
+	talk(line,items)
+
+func lin_menu() -> void:
+	if quest==Quest.FOUND:
+		menu()
+		return
+	var a=data.after[leader-1]
+	var items=[["bout",a[1]]]
+	if met and fate==Fate.OPEN and tip==Tip.NONE:
+		items.append(["chat","跟她聊聊明天的比武。"])
+	if fate!=Fate.OPEN and not reported:
+		items.append(["report",report_line()])
+	if reported:
+		items.append(["practice", drill()[1]])
+	items.append(["leave","先歇会儿。"])
+	talk(a[0] if not reported else "还练吗？我这会儿手正热呢。",items)
+
+func report_line() -> String:
+	if fate==Fate.OUT: return "阿石明天不上了，给你加油。"
+	if accepted: return "阿石约你明早在山门口见。"
+	if delivered and not trust_lost: return "阿石用了你的法子，托我谢你。"
+	return "阿石说他明天上场。"
+
+func drill() -> Array:
+	if fate==Fate.OUT:
+		return ["他要给我叫好？坏了，我一听见有人喊我的名字就想笑。\n你先喊一声，让我试试能不能忍住。","学台下的人，给她叫声好。","（你扯着嗓子喊了声「林岚，好剑法！」她扑哧一笑，剑都歪了。）\n再来一回。你别学阿石的腔调，我准能忍住！"]
+	if delivered and tip==Tip.WATCH:
+		return ["他也盯着剑看？那我可得试试，要是看不见剑怎么办。\n你把剑藏在身后，别让我瞧见。","把木剑藏在身后，突然出招。","（她侧身闪开，笑着指了指地上。）\n你的影子把你卖啦！"]
+	if delivered and tip==Tip.FEINT:
+		return ["阿石也学会骗人了？那要是人家不上当呢？\n来，这次你可别急着动。","站着不动，等她真出剑。","（她连晃两下，见你没动，干脆用剑轻轻一点。）\n叫你别急，没叫你站着挨打呀！"]
+	return [("好，明早山门口见。" if accepted else "好啊，明天台上见！")+"你先转过去，等我喊你再回头。","背过身，等她喊你再看。","（你刚听见「看招」就回过头去。她的剑还藏在背后。）\n谁说喊了就得出剑？这回你可猜不着了吧。"]
+
+func choose(n:int) -> void:
+	if page!="web":
+		super(n)
+		return
+	var action=choices[n-1][0]
+	match action:
+		"leave": close_box()
+		"ask":
+			result("好啊，她明天也上场。要是她也怕，你帮我问问她怎么办。\n说好了啊，可别让她知道是我问的。")
+		"private":
+			talk("行，你先转过去。等我叫你再看。\n（过了一会儿，背后传来一声「看招！」）",[["turn","回头接他一剑。"],["leave","先不练了。"]])
+		"turn":
+			fate=Fate.STAY
+			result("（你一回头，他的木剑已经架在你肩上了。）\n嘿，只要出了第一剑，我就不怕了。明天我上！跟师姐说一声吧。")
+		"rest":
+			fate=Fate.OUT
+			result("我想好了，明天这场我不比了。\n帮我跟师姐说一声，我去台下给她叫好！")
+		"chat":
+			talk("怎么，你也睡不着？",[
+				["quiet","那么多人看着，你紧张吗？"],
+				["reveal","阿石怕丢脸，想退赛。"],
+				["leave","算了，没什么。"]])
+		"quiet":
+			if leader==1:
+				tip=Tip.WATCH
+				result("紧张啊。刚才我光顾着看你的剑，倒把别的都忘了。\n明天我也这么办。")
+			else:
+				tip=Tip.FEINT
+				result("当然紧张。我就先虚晃一下，骗对方出手。\n他一动，我哪还有空想台下的事？")
+		"reveal":
+			tip=Tip.OFFER
+			result("他也怕啊？昨天还笑话我呢！\n你问问他，明早愿不愿意跟我一起去？有个伴，我也踏实点。")
+		"watch":
+			delivered=true
+			fate=Fate.STAY
+			result("（你朝他肩头看去。他盯着你的剑，一下就挡住了。）\n哎，真管用！明天我上。替我谢谢师姐。")
+		"feint":
+			delivered=true
+			fate=Fate.STAY
+			result("（他往左一晃。你刚抬手，他的剑已经碰到了你的腰带。）\n上当了吧？明天我就这么打！替我谢过师姐。")
+		"tell":
+			accepted=true
+			fate=Fate.STAY
+			delivered=true
+			trust_lost=true
+			result("我不是让你别说吗？……她真愿意陪我去？那我去。\n你跟她说，我明早在山门口等她。")
+		"extra":
+			if fate==Fate.STAY:
+				result("（阿石故意松手，左手接住落下的木剑，轻轻碰了碰你的腰。）\n看，剑掉了也能赢！")
+			else:
+				result("师姐一出剑，谁都得靠边！\n（他自己先笑了。）算了，还是喊声「好」吧。")
+		"admit":
+			delivered=true
+			trust_lost=true
+			result("不是说了别告诉她吗？……算了，明天的事我不改主意。")
+		"bout": result(data.after[leader-1][2])
+		"report":
+			reported=true
+			result(drill()[0])
+		"practice": result(drill()[2])
+		_: assert(false,str(action))
+	_refresh()

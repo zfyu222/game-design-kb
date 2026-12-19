@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三个码头 · 多人合作与分工</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f3ec;color:#163839;font:16px/1.65 "Microsoft YaHei",sans-serif}
+main{width:min(996px,94%);margin:30px auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+h1,h2,p{margin:0}h1{font-size:34px;letter-spacing:2px}h2{font-size:19px}
+small,footer{color:#496463;font-size:14px}
+b,small{font-weight:700}
+svg{width:260px;flex:none}
+button,select{font:inherit;color:inherit;cursor:pointer;background:#fffef9;border:1px solid #bfcfc7;border-radius:8px;padding:7px 12px}
+button:hover,select:hover{border-color:#156e64}
+button:focus-visible,select:focus-visible{outline:3px solid #1b65a6;outline-offset:3px}
+nav,.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+nav{margin:22px 0 14px;flex-wrap:wrap}
+nav button{flex:1;font-weight:bold;white-space:nowrap}
+nav button[aria-pressed=true]{background:#164846;color:white;border-color:#164846}
+article{display:grid;grid-template-columns: 4fr 6fr;gap:16px;align-items:start}
+section{padding:22px;background:#fffef9;border-radius:16px;border:1px solid #d6ded6}
+section p{margin:10px 0}
+#reset{font-size:14px}
+fieldset{padding:0;margin:20px 0 0;border:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+legend{padding:0;margin-bottom:6px;font-weight:bold}
+label{font-size:15px}select{display:block;width:100%;margin-top:4px;background:#f5f6ed;padding:6px 2px}
+#both label{display:block;margin-top:16px}
+[hidden]{display:none!important}
+strong{font-size:28px;color:#136961}
+table{width:100%;table-layout:fixed;text-align:center;border-spacing:6px;margin:8px 0}
+th{font-size:14px}th:first-child{width:18%}
+td{padding:0}td button{width:100%;height:66px;background:#ffede2;color:#893d21;border:2px solid transparent;font-size:14px;padding:0}
+td button.win{background:#dbf1e8;color:#11594f}
+td button[aria-pressed=true]{border-color:currentColor}
+td b{display:block;font-size:16px}
+#detail{background:#f4f3eb;padding:12px 16px;border-radius:10px}
+#detail p{margin:2px 0}
+aside{margin-top:18px;padding:14px 20px;border-left:4px solid #da9940;background:#fff7e6}
+footer{margin-top:14px}
+@media(max-width:780px){article{grid-template-columns:1fr}main{margin-top:12px}section{padding:15px}svg{display:none}nav button{font-size:14px;padding:8px 4px}th,td button{font-size:13px}table{border-spacing:3px}h1{font-size:28px}td b{font-size:14px}th:first-child{width:21%}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><small>多人合作与分工　/　纸上实验</small><h1>三个码头</h1>
+<p>岸上只知道哪条路断了，船上只知道哪儿水浅。<br>西、中、东各有一个码头。两人选到同一处才能接上货。</p></div>
+<svg viewBox="0 0 260 114" aria-hidden="true">
+<rect width="260" height="114" rx="14" fill="#c3e5de"/>
+<path d="M0 45 Q56 34 121 46T260 40V14Q260 0 246 0H14Q0 0 0 14Z" fill="#e8d9af"/>
+<path d="M45 28V68M130 28V68M215 28V68" stroke="#a3724a" stroke-width="17"/>
+<path d="M45 28V68M130 28V68M215 28V68" stroke="#f0bf89" stroke-width="15" stroke-dasharray="5 2"/>
+<g text-anchor="middle" font-size="15" fill="#163839"><text x="45" y="21">西</text><text x="130" y="21">中</text><text x="215" y="21">东</text></g>
+<path d="M20 85h20m15 13h24m120-10h18m8 11h19M158 75h20M75 60h12" stroke="#67a9a4" stroke-width="3" stroke-linecap="round"/>
+<path d="M98 89h62l-11 13h-40z" fill="#184b49"/><path d="M116 89v-13h21v13m3 0v-9h9v9" fill="#d9843e"/>
+</svg>
+</header>
+<nav aria-label="报信规则"><button id="solo">各自挑</button><button id="lead">岸上先定</button><button id="talk">互报消息</button></nav>
+<article>
+<section><div class="row"><h2>出发前的约定</h2><button id="reset">恢复默认</button></div>
+<p id="intro"></p>
+<fieldset id="shore"><legend>岸上遇到断路，去哪儿？</legend></fieldset>
+<fieldset id="boat"><legend>船上遇到浅滩，去哪儿？</legend></fieldset>
+<div id="both" hidden>
+<label>谁先报障碍？<select id="first"><option value="shore">岸上报断路，船上回去处</option><option value="boat">船上报浅滩，岸上回去处</option></select></label>
+<label>两处都能去时，回话的人怎么挑？<select id="prefer"><option value="west">挑靠西的</option><option value="east">挑靠东的</option></select></label>
+</div>
+</section>
+<section><div class="row"><h2>能碰头的现场</h2><strong id="score" aria-live="polite"></strong></div>
+<small>每格先写岸上，再写船上。点一格看经过。</small>
+<table aria-label="断路与浅滩的九种组合"><thead><tr><th scope="col">岸 / 船</th><th scope="col">西边水浅</th><th scope="col">中间水浅</th><th scope="col">东边水浅</th></tr></thead><tbody id="grid"></tbody></table>
+<div id="detail" aria-live="polite"></div>
+</section>
+</article>
+<aside id="question"></aside>
+<footer>九种现场各算一次。这里比较约定能应付多少种情况，实际玩家的胜率要另测。</footer>
+</main>
+<script id="math">
+const docks = [0,1,2];
+function available(...blocked) {
+  return docks.filter(d=>!blocked.includes(d));
+}
+function meet(mode,a,b,shore,boat,first,prefer) {
+  const options=available(a,b);
+  let land=shore[a], ship=boat[b], decider=null;
+  if(mode==="lead" && land!==b) ship=land;
+  if(mode==="talk"){
+    land=ship=options[prefer==="west"?0:options.length-1];
+    if(options.length>1) decider=first==="shore"?"boat":"shore";
+  }
+  return {land,ship,options,decider};
+}
+</script>
+<script>
+const $=id=>document.getElementById(id), nameOf=i=>"西中东"[i], place=i=>["西边","中间","东边"][i];
+const info={
+  solo:["途中不能联络。每一边遇到三种情况，各挑好自己的去处。","先试着多碰上一次。船上遇到东边水浅也往西开，哪些格子变了？"],
+  lead:["岸上先选码头，告诉船家就走。船能跟就跟，水浅就去最靠西的可用码头，没法通知岸上。","任意改一条约定。每一行总有一次错过，为什么？"],
+  talk:["先把不能去的地方告诉对方。对方挑好两边都能去的码头，回话后再一起走。","点正中间那格，试着改选另一处。再交换报信顺序，看看这次谁能改主意，碰头次数变了吗？"]
+};
+let mode="solo", selected=1;
+for(const side of ["shore","boat"]){
+  for(const blocked of docks){
+    const label=document.createElement("label");
+    label.textContent=place(blocked)+(side==="shore"?"路断":"水浅");
+    const select=document.createElement("select");
+    select.id=side+blocked;
+    select.setAttribute("aria-label",(side==="shore"?"岸上":"船上")+label.textContent+"时去哪儿");
+    for(const d of available(blocked)) select.add(new Option("去"+place(d),d));
+    label.append(select);$(side).append(label);
+  }
+}
+for(const a of docks){
+  const row=$("grid").insertRow();
+  const head=document.createElement("th");head.scope="row";head.textContent=place(a)+"断路";row.append(head);
+  for(const b of docks){
+    const btn=document.createElement("button");btn.id="c"+(3*a+b);
+    btn.onclick=()=>{selected=3*a+b;render()};
+    row.insertCell().append(btn);
+  }
+}
+function render(){
+  for(const id of Object.keys(info)) $(id).setAttribute("aria-pressed",id===mode);
+  $("boat").hidden=mode!=="solo";$("shore").hidden=mode==="talk";$("both").hidden=mode!=="talk";
+  [$("intro").textContent,$("question").textContent]=info[mode];
+  const plan=side=>docks.map(i=>Number($(side+i).value));
+  const shore=plan("shore"),boat=mode==="lead"?[1,0,0]:plan("boat");
+  let score=0;
+  for(const a of docks)for(const b of docks){
+    const {land,ship,options,decider}=meet(mode,a,b,shore,boat,$("first").value,$("prefer").value);
+    const win=land===ship,index=3*a+b,cell=$("c"+index);
+    if(win)score++;
+    const result=win?"碰头":"错过",pair=nameOf(land)+" / "+nameOf(ship);
+    cell.className=win?"win":"";
+    cell.innerHTML="<b>"+pair+"</b>"+result;
+    cell.setAttribute("aria-pressed",selected===index);
+    const scene=place(a)+"断路，"+place(b)+"水浅";
+    cell.setAttribute("aria-label",scene+"，岸上去"+place(land)+"，船上去"+place(ship)+"，"+result);
+    if(selected!==index)continue;
+    const places=options.map(place).join("和");
+    const why=mode==="talk"?(decider?(decider==="boat"?"船上":"岸上")+"挑了"+place(land)+"，回话后一起走。":"只剩一处，换谁回话都一样。"):
+      mode==="lead"?(win?"船能跟去"+place(land)+"。":"岸上已去"+place(land)+"，那儿水浅，船只好改去"+place(ship)+"。"):
+      (win?"两边按约定都去了"+place(land)+"。":"岸上去了"+place(land)+"，船去了"+place(ship)+"，途中没法改约。");
+    $("detail").innerHTML="<b>"+scene+"</b><p>两人都能到的地方在"+places+"。"+why+"</p>";
+  }
+  $("score").textContent=score+" / 9";
+}
+for(const id of Object.keys(info)) $(id).onclick=()=>{mode=id;render()};
+for(const el of document.querySelectorAll("select")) el.onchange=render;
+function reset(){
+  for(const el of document.querySelectorAll("select")) el.selectedIndex=0;
+  $("boat2").value="1";selected=1;render();
+}
+$("reset").onclick=reset;reset();
+</script>
+</body>
+</html>

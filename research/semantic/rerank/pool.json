@@ -1,0 +1,2957 @@
+{
+ "corpus": "c62b47a10de2520965aed21c0057878ab41c2f88f2449bc5947931baf6e8e843",
+ "rows": {
+  "A01": {
+   "query": "剿匪和给村里送粮写成了两份跑腿，怎样让帮一边的举动也能影响另一边？",
+   "base": [
+    "topics/order/model.md",
+    "topics/production/model.md",
+    "topics/coop/model.md"
+   ],
+   "previous": [
+    "topics/order/model.md",
+    "topics/production/model.md",
+    "topics/practice/rules_meaning.md"
+   ],
+   "rrf": [
+    "topics/coop/model.md",
+    "topics/order/model.md",
+    "topics/production/model.md",
+    "topics/revisit/procedural_audio.md",
+    "threads.md",
+    "topics/strategy/case.md",
+    "topics/relationships/model.md",
+    "topics/combat/README.md",
+    "topics/discovery/patterns.md",
+    "topics/loops/case.md",
+    "topics/practice/iteration_plan.md",
+    "topics/practice/rules_meaning.md"
+   ],
+   "docs": [
+    241,
+    435,
+    538,
+    670,
+    110,
+    731,
+    575,
+    228,
+    299,
+    395,
+    485,
+    510
+   ]
+  },
+  "A02": {
+   "query": "先把人救回来才遇见贴告示的家属，他还该求我去找人吗？",
+   "base": [
+    "topics/practice/rules_meaning.md",
+    "topics/expertise/case.md",
+    "topics/relationships/model.md"
+   ],
+   "previous": [
+    "topics/practice/rules_meaning.md",
+    "topics/expertise/case.md",
+    "topics/relationships/model.md"
+   ],
+   "rrf": [
+    "topics/practice/rules_meaning.md",
+    "topics/relationships/model.md",
+    "topics/expertise/case.md",
+    "topics/practice/living_city.md",
+    "topics/choices/elegance.md",
+    "topics/experience/case.md",
+    "topics/expertise/model.md",
+    "principles/consequences.md",
+    "topics/practice/scene_timing.md",
+    "topics/revisit/generator_audit.md",
+    "topics/choices/authorship.md",
+    "topics/discovery/patterns.md"
+   ],
+   "docs": [
+    511,
+    576,
+    333,
+    490,
+    185,
+    307,
+    346,
+    61,
+    514,
+    660,
+    174,
+    294
+   ]
+  },
+  "A03": {
+   "query": "宝箱就在眼皮底下，没人想到能把凳子拖过去垫脚，怎么让人自己悟出来？",
+   "base": [
+    "topics/practice/portfolio.md",
+    "topics/discovery/case.md",
+    "topics/space/README.md"
+   ],
+   "previous": [
+    "topics/practice/portfolio.md",
+    "topics/discovery/case.md",
+    "topics/choices/playable_writing.md"
+   ],
+   "rrf": [
+    "topics/practice/portfolio.md",
+    "topics/discovery/case.md",
+    "topics/choices/playable_writing.md",
+    "topics/practice/prototype_sequence.md",
+    "topics/space/README.md",
+    "topics/loops/patterns.md",
+    "topics/strategy/README.md",
+    "topics/discovery/patterns.md",
+    "quick.md",
+    "topics/playtest/README.md",
+    "topics/choices/authority.md",
+    "topics/interface/patterns.md"
+   ],
+   "docs": [
+    494,
+    280,
+    199,
+    499,
+    719,
+    417,
+    746,
+    292,
+    96,
+    478,
+    167,
+    387
+   ]
+  },
+  "A04": {
+   "query": "空着手能钻的洞，扛着伤员却出不去，怎样排查这类地形问题？",
+   "base": [
+    "topics/expertise/model.md",
+    "topics/resources/patterns.md",
+    "topics/discovery/patterns.md"
+   ],
+   "previous": [
+    "topics/expertise/model.md",
+    "topics/resources/patterns.md",
+    "thinking.md"
+   ],
+   "rrf": [
+    "topics/discovery/patterns.md",
+    "topics/combat/patterns.md",
+    "topics/space/model.md",
+    "topics/expertise/model.md",
+    "topics/resources/patterns.md",
+    "topics/production/case.md",
+    "thinking.md",
+    "topics/experience/patterns.md",
+    "topics/trade/patterns.md",
+    "topics/expertise/patterns.md",
+    "topics/practice/generator_responsibility.md",
+    "topics/agency/options.md"
+   ],
+   "docs": [
+    291,
+    221,
+    709,
+    345,
+    617,
+    534,
+    103,
+    320,
+    761,
+    355,
+    483,
+    120
+   ]
+  },
+  "A05": {
+   "query": "小怪出爪前已经闪红了，可主角还在收刀，玩家根本躲不开",
+   "base": [
+    "topics/interface/README.md",
+    "topics/revisit/stakes.md",
+    "topics/discovery/patterns.md"
+   ],
+   "previous": [
+    "topics/interface/README.md",
+    "topics/revisit/stakes.md",
+    "topics/combat/patterns.md"
+   ],
+   "rrf": [
+    "topics/revisit/stakes.md",
+    "topics/discovery/patterns.md",
+    "topics/interface/README.md",
+    "topics/loops/patterns.md",
+    "topics/damage/patterns.md",
+    "topics/loops/failure.md",
+    "topics/playtest/model.md",
+    "topics/agency/options.md",
+    "topics/resources/patterns.md",
+    "topics/resources/model.md",
+    "topics/interface/patterns.md",
+    "topics/choices/authority.md"
+   ],
+   "docs": [
+    695,
+    290,
+    391,
+    420,
+    269,
+    400,
+    468,
+    122,
+    617,
+    601,
+    387,
+    168
+   ]
+  },
+  "A06": {
+   "query": "船大一号能多装两篓鱼，可付完造船的钱连鱼苗都买不够，升级值吗？",
+   "base": [
+    "topics/trade/patterns.md",
+    "topics/resources/model.md",
+    "topics/revisit/balance_chart.md"
+   ],
+   "previous": [
+    "topics/trade/patterns.md",
+    "topics/resources/model.md",
+    "topics/revisit/stakes.md"
+   ],
+   "rrf": [
+    "topics/trade/patterns.md",
+    "topics/resources/model.md",
+    "topics/revisit/balance_chart.md",
+    "topics/revisit/return_reasons.md",
+    "topics/expertise/README.md",
+    "topics/trade/case.md",
+    "topics/order/patterns.md",
+    "topics/combat/model.md",
+    "topics/practice/rules_meaning.md",
+    "topics/revisit/stakes.md",
+    "topics/coop/patterns.md",
+    "topics/trade/README.md"
+   ],
+   "docs": [
+    766,
+    605,
+    630,
+    683,
+    367,
+    749,
+    450,
+    212,
+    511,
+    696,
+    247,
+    772
+   ]
+  },
+  "A07": {
+   "query": "四个人下本，老手一个人开完了所有机关，另外三个只能跟着走",
+   "base": [
+    "topics/playtest/case.md",
+    "topics/practice/iteration_plan.md",
+    "topics/practice/rules_meaning.md"
+   ],
+   "previous": [
+    "topics/playtest/case.md",
+    "topics/practice/iteration_plan.md",
+    "topics/space/model.md"
+   ],
+   "rrf": [
+    "topics/playtest/case.md",
+    "topics/practice/iteration_plan.md",
+    "topics/coop/patterns.md",
+    "topics/practice/rules_meaning.md",
+    "topics/expertise/model.md",
+    "topics/coop/case.md",
+    "topics/space/model.md",
+    "topics/expertise/improvement.md",
+    "topics/playtest/model.md",
+    "topics/production/model.md",
+    "topics/revisit/rule_generation.md",
+    "quick.md"
+   ],
+   "docs": [
+    462,
+    485,
+    249,
+    509,
+    344,
+    232,
+    710,
+    342,
+    467,
+    537,
+    692,
+    95
+   ]
+  },
+  "A08": {
+   "query": "点了第二位队友准备治疗，血量一刷新，药却喂给了别人",
+   "base": [
+    "topics/damage/README.md",
+    "topics/expertise/model.md",
+    "topics/loops/case.md"
+   ],
+   "previous": [
+    "topics/damage/README.md",
+    "topics/expertise/model.md",
+    "topics/revisit/enemy_waves.md"
+   ],
+   "rrf": [
+    "topics/damage/README.md",
+    "topics/expertise/model.md",
+    "topics/loops/case.md",
+    "topics/relationships/case.md",
+    "topics/interface/README.md",
+    "topics/combat/patterns.md",
+    "topics/revisit/enemy_waves.md",
+    "topics/venue/patterns.md",
+    "topics/strategy/case.md",
+    "topics/playtest/model.md",
+    "topics/choices/balance_target.md",
+    "principles/motivation.md"
+   ],
+   "docs": [
+    273,
+    344,
+    395,
+    565,
+    390,
+    224,
+    645,
+    779,
+    731,
+    468,
+    183,
+    82
+   ]
+  },
+  "A09": {
+   "query": "砍掉美术两天的活，怎么到周五还是做不完？",
+   "base": [
+    "topics/production/case.md",
+    "topics/revisit/content_tools.md",
+    "topics/prototyping/model.md"
+   ],
+   "previous": [
+    "topics/production/case.md",
+    "topics/revisit/content_tools.md",
+    "topics/production/model.md"
+   ],
+   "rrf": [
+    "topics/production/case.md",
+    "topics/revisit/content_tools.md",
+    "topics/prototyping/model.md",
+    "topics/production/model.md",
+    "topics/production/README.md",
+    "topics/practice/iteration_plan.md",
+    "topics/choices/authority.md",
+    "topics/revisit/return_window.md",
+    "topics/revisit/return_reasons.md",
+    "topics/relationships/patterns.md",
+    "topics/loops/model.md",
+    "topics/production/patterns.md"
+   ],
+   "docs": [
+    531,
+    633,
+    559,
+    539,
+    552,
+    484,
+    169,
+    687,
+    684,
+    589,
+    409,
+    544
+   ]
+  },
+  "A10": {
+   "query": "试玩员一看有人卡住就教他怎么走，最后统计的过关人数还能信吗？",
+   "base": [
+    "topics/discovery/patterns.md",
+    "topics/playtest/case.md",
+    "topics/prototyping/case.md"
+   ],
+   "previous": [
+    "topics/discovery/patterns.md",
+    "topics/playtest/case.md",
+    "topics/playtest/patterns.md"
+   ],
+   "rrf": [
+    "topics/playtest/case.md",
+    "topics/prototyping/case.md",
+    "topics/playtest/patterns.md",
+    "topics/playtest/model.md",
+    "topics/discovery/patterns.md",
+    "topics/discovery/README.md",
+    "topics/revisit/region_variation.md",
+    "topics/resources/patterns.md",
+    "topics/order/model.md",
+    "topics/production/case.md",
+    "topics/strategy/model.md",
+    "topics/practice/pvp_growth.md"
+   ],
+   "docs": [
+    464,
+    553,
+    471,
+    468,
+    297,
+    305,
+    674,
+    619,
+    439,
+    532,
+    732,
+    503
+   ]
+  },
+  "A11": {
+   "query": "每次固定扣六点和一半落空一半扣十二点，哪种更容易在两下内打倒十血的怪？",
+   "base": [
+    "topics/practice/pvp_growth.md",
+    "topics/resources/patterns.md",
+    "topics/choices/audience_fit.md"
+   ],
+   "previous": [
+    "topics/practice/pvp_growth.md",
+    "topics/resources/patterns.md",
+    "topics/damage/model.md"
+   ],
+   "rrf": [
+    "topics/practice/pvp_growth.md",
+    "topics/resources/patterns.md",
+    "topics/choices/audience_fit.md",
+    "topics/expertise/patterns.md",
+    "topics/damage/patterns.md",
+    "topics/loops/patterns.md",
+    "topics/revisit/generative_art.md",
+    "topics/damage/model.md",
+    "topics/relationships/patterns.md",
+    "topics/playtest/patterns.md",
+    "invention.md",
+    "topics/trade/patterns.md"
+   ],
+   "docs": [
+    502,
+    614,
+    161,
+    361,
+    267,
+    417,
+    659,
+    263,
+    581,
+    477,
+    8,
+    760
+   ]
+  },
+  "A12": {
+   "query": "只有一个下午，怎样花最少力气确认这个玩法值得继续做？",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/production/patterns.md",
+    "topics/prototyping/README.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/production/patterns.md",
+    "invention.md"
+   ],
+   "rrf": [
+    "topics/prototyping/README.md",
+    "topics/production/patterns.md",
+    "topics/relationships/model.md",
+    "topics/agency/patterns.md",
+    "topics/playtest/model.md",
+    "topics/resources/patterns.md",
+    "invention.md",
+    "topics/atmosphere/patterns.md",
+    "topics/revisit/stakes.md",
+    "topics/playtest/patterns.md",
+    "topics/choices/pitch.md",
+    "topics/loops/model.md"
+   ],
+   "docs": [
+    564,
+    549,
+    577,
+    126,
+    469,
+    612,
+    11,
+    154,
+    694,
+    473,
+    193,
+    409
+   ]
+  },
+  "A13": {
+   "query": "更新后次日上线的人多了，可能都是来拿免费箱子的，怎样分清？",
+   "base": [
+    "topics/playtest/model.md",
+    "topics/space/README.md",
+    "topics/revisit/puzzle_solvability.md"
+   ],
+   "previous": [
+    "topics/playtest/model.md",
+    "topics/space/README.md",
+    "topics/discovery/patterns.md"
+   ],
+   "rrf": [
+    "topics/playtest/model.md",
+    "topics/space/README.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/practice/iteration_plan.md",
+    "topics/revisit/return_reasons.md",
+    "topics/interface/patterns.md",
+    "topics/choices/autotuning.md",
+    "topics/trade/model.md",
+    "topics/experience/patterns.md",
+    "topics/resources/patterns.md",
+    "topics/expertise/model.md",
+    "topics/discovery/patterns.md"
+   ],
+   "docs": [
+    470,
+    722,
+    672,
+    486,
+    677,
+    386,
+    176,
+    758,
+    325,
+    618,
+    350,
+    299
+   ]
+  },
+  "A14": {
+   "query": "给每件装备算售价，公式往下一拉，统一税率就变成空白了",
+   "base": [
+    "topics/revisit/absolute_reference.md",
+    "topics/damage/case.md",
+    "topics/resources/patterns.md"
+   ],
+   "previous": [
+    "topics/revisit/absolute_reference.md",
+    "topics/damage/case.md",
+    "topics/trade/README.md"
+   ],
+   "rrf": [
+    "topics/revisit/absolute_reference.md",
+    "topics/resources/patterns.md",
+    "topics/trade/README.md",
+    "topics/damage/case.md",
+    "topics/revisit/design_sheet.md",
+    "topics/practice/living_city.md",
+    "topics/relationships/case.md",
+    "topics/atmosphere/case.md",
+    "topics/prototyping/patterns.md",
+    "topics/playtest/case.md",
+    "topics/trade/patterns.md",
+    "topics/damage/README.md"
+   ],
+   "docs": [
+    622,
+    614,
+    772,
+    254,
+    641,
+    491,
+    572,
+    146,
+    563,
+    464,
+    761,
+    274
+   ]
+  },
+  "A15": {
+   "query": "每局四分之一的机会出碎片，打满四局的人会有多少仍然两手空空？",
+   "base": [
+    "topics/combat/model.md",
+    "topics/resources/model.md",
+    "topics/revisit/content_tools.md"
+   ],
+   "previous": [
+    "topics/combat/model.md",
+    "topics/resources/model.md",
+    "topics/revisit/rule_generation.md"
+   ],
+   "rrf": [
+    "topics/combat/model.md",
+    "topics/resources/model.md",
+    "topics/revisit/content_tools.md",
+    "topics/revisit/generator_audit.md",
+    "topics/damage/case.md",
+    "topics/revisit/deck_shuffle.md",
+    "topics/playtest/model.md",
+    "topics/expertise/patterns.md",
+    "topics/damage/patterns.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/revisit/rule_generation.md",
+    "topics/damage/model.md"
+   ],
+   "docs": [
+    213,
+    603,
+    634,
+    662,
+    254,
+    637,
+    466,
+    361,
+    267,
+    672,
+    692,
+    261
+   ]
+  },
+  "A16": {
+   "query": "自动编出来的客人闲聊，说出了隔壁房里刚谈的秘密，怎么防住？",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/practice/system_boundary.md",
+    "topics/discovery/patterns.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/practice/system_boundary.md",
+    "topics/revisit/generated_speech.md"
+   ],
+   "rrf": [
+    "topics/practice/system_boundary.md",
+    "topics/discovery/patterns.md",
+    "topics/agency/patterns.md",
+    "topics/choices/authorship.md",
+    "topics/practice/pvp_growth.md",
+    "topics/order/patterns.md",
+    "topics/revisit/generative_art.md",
+    "topics/loops/README.md",
+    "topics/trade/model.md",
+    "topics/choices/autotuning.md",
+    "topics/strategy/model.md",
+    "topics/damage/model.md"
+   ],
+   "docs": [
+    526,
+    294,
+    134,
+    174,
+    503,
+    453,
+    657,
+    426,
+    754,
+    176,
+    732,
+    260
+   ]
+  },
+  "A17": {
+   "query": "招式栏塞得满满的，玩家从头到尾却只按横扫，删掉别的好吗？",
+   "base": [
+    "topics/choices/elegance.md",
+    "topics/prototyping/case.md",
+    "topics/revisit/deck_shuffle.md"
+   ],
+   "previous": [
+    "topics/choices/elegance.md",
+    "topics/prototyping/case.md",
+    "topics/agency/patterns.md"
+   ],
+   "rrf": [
+    "topics/prototyping/case.md",
+    "topics/choices/elegance.md",
+    "topics/revisit/deck_shuffle.md",
+    "topics/agency/options.md",
+    "topics/combat/patterns.md",
+    "topics/order/patterns.md",
+    "topics/trade/patterns.md",
+    "topics/production/model.md",
+    "topics/choices/authority.md",
+    "topics/practice/system_boundary.md",
+    "topics/practice/iteration_plan.md",
+    "topics/agency/patterns.md"
+   ],
+   "docs": [
+    553,
+    185,
+    637,
+    117,
+    219,
+    448,
+    766,
+    541,
+    168,
+    527,
+    486,
+    126
+   ]
+  },
+  "A18": {
+   "query": "双方各赢五次，但赢的每次都是先动的人，这还算公平吗？",
+   "base": [
+    "topics/choices/balance_target.md",
+    "topics/revisit/stakes.md",
+    "topics/combat/case.md"
+   ],
+   "previous": [
+    "topics/choices/balance_target.md",
+    "topics/revisit/stakes.md",
+    "topics/combat/case.md"
+   ],
+   "rrf": [
+    "topics/choices/balance_target.md",
+    "topics/revisit/stakes.md",
+    "topics/combat/case.md",
+    "topics/revisit/first_passage.md",
+    "topics/expertise/patterns.md",
+    "topics/relationships/case.md",
+    "topics/combat/model.md",
+    "topics/coop/model.md",
+    "topics/strategy/README.md",
+    "topics/trade/patterns.md",
+    "topics/damage/patterns.md",
+    "topics/combat/README.md"
+   ],
+   "docs": [
+    181,
+    694,
+    205,
+    647,
+    364,
+    572,
+    210,
+    243,
+    746,
+    762,
+    267,
+    227
+   ]
+  },
+  "A19": {
+   "query": "发行商只肯听我讲一小会儿，怎么让对方愿意亲自碰一下手柄？",
+   "base": [
+    "topics/choices/pitch.md",
+    "topics/combat/model.md",
+    "topics/practice/portfolio.md"
+   ],
+   "previous": [
+    "topics/choices/pitch.md",
+    "topics/combat/model.md",
+    "threads.md"
+   ],
+   "rrf": [
+    "topics/choices/pitch.md",
+    "topics/practice/portfolio.md",
+    "topics/combat/model.md",
+    "topics/playtest/patterns.md",
+    "topics/venue/model.md",
+    "topics/atmosphere/model.md",
+    "topics/strategy/model.md",
+    "topics/prototyping/patterns.md",
+    "topics/coop/README.md",
+    "topics/relationships/model.md",
+    "threads.md",
+    "topics/choices/playable_writing.md"
+   ],
+   "docs": [
+    194,
+    493,
+    216,
+    473,
+    777,
+    150,
+    732,
+    560,
+    251,
+    575,
+    105,
+    198
+   ]
+  },
+  "A20": {
+   "query": "任务叫我护送百姓，结算却只看杀了几只怪，怎么让玩家真的去救人？",
+   "base": [
+    "topics/practice/portfolio.md",
+    "topics/practice/rules_meaning.md",
+    "topics/loops/patterns.md"
+   ],
+   "previous": [
+    "topics/practice/portfolio.md",
+    "topics/practice/rules_meaning.md",
+    "topics/loops/patterns.md"
+   ],
+   "rrf": [
+    "topics/practice/rules_meaning.md",
+    "topics/practice/portfolio.md",
+    "topics/loops/patterns.md",
+    "topics/order/model.md",
+    "topics/resources/patterns.md",
+    "topics/expertise/case.md",
+    "topics/combat/README.md",
+    "threads.md",
+    "invention.md",
+    "quick.md",
+    "topics/experience/model.md",
+    "topics/strategy/README.md"
+   ],
+   "docs": [
+    509,
+    493,
+    420,
+    435,
+    617,
+    328,
+    229,
+    107,
+    5,
+    90,
+    316,
+    746
+   ]
+  },
+  "A21": {
+   "query": "今晚封版，最后两个小时还要留给回归测试，现在还能答应多做个宝箱吗？",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/choices/adaptation.md",
+    "topics/practice/iteration_plan.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/choices/adaptation.md",
+    "topics/practice/iteration_plan.md"
+   ],
+   "rrf": [
+    "topics/practice/iteration_plan.md",
+    "topics/choices/adaptation.md",
+    "topics/choices/authority.md",
+    "topics/resources/patterns.md",
+    "topics/experience/model.md",
+    "topics/combat/README.md",
+    "topics/playtest/case.md",
+    "topics/venue/case.md",
+    "topics/strategy/patterns.md",
+    "topics/space/case.md",
+    "topics/interface/README.md",
+    "topics/agency/patterns.md"
+   ],
+   "docs": [
+    486,
+    160,
+    169,
+    619,
+    315,
+    229,
+    464,
+    774,
+    744,
+    703,
+    388,
+    127
+   ]
+  },
+  "A22": {
+   "query": "不用旁白介绍这个镇子，怎样让初来的人看出谁掌权？",
+   "base": [
+    "topics/practice/living_city.md",
+    "topics/coop/model.md",
+    "topics/revisit/procedural_audio.md"
+   ],
+   "previous": [
+    "topics/practice/living_city.md",
+    "topics/coop/model.md",
+    "topics/revisit/design_sheet.md"
+   ],
+   "rrf": [
+    "topics/practice/living_city.md",
+    "topics/coop/model.md",
+    "topics/revisit/procedural_audio.md",
+    "topics/revisit/generative_art.md",
+    "topics/choices/audience_fit.md",
+    "topics/practice/portfolio.md",
+    "topics/choices/pitch.md",
+    "topics/venue/patterns.md",
+    "topics/practice/story_tools.md",
+    "topics/revisit/design_sheet.md",
+    "topics/choices/authorship.md",
+    "topics/expertise/patterns.md"
+   ],
+   "docs": [
+    491,
+    242,
+    670,
+    657,
+    163,
+    496,
+    193,
+    781,
+    523,
+    642,
+    174,
+    365
+   ]
+  },
+  "A23": {
+   "query": "主角还没等师兄说完就冲进了屋，后面揭晓真相的戏该怎么办？",
+   "base": [
+    "topics/experience/model.md",
+    "topics/practice/portfolio.md",
+    "topics/coop/model.md"
+   ],
+   "previous": [
+    "topics/experience/model.md",
+    "topics/practice/portfolio.md",
+    "topics/choices/authority.md"
+   ],
+   "rrf": [
+    "topics/practice/portfolio.md",
+    "topics/experience/model.md",
+    "topics/choices/authority.md",
+    "topics/coop/model.md",
+    "topics/revisit/generated_speech.md",
+    "topics/practice/scene_timing.md",
+    "topics/combat/README.md",
+    "topics/playtest/README.md",
+    "principles/challenge.md",
+    "topics/practice/pvp_growth.md",
+    "topics/relationships/README.md",
+    "topics/trade/patterns.md"
+   ],
+   "docs": [
+    495,
+    313,
+    168,
+    241,
+    655,
+    513,
+    231,
+    479,
+    53,
+    507,
+    592,
+    762
+   ]
+  },
+  "A24": {
+   "query": "系统把真人参赛者的糗事自动写进战报，转出去以前该检查什么？",
+   "base": [
+    "topics/order/patterns.md",
+    "topics/practice/generator_responsibility.md",
+    "topics/production/README.md"
+   ],
+   "previous": [
+    "topics/order/patterns.md",
+    "topics/practice/generator_responsibility.md",
+    "topics/production/README.md"
+   ],
+   "rrf": [
+    "topics/practice/generator_responsibility.md",
+    "topics/order/patterns.md",
+    "topics/production/README.md",
+    "topics/expertise/patterns.md",
+    "topics/practice/pvp_growth.md",
+    "topics/playtest/patterns.md",
+    "topics/experience/case.md",
+    "topics/interface/README.md",
+    "topics/experience/patterns.md",
+    "topics/choices/audience_fit.md",
+    "topics/discovery/model.md",
+    "topics/discovery/patterns.md"
+   ],
+   "docs": [
+    483,
+    450,
+    551,
+    365,
+    507,
+    475,
+    311,
+    389,
+    324,
+    162,
+    286,
+    300
+   ]
+  },
+  "X25": {
+   "query": "我的电脑开机后怎么更改默认输入法？",
+   "base": [
+    "topics/revisit/generative_art.md",
+    "topics/relationships/patterns.md",
+    "topics/playtest/model.md"
+   ],
+   "previous": [
+    "topics/revisit/generative_art.md",
+    "topics/relationships/patterns.md",
+    "topics/interface/patterns.md"
+   ],
+   "rrf": [
+    "topics/playtest/model.md",
+    "topics/revisit/generative_art.md",
+    "topics/relationships/patterns.md",
+    "philosophy.md",
+    "topics/practice/portfolio.md",
+    "topics/space/model.md",
+    "topics/choices/pitch.md",
+    "topics/loops/failure.md",
+    "topics/expertise/improvement.md",
+    "topics/choices/autotuning.md",
+    "topics/loops/patterns.md",
+    "topics/interface/patterns.md"
+   ],
+   "docs": [
+    468,
+    657,
+    590,
+    28,
+    495,
+    710,
+    194,
+    404,
+    340,
+    179,
+    420,
+    382
+   ]
+  },
+  "X26": {
+   "query": "明天到上海的高铁票还有几张？",
+   "base": [
+    "topics/loops/model.md",
+    "topics/discovery/patterns.md",
+    "topics/combat/patterns.md"
+   ],
+   "previous": [
+    "topics/loops/model.md",
+    "topics/discovery/patterns.md",
+    "topics/discovery/model.md"
+   ],
+   "rrf": [
+    "topics/discovery/patterns.md",
+    "topics/loops/model.md",
+    "topics/combat/patterns.md",
+    "topics/discovery/model.md",
+    "quick.md",
+    "topics/order/model.md",
+    "topics/resources/patterns.md",
+    "topics/relationships/model.md",
+    "topics/trade/model.md",
+    "topics/revisit/generator_audit.md",
+    "principles/challenge.md",
+    "topics/loops/README.md"
+   ],
+   "docs": [
+    302,
+    407,
+    221,
+    287,
+    94,
+    441,
+    612,
+    579,
+    755,
+    661,
+    49,
+    425
+   ]
+  },
+  "X27": {
+   "query": "帮我检查打印机为什么连不上无线网络",
+   "base": [
+    "topics/relationships/model.md",
+    "topics/choices/playable_writing.md",
+    "topics/interface/case.md"
+   ],
+   "previous": [
+    "topics/relationships/model.md",
+    "topics/choices/playable_writing.md",
+    "topics/discovery/patterns.md"
+   ],
+   "rrf": [
+    "topics/relationships/model.md",
+    "topics/choices/playable_writing.md",
+    "topics/order/case.md",
+    "topics/interface/case.md",
+    "topics/discovery/patterns.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/expertise/model.md",
+    "topics/revisit/rule_generation.md",
+    "topics/choices/elegance.md",
+    "topics/space/model.md",
+    "topics/revisit/region_variation.md",
+    "topics/practice/generator_responsibility.md"
+   ],
+   "docs": [
+    576,
+    202,
+    430,
+    374,
+    300,
+    671,
+    345,
+    692,
+    184,
+    710,
+    674,
+    482
+   ]
+  },
+  "X28": {
+   "query": "晚饭打算炒土豆丝，用哪种醋好？",
+   "base": [
+    "topics/strategy/model.md",
+    "topics/discovery/model.md",
+    "topics/resources/patterns.md"
+   ],
+   "previous": [
+    "topics/strategy/model.md",
+    "topics/discovery/model.md",
+    "topics/revisit/content_tools.md"
+   ],
+   "rrf": [
+    "topics/strategy/model.md",
+    "topics/resources/patterns.md",
+    "topics/discovery/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/expertise/model.md",
+    "topics/choices/elegance.md",
+    "topics/coop/model.md",
+    "topics/revisit/content_tools.md",
+    "topics/agency/options.md",
+    "topics/revisit/region_variation.md",
+    "topics/prototyping/case.md",
+    "topics/relationships/patterns.md"
+   ],
+   "docs": [
+    732,
+    619,
+    287,
+    162,
+    344,
+    188,
+    238,
+    635,
+    125,
+    675,
+    555,
+    583
+   ]
+  },
+  "D01": {
+   "query": "花钱给货车多开一格，会不会没钱把货买齐？",
+   "base": [
+    "topics/loops/README.md",
+    "topics/space/patterns.md",
+    "topics/resources/patterns.md"
+   ],
+   "previous": [
+    "topics/loops/README.md",
+    "topics/space/patterns.md",
+    "topics/trade/case.md"
+   ],
+   "rrf": [
+    "topics/resources/patterns.md",
+    "topics/loops/README.md",
+    "topics/space/patterns.md",
+    "topics/trade/README.md",
+    "topics/damage/model.md",
+    "topics/trade/case.md",
+    "topics/loops/case.md",
+    "topics/trade/patterns.md",
+    "topics/trade/model.md",
+    "topics/coop/model.md",
+    "topics/revisit/design_sheet.md",
+    "topics/resources/model.md"
+   ],
+   "docs": [
+    608,
+    425,
+    715,
+    772,
+    264,
+    747,
+    396,
+    766,
+    752,
+    240,
+    641,
+    603
+   ]
+  },
+  "D02": {
+   "query": "敌人已经抬手，我看到以后按格挡怎么还会中招？",
+   "base": [
+    "topics/combat/model.md",
+    "topics/resources/README.md",
+    "topics/choices/autotuning.md"
+   ],
+   "previous": [
+    "topics/combat/model.md",
+    "topics/resources/README.md",
+    "topics/choices/autotuning.md"
+   ],
+   "rrf": [
+    "topics/choices/autotuning.md",
+    "topics/resources/README.md",
+    "topics/combat/model.md",
+    "topics/combat/README.md",
+    "topics/loops/failure.md",
+    "topics/expertise/model.md",
+    "topics/agency/options.md",
+    "topics/interface/case.md",
+    "topics/choices/adaptation.md",
+    "topics/combat/patterns.md",
+    "topics/choices/audience_fit.md",
+    "topics/playtest/model.md"
+   ],
+   "docs": [
+    177,
+    621,
+    216,
+    230,
+    401,
+    352,
+    123,
+    375,
+    157,
+    225,
+    164,
+    467
+   ]
+  },
+  "D03": {
+   "query": "把新手提示提前后更多人通关了，该保留改动吗？",
+   "base": [
+    "topics/playtest/model.md",
+    "topics/discovery/case.md",
+    "topics/resources/patterns.md"
+   ],
+   "previous": [
+    "topics/playtest/model.md",
+    "topics/discovery/case.md",
+    "topics/resources/patterns.md"
+   ],
+   "rrf": [
+    "topics/discovery/case.md",
+    "topics/resources/patterns.md",
+    "topics/playtest/case.md",
+    "topics/playtest/model.md",
+    "topics/order/patterns.md",
+    "topics/loops/README.md",
+    "topics/choices/authority.md",
+    "topics/coop/model.md",
+    "topics/coop/patterns.md",
+    "topics/space/patterns.md",
+    "topics/loops/failure.md",
+    "judgement.md"
+   ],
+   "docs": [
+    281,
+    618,
+    463,
+    466,
+    453,
+    427,
+    170,
+    243,
+    246,
+    714,
+    405,
+    18
+   ]
+  },
+  "D04": {
+   "query": "玩家先做了后面的任务，前面的委托还该怎么接？",
+   "base": [
+    "topics/order/model.md",
+    "topics/choices/pitch.md",
+    "topics/loops/patterns.md"
+   ],
+   "previous": [
+    "topics/order/model.md",
+    "topics/choices/pitch.md",
+    "topics/loops/patterns.md"
+   ],
+   "rrf": [
+    "topics/order/model.md",
+    "topics/choices/pitch.md",
+    "topics/loops/patterns.md",
+    "threads.md",
+    "invention.md",
+    "quick.md",
+    "topics/combat/README.md",
+    "topics/practice/story_structure.md",
+    "topics/playtest/model.md",
+    "topics/damage/patterns.md",
+    "judgement.md",
+    "topics/choices/playable_writing.md"
+   ],
+   "docs": [
+    435,
+    193,
+    423,
+    107,
+    11,
+    90,
+    227,
+    519,
+    470,
+    271,
+    13,
+    198
+   ]
+  },
+  "D05": {
+   "query": "表格公式复制到下一行，原本固定的单价也跟着跑",
+   "base": [
+    "topics/relationships/patterns.md",
+    "topics/revisit/absolute_reference.md",
+    "topics/strategy/case.md"
+   ],
+   "previous": [
+    "topics/relationships/patterns.md",
+    "topics/revisit/absolute_reference.md",
+    "topics/strategy/case.md"
+   ],
+   "rrf": [
+    "topics/revisit/absolute_reference.md",
+    "topics/relationships/patterns.md",
+    "topics/strategy/case.md",
+    "topics/resources/patterns.md",
+    "topics/loops/model.md",
+    "topics/production/case.md",
+    "topics/expertise/model.md",
+    "topics/coop/case.md",
+    "topics/strategy/patterns.md",
+    "topics/revisit/turn_simulation.md",
+    "topics/revisit/balance_chart.md",
+    "topics/revisit/design_sheet.md"
+   ],
+   "docs": [
+    623,
+    590,
+    726,
+    615,
+    409,
+    533,
+    350,
+    234,
+    738,
+    698,
+    630,
+    641
+   ]
+  },
+  "D06": {
+   "query": "前一批敌人还活着就刷新，多久才能放下一波？",
+   "base": [
+    "topics/revisit/enemy_waves.md",
+    "topics/combat/README.md",
+    "topics/strategy/case.md"
+   ],
+   "previous": [
+    "topics/revisit/enemy_waves.md",
+    "topics/combat/README.md",
+    "topics/strategy/case.md"
+   ],
+   "rrf": [
+    "topics/revisit/enemy_waves.md",
+    "topics/combat/README.md",
+    "topics/strategy/case.md",
+    "topics/damage/model.md",
+    "topics/practice/system_boundary.md",
+    "topics/combat/patterns.md",
+    "topics/revisit/procedural_audio.md",
+    "topics/combat/case.md",
+    "topics/revisit/return_window.md",
+    "topics/combat/model.md",
+    "topics/playtest/model.md",
+    "topics/choices/adaptation.md"
+   ],
+   "docs": [
+    643,
+    231,
+    728,
+    260,
+    527,
+    224,
+    670,
+    207,
+    685,
+    212,
+    466,
+    160
+   ]
+  },
+  "D07": {
+   "query": "客栈老板忽然说出了玩家背着他讲的话，生成对白怎样检查？",
+   "base": [
+    "topics/revisit/generated_speech.md",
+    "topics/discovery/patterns.md",
+    "topics/order/patterns.md"
+   ],
+   "previous": [
+    "topics/revisit/generated_speech.md",
+    "topics/discovery/patterns.md",
+    "topics/choices/authorship.md"
+   ],
+   "rrf": [
+    "topics/discovery/patterns.md",
+    "topics/order/patterns.md",
+    "topics/revisit/generated_speech.md",
+    "topics/practice/generator_responsibility.md",
+    "topics/choices/authorship.md",
+    "topics/choices/playable_writing.md",
+    "topics/practice/scene_timing.md",
+    "topics/practice/story_structure.md",
+    "principles/coherence.md",
+    "topics/resources/model.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/agency/patterns.md"
+   ],
+   "docs": [
+    302,
+    454,
+    654,
+    481,
+    174,
+    201,
+    514,
+    518,
+    58,
+    601,
+    671,
+    135
+   ]
+  },
+  "D08": {
+   "query": "随机剧情能把印花当成谁救过人的证据吗？",
+   "base": [
+    "topics/choices/authorship.md",
+    "topics/order/patterns.md",
+    "topics/resources/model.md"
+   ],
+   "previous": [
+    "topics/choices/authorship.md",
+    "topics/order/patterns.md",
+    "topics/resources/model.md"
+   ],
+   "rrf": [
+    "topics/choices/authorship.md",
+    "topics/order/patterns.md",
+    "topics/resources/model.md",
+    "topics/relationships/model.md",
+    "topics/discovery/model.md",
+    "principles/consequences.md",
+    "topics/strategy/model.md",
+    "topics/loops/patterns.md",
+    "topics/playtest/README.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/patterns.md",
+    "topics/practice/rules_meaning.md"
+   ],
+   "docs": [
+    172,
+    453,
+    606,
+    578,
+    282,
+    62,
+    733,
+    420,
+    479,
+    365,
+    608,
+    511
+   ]
+  },
+  "D09": {
+   "query": "约到制作人只有几分钟，该拿哪段试玩说服他？",
+   "base": [
+    "topics/production/README.md",
+    "topics/playtest/case.md",
+    "topics/choices/pitch.md"
+   ],
+   "previous": [
+    "topics/production/README.md",
+    "topics/playtest/case.md",
+    "topics/choices/pitch.md"
+   ],
+   "rrf": [
+    "topics/choices/pitch.md",
+    "topics/production/README.md",
+    "topics/playtest/case.md",
+    "topics/choices/audience_fit.md",
+    "topics/production/case.md",
+    "topics/playtest/patterns.md",
+    "topics/coop/case.md",
+    "topics/practice/pvp_growth.md",
+    "topics/production/patterns.md",
+    "invention.md",
+    "topics/choices/authority.md",
+    "topics/relationships/case.md"
+   ],
+   "docs": [
+    195,
+    552,
+    464,
+    162,
+    535,
+    474,
+    232,
+    506,
+    544,
+    11,
+    169,
+    567
+   ]
+  },
+  "D10": {
+   "query": "策划和编剧意见相反，谁能拍板改掉角色出场时间？",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/prototyping/patterns.md",
+    "topics/choices/authority.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/prototyping/patterns.md",
+    "topics/choices/authority.md"
+   ],
+   "rrf": [
+    "topics/prototyping/patterns.md",
+    "topics/choices/authority.md",
+    "topics/revisit/design_sheet.md",
+    "topics/experience/model.md",
+    "topics/revisit/flow.md",
+    "topics/resources/model.md",
+    "topics/relationships/patterns.md",
+    "principles/agency.md",
+    "topics/relationships/case.md",
+    "topics/playtest/patterns.md",
+    "topics/agency/patterns.md",
+    "topics/discovery/case.md"
+   ],
+   "docs": [
+    560,
+    169,
+    642,
+    318,
+    653,
+    600,
+    586,
+    30,
+    569,
+    476,
+    135,
+    280
+   ]
+  },
+  "D11": {
+   "query": "目标说要救人，分数却奖励捡钱，改哪条规则？",
+   "base": [
+    "topics/practice/rules_meaning.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/README.md"
+   ],
+   "previous": [
+    "topics/practice/rules_meaning.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/README.md"
+   ],
+   "rrf": [
+    "topics/practice/rules_meaning.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/README.md",
+    "topics/combat/case.md",
+    "topics/experience/model.md",
+    "topics/trade/patterns.md",
+    "principles/coherence.md",
+    "thinking.md",
+    "topics/damage/patterns.md",
+    "topics/loops/model.md",
+    "topics/revisit/first_passage.md",
+    "topics/resources/case.md"
+   ],
+   "docs": [
+    509,
+    355,
+    620,
+    208,
+    316,
+    764,
+    58,
+    99,
+    269,
+    408,
+    649,
+    598
+   ]
+  },
+  "D12": {
+   "query": "想写一封像父母亲口说的家书，怎样避免泄露他们不知道的事？",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/practice/story_tools.md",
+    "topics/production/patterns.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/practice/story_tools.md",
+    "topics/production/patterns.md"
+   ],
+   "rrf": [
+    "topics/practice/story_tools.md",
+    "topics/production/patterns.md",
+    "topics/expertise/patterns.md",
+    "topics/discovery/patterns.md",
+    "topics/agency/radio.md",
+    "topics/agency/patterns.md",
+    "topics/coop/case.md",
+    "topics/revisit/flow.md",
+    "topics/order/model.md",
+    "topics/combat/patterns.md",
+    "topics/choices/playable_writing.md",
+    "topics/practice/generator_responsibility.md"
+   ],
+   "docs": [
+    523,
+    542,
+    365,
+    297,
+    141,
+    128,
+    232,
+    652,
+    439,
+    220,
+    199,
+    480
+   ]
+  },
+  "C01": {
+   "query": "两拨玩家想要的感觉刚好相反，先听谁的",
+   "base": [
+    "topics/experience/model.md",
+    "topics/discovery/case.md",
+    "topics/relationships/README.md"
+   ],
+   "previous": [
+    "topics/experience/model.md",
+    "topics/discovery/case.md",
+    "topics/atmosphere/patterns.md"
+   ],
+   "rrf": [
+    "topics/discovery/case.md",
+    "topics/relationships/README.md",
+    "topics/experience/model.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/case.md",
+    "topics/coop/README.md",
+    "topics/loops/README.md",
+    "topics/relationships/model.md",
+    "topics/strategy/patterns.md",
+    "principles/agency.md",
+    "topics/order/patterns.md",
+    "topics/interface/model.md"
+   ],
+   "docs": [
+    281,
+    591,
+    316,
+    361,
+    598,
+    251,
+    426,
+    573,
+    738,
+    33,
+    449,
+    376
+   ]
+  },
+  "C02": {
+   "query": "人倒是天天来，一拿完东西就下线，能说他们喜欢玩吗",
+   "base": [
+    "topics/revisit/return_reasons.md",
+    "topics/space/patterns.md",
+    "topics/loops/model.md"
+   ],
+   "previous": [
+    "topics/revisit/return_reasons.md",
+    "topics/space/patterns.md",
+    "topics/loops/model.md"
+   ],
+   "rrf": [
+    "topics/space/patterns.md",
+    "topics/revisit/return_reasons.md",
+    "topics/loops/model.md",
+    "topics/revisit/flow.md",
+    "topics/choices/playable_writing.md",
+    "topics/relationships/patterns.md",
+    "topics/coop/patterns.md",
+    "topics/revisit/generator_audit.md",
+    "topics/order/case.md",
+    "topics/venue/README.md",
+    "topics/choices/pitch.md",
+    "topics/loops/README.md"
+   ],
+   "docs": [
+    716,
+    677,
+    409,
+    650,
+    202,
+    582,
+    249,
+    660,
+    434,
+    783,
+    194,
+    425
+   ]
+  },
+  "C03": {
+   "query": "再塞三个按钮进去，玩家就能多做几件事吗",
+   "base": [
+    "topics/agency/options.md",
+    "topics/order/patterns.md",
+    "topics/revisit/balance_chart.md"
+   ],
+   "previous": [
+    "topics/agency/options.md",
+    "topics/order/patterns.md",
+    "topics/revisit/puzzle_solvability.md"
+   ],
+   "rrf": [
+    "topics/order/patterns.md",
+    "topics/revisit/balance_chart.md",
+    "topics/damage/patterns.md",
+    "topics/revisit/insight.md",
+    "topics/agency/options.md",
+    "topics/resources/patterns.md",
+    "topics/loops/case.md",
+    "topics/expertise/README.md",
+    "topics/combat/model.md",
+    "quick.md",
+    "topics/prototyping/patterns.md",
+    "topics/relationships/case.md"
+   ],
+   "docs": [
+    445,
+    632,
+    270,
+    667,
+    117,
+    617,
+    394,
+    367,
+    217,
+    97,
+    560,
+    570
+   ]
+  },
+  "C04": {
+   "query": "赚得多的人下轮买得起更好的船，差距会一直拉大吗",
+   "base": [
+    "principles/feedback.md",
+    "topics/expertise/model.md",
+    "topics/trade/model.md"
+   ],
+   "previous": [
+    "principles/feedback.md",
+    "topics/expertise/model.md",
+    "topics/coop/model.md"
+   ],
+   "rrf": [
+    "topics/trade/model.md",
+    "principles/feedback.md",
+    "topics/expertise/model.md",
+    "topics/coop/patterns.md",
+    "topics/discovery/patterns.md",
+    "topics/practice/pvp_growth.md",
+    "topics/order/patterns.md",
+    "topics/combat/case.md",
+    "topics/practice/system_boundary.md",
+    "topics/trade/patterns.md",
+    "topics/trade/README.md",
+    "principles/attention.md"
+   ],
+   "docs": [
+    758,
+    75,
+    351,
+    249,
+    303,
+    501,
+    446,
+    208,
+    526,
+    763,
+    772,
+    38
+   ]
+  },
+  "C05": {
+   "query": "他老爱走左边，我还需要两边都派人吗",
+   "base": [
+    "topics/strategy/model.md",
+    "topics/production/model.md",
+    "topics/space/model.md"
+   ],
+   "previous": [
+    "topics/strategy/model.md",
+    "topics/production/model.md",
+    "topics/expertise/patterns.md"
+   ],
+   "rrf": [
+    "topics/space/model.md",
+    "topics/production/model.md",
+    "topics/expertise/patterns.md",
+    "topics/coop/README.md",
+    "topics/combat/README.md",
+    "invention.md",
+    "topics/experience/case.md",
+    "principles/consequences.md",
+    "topics/choices/adaptation.md",
+    "topics/loops/case.md",
+    "topics/revisit/actor_affordance.md",
+    "topics/strategy/model.md"
+   ],
+   "docs": [
+    711,
+    539,
+    355,
+    251,
+    231,
+    6,
+    310,
+    63,
+    157,
+    395,
+    628,
+    734
+   ]
+  },
+  "C06": {
+   "query": "两把刀平均都砍十点，哪把更有把握两刀砍掉二十血",
+   "base": [
+    "topics/damage/model.md",
+    "topics/combat/model.md",
+    "topics/expertise/patterns.md"
+   ],
+   "previous": [
+    "topics/damage/model.md",
+    "topics/combat/model.md",
+    "topics/damage/README.md"
+   ],
+   "rrf": [
+    "topics/combat/model.md",
+    "topics/damage/README.md",
+    "topics/damage/model.md",
+    "topics/expertise/patterns.md",
+    "topics/prototyping/model.md",
+    "topics/damage/case.md",
+    "topics/damage/patterns.md",
+    "topics/space/model.md",
+    "topics/strategy/model.md",
+    "topics/strategy/case.md",
+    "topics/revisit/first_passage.md",
+    "topics/practice/pvp_growth.md"
+   ],
+   "docs": [
+    213,
+    273,
+    261,
+    354,
+    557,
+    255,
+    269,
+    713,
+    736,
+    726,
+    646,
+    502
+   ]
+  },
+  "C07": {
+   "query": "车上再多放一个箱子，该收玩家多少钱",
+   "base": [
+    "topics/trade/patterns.md",
+    "topics/resources/model.md",
+    "topics/venue/README.md"
+   ],
+   "previous": [
+    "topics/trade/patterns.md",
+    "topics/resources/model.md",
+    "topics/venue/README.md"
+   ],
+   "rrf": [
+    "topics/trade/patterns.md",
+    "topics/resources/model.md",
+    "topics/venue/README.md",
+    "topics/practice/iteration_plan.md",
+    "topics/trade/model.md",
+    "topics/relationships/case.md",
+    "topics/revisit/absolute_reference.md",
+    "topics/practice/living_city.md",
+    "topics/choices/authorship.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/practice/rules_meaning.md",
+    "topics/discovery/patterns.md"
+   ],
+   "docs": [
+    763,
+    599,
+    783,
+    485,
+    752,
+    570,
+    625,
+    491,
+    172,
+    672,
+    509,
+    295
+   ]
+  },
+  "C08": {
+   "query": "换了好装备就能过，怎么知道玩家自己有没有长进",
+   "base": [
+    "topics/expertise/improvement.md",
+    "topics/revisit/generated_speech.md",
+    "topics/practice/rules_meaning.md"
+   ],
+   "previous": [
+    "topics/expertise/improvement.md",
+    "topics/revisit/generated_speech.md",
+    "topics/practice/rules_meaning.md"
+   ],
+   "rrf": [
+    "topics/revisit/generated_speech.md",
+    "topics/expertise/improvement.md",
+    "topics/practice/rules_meaning.md",
+    "topics/order/patterns.md",
+    "topics/discovery/patterns.md",
+    "topics/trade/model.md",
+    "topics/relationships/patterns.md",
+    "topics/resources/patterns.md",
+    "topics/space/model.md",
+    "topics/agency/README.md",
+    "quick.md",
+    "topics/expertise/model.md"
+   ],
+   "docs": [
+    654,
+    343,
+    508,
+    445,
+    291,
+    759,
+    583,
+    617,
+    709,
+    145,
+    93,
+    346
+   ]
+  },
+  "C09": {
+   "query": "我一看他抡锤就按了，怎么还是没防住",
+   "base": [
+    "topics/combat/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/resources/README.md"
+   ],
+   "previous": [
+    "topics/combat/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/combat/README.md"
+   ],
+   "rrf": [
+    "topics/choices/audience_fit.md",
+    "topics/combat/patterns.md",
+    "topics/resources/README.md",
+    "topics/combat/model.md",
+    "topics/loops/patterns.md",
+    "topics/loops/failure.md",
+    "topics/expertise/README.md",
+    "topics/relationships/model.md",
+    "topics/playtest/model.md",
+    "topics/expertise/improvement.md",
+    "topics/combat/README.md",
+    "topics/trade/README.md"
+   ],
+   "docs": [
+    164,
+    223,
+    621,
+    215,
+    417,
+    400,
+    367,
+    578,
+    468,
+    343,
+    230,
+    771
+   ]
+  },
+  "C10": {
+   "query": "进来时跳下去很方便，拿完宝箱怎么让人走回去",
+   "base": [
+    "topics/space/model.md",
+    "topics/practice/portfolio.md",
+    "topics/discovery/patterns.md"
+   ],
+   "previous": [
+    "topics/space/model.md",
+    "topics/practice/portfolio.md",
+    "thinking.md"
+   ],
+   "rrf": [
+    "topics/discovery/patterns.md",
+    "topics/practice/portfolio.md",
+    "topics/space/model.md",
+    "topics/space/patterns.md",
+    "topics/practice/prototype_sequence.md",
+    "topics/strategy/README.md",
+    "topics/space/README.md",
+    "topics/agency/patterns.md",
+    "topics/expertise/model.md",
+    "topics/experience/patterns.md",
+    "topics/revisit/flow.md",
+    "thinking.md"
+   ],
+   "docs": [
+    292,
+    493,
+    711,
+    716,
+    498,
+    746,
+    720,
+    130,
+    350,
+    323,
+    650,
+    103
+   ]
+  },
+  "C11": {
+   "query": "报信的人半路被拦，城里守门的凭什么认得我",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/practice/generator_responsibility.md",
+    "topics/practice/story_tools.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/practice/generator_responsibility.md",
+    "topics/expertise/model.md"
+   ],
+   "rrf": [
+    "topics/practice/generator_responsibility.md",
+    "topics/practice/story_tools.md",
+    "topics/practice/living_city.md",
+    "topics/agency/patterns.md",
+    "topics/expertise/model.md",
+    "topics/resources/patterns.md",
+    "principles/consequences.md",
+    "topics/space/README.md",
+    "thinking.md",
+    "topics/relationships/README.md",
+    "topics/order/README.md",
+    "topics/relationships/patterns.md"
+   ],
+   "docs": [
+    482,
+    523,
+    490,
+    128,
+    352,
+    619,
+    64,
+    720,
+    103,
+    592,
+    456,
+    590
+   ]
+  },
+  "C12": {
+   "query": "列表一排序，刚才挑的东西变成另一个了",
+   "base": [
+    "topics/interface/case.md",
+    "topics/choices/pitch.md",
+    "topics/prototyping/model.md"
+   ],
+   "previous": [
+    "topics/interface/case.md",
+    "topics/choices/pitch.md",
+    "topics/order/patterns.md"
+   ],
+   "rrf": [
+    "topics/interface/case.md",
+    "topics/choices/pitch.md",
+    "topics/prototyping/model.md",
+    "topics/order/case.md",
+    "topics/production/model.md",
+    "topics/atmosphere/patterns.md",
+    "topics/discovery/patterns.md",
+    "topics/trade/patterns.md",
+    "topics/revisit/flow.md",
+    "topics/choices/playable_writing.md",
+    "topics/revisit/deck_shuffle.md",
+    "topics/practice/scene_timing.md"
+   ],
+   "docs": [
+    369,
+    195,
+    558,
+    428,
+    538,
+    152,
+    299,
+    761,
+    650,
+    198,
+    638,
+    514
+   ]
+  },
+  "C13": {
+   "query": "老玩家把活儿全干了，刚来的只能站旁边看",
+   "base": [
+    "topics/coop/patterns.md",
+    "topics/practice/pvp_growth.md",
+    "topics/loops/README.md"
+   ],
+   "previous": [
+    "topics/coop/patterns.md",
+    "topics/practice/pvp_growth.md",
+    "topics/practice/scene_timing.md"
+   ],
+   "rrf": [
+    "topics/practice/pvp_growth.md",
+    "topics/loops/README.md",
+    "topics/choices/authorship.md",
+    "topics/revisit/region_variation.md",
+    "topics/practice/living_city.md",
+    "topics/production/case.md",
+    "topics/order/model.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/discovery/patterns.md",
+    "topics/playtest/model.md",
+    "topics/expertise/README.md",
+    "topics/coop/patterns.md"
+   ],
+   "docs": [
+    501,
+    425,
+    174,
+    674,
+    490,
+    528,
+    439,
+    673,
+    291,
+    468,
+    366,
+    247
+   ]
+  },
+  "C14": {
+   "query": "只有半天工夫，先做哪一点能试出这玩法值不值得做",
+   "base": [
+    "topics/prototyping/patterns.md",
+    "topics/order/model.md",
+    "topics/production/patterns.md"
+   ],
+   "previous": [
+    "topics/prototyping/patterns.md",
+    "topics/order/model.md",
+    "invention.md"
+   ],
+   "rrf": [
+    "topics/order/model.md",
+    "topics/prototyping/README.md",
+    "topics/production/patterns.md",
+    "topics/playtest/patterns.md",
+    "topics/resources/patterns.md",
+    "invention.md",
+    "topics/relationships/case.md",
+    "topics/space/model.md",
+    "topics/choices/balance_target.md",
+    "topics/loops/README.md",
+    "topics/revisit/return_window.md",
+    "topics/prototyping/patterns.md"
+   ],
+   "docs": [
+    435,
+    564,
+    546,
+    476,
+    608,
+    11,
+    572,
+    713,
+    180,
+    426,
+    688,
+    561
+   ]
+  },
+  "C15": {
+   "query": "两批人玩的时间不一样，能直接比过关的人数吗",
+   "base": [
+    "topics/playtest/model.md",
+    "topics/combat/model.md",
+    "topics/expertise/model.md"
+   ],
+   "previous": [
+    "topics/playtest/model.md",
+    "topics/combat/model.md",
+    "topics/expertise/model.md"
+   ],
+   "rrf": [
+    "topics/playtest/model.md",
+    "topics/combat/model.md",
+    "topics/expertise/model.md",
+    "topics/discovery/patterns.md",
+    "topics/playtest/patterns.md",
+    "topics/playtest/case.md",
+    "topics/loops/case.md",
+    "topics/choices/autotuning.md",
+    "topics/damage/patterns.md",
+    "topics/trade/patterns.md",
+    "topics/coop/patterns.md",
+    "principles/challenge.md"
+   ],
+   "docs": [
+    466,
+    216,
+    351,
+    301,
+    477,
+    463,
+    397,
+    178,
+    269,
+    763,
+    249,
+    48
+   ]
+  },
+  "C16": {
+   "query": "交付提前一周，砍掉哪块还能保住最好玩的地方",
+   "base": [
+    "topics/production/model.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/README.md"
+   ],
+   "previous": [
+    "topics/production/model.md",
+    "topics/expertise/patterns.md",
+    "topics/resources/README.md"
+   ],
+   "rrf": [
+    "topics/expertise/patterns.md",
+    "topics/resources/README.md",
+    "topics/space/case.md",
+    "topics/production/model.md",
+    "topics/practice/prototype_sequence.md",
+    "topics/strategy/patterns.md",
+    "topics/resources/patterns.md",
+    "topics/practice/iteration_plan.md",
+    "topics/agency/patterns.md",
+    "topics/order/patterns.md",
+    "topics/trade/README.md",
+    "topics/prototyping/patterns.md"
+   ],
+   "docs": [
+    362,
+    620,
+    703,
+    536,
+    499,
+    744,
+    609,
+    484,
+    132,
+    446,
+    771,
+    563
+   ]
+  },
+  "B01": {
+   "query": "骑马能穿过城门，跟在后面的两辆货车却一直在门口打转，随机造路时少验了什么？",
+   "base": [
+    "topics/choices/elegance.md",
+    "topics/practice/living_city.md",
+    "topics/space/model.md"
+   ],
+   "previous": [
+    "topics/choices/elegance.md",
+    "topics/practice/living_city.md",
+    "topics/expertise/model.md"
+   ],
+   "rrf": [
+    "topics/practice/living_city.md",
+    "topics/choices/elegance.md",
+    "topics/space/model.md",
+    "topics/practice/story_structure.md",
+    "topics/choices/pitch.md",
+    "topics/playtest/model.md",
+    "topics/loops/patterns.md",
+    "topics/space/README.md",
+    "topics/atmosphere/model.md",
+    "topics/practice/portfolio.md",
+    "topics/expertise/model.md",
+    "topics/expertise/improvement.md"
+   ],
+   "docs": [
+    489,
+    184,
+    710,
+    517,
+    194,
+    470,
+    422,
+    720,
+    150,
+    493,
+    344,
+    342
+   ]
+  },
+  "B02": {
+   "query": "拔剑声跟着配乐踩点很舒服，但玩家说按键慢了半拍，哪种声音该先响？",
+   "base": [
+    "topics/production/model.md",
+    "topics/space/case.md",
+    "topics/resources/model.md"
+   ],
+   "previous": [
+    "topics/production/model.md",
+    "topics/space/case.md",
+    "topics/revisit/procedural_audio.md"
+   ],
+   "rrf": [
+    "topics/production/model.md",
+    "topics/atmosphere/model.md",
+    "topics/space/case.md",
+    "topics/revisit/procedural_audio.md",
+    "topics/resources/model.md",
+    "topics/combat/patterns.md",
+    "topics/atmosphere/README.md",
+    "topics/discovery/model.md",
+    "topics/prototyping/model.md",
+    "topics/loops/failure.md",
+    "topics/playtest/case.md",
+    "topics/choices/pitch.md"
+   ],
+   "docs": [
+    541,
+    151,
+    707,
+    669,
+    606,
+    219,
+    155,
+    285,
+    558,
+    401,
+    465,
+    196
+   ]
+  },
+  "B03": {
+   "query": "法师第一回合放了冰墙，写着要等两轮，第三轮开始到底让不让点？",
+   "base": [
+    "topics/revisit/turn_simulation.md",
+    "topics/combat/case.md",
+    "topics/choices/adaptation.md"
+   ],
+   "previous": [
+    "topics/revisit/turn_simulation.md",
+    "topics/combat/case.md",
+    "invention.md"
+   ],
+   "rrf": [
+    "topics/revisit/turn_simulation.md",
+    "topics/combat/case.md",
+    "topics/choices/adaptation.md",
+    "topics/practice/pvp_growth.md",
+    "quick.md",
+    "topics/revisit/deck_shuffle.md",
+    "topics/resources/model.md",
+    "topics/expertise/case.md",
+    "topics/practice/system_boundary.md",
+    "topics/revisit/insight.md",
+    "topics/agency/README.md",
+    "topics/revisit/procedural_audio.md"
+   ],
+   "docs": [
+    697,
+    206,
+    157,
+    501,
+    97,
+    637,
+    604,
+    328,
+    525,
+    665,
+    145,
+    670
+   ]
+  },
+  "B04": {
+   "query": "地图自动铺完后，关卡同事把井移走了，下次重新生成又回到原处，怎么保留手改？",
+   "base": [
+    "topics/interface/case.md",
+    "topics/experience/README.md",
+    "topics/expertise/patterns.md"
+   ],
+   "previous": [
+    "topics/interface/case.md",
+    "topics/experience/README.md",
+    "topics/revisit/region_variation.md"
+   ],
+   "rrf": [
+    "topics/expertise/patterns.md",
+    "topics/interface/case.md",
+    "topics/experience/README.md",
+    "topics/revisit/region_variation.md",
+    "topics/trade/model.md",
+    "principles/variation.md",
+    "topics/space/model.md",
+    "topics/space/patterns.md",
+    "topics/space/README.md",
+    "topics/production/case.md",
+    "topics/loops/README.md",
+    "topics/order/patterns.md"
+   ],
+   "docs": [
+    362,
+    369,
+    326,
+    674,
+    755,
+    84,
+    708,
+    714,
+    722,
+    534,
+    427,
+    455
+   ]
+  },
+  "B05": {
+   "query": "出题器知道门的密码，所以每张图都能解，怎么证明玩的人也有办法推出来？",
+   "base": [
+    "topics/trade/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/practice/story_structure.md"
+   ],
+   "previous": [
+    "topics/trade/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/revisit/generator_audit.md"
+   ],
+   "rrf": [
+    "topics/trade/model.md",
+    "topics/practice/story_structure.md",
+    "topics/discovery/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/revisit/puzzle_solvability.md",
+    "topics/relationships/patterns.md",
+    "topics/discovery/patterns.md",
+    "topics/loops/model.md",
+    "topics/loops/failure.md",
+    "topics/production/patterns.md",
+    "topics/revisit/generator_audit.md",
+    "topics/playtest/model.md"
+   ],
+   "docs": [
+    755,
+    518,
+    282,
+    164,
+    672,
+    590,
+    290,
+    406,
+    402,
+    548,
+    660,
+    468
+   ]
+  },
+  "B06": {
+   "query": "房间形状和贴图每次都变，为什么熟手闭着眼还是左拐两次就到头？",
+   "base": [
+    "topics/revisit/first_passage.md",
+    "topics/production/patterns.md",
+    "topics/revisit/region_variation.md"
+   ],
+   "previous": [
+    "topics/revisit/first_passage.md",
+    "topics/production/patterns.md",
+    "topics/expertise/model.md"
+   ],
+   "rrf": [
+    "topics/revisit/region_variation.md",
+    "topics/revisit/first_passage.md",
+    "topics/production/patterns.md",
+    "topics/expertise/model.md",
+    "topics/relationships/case.md",
+    "topics/playtest/case.md",
+    "topics/coop/patterns.md",
+    "principles/variation.md",
+    "topics/expertise/patterns.md",
+    "topics/choices/pitch.md",
+    "topics/practice/prototype_sequence.md",
+    "topics/loops/failure.md"
+   ],
+   "docs": [
+    675,
+    648,
+    545,
+    351,
+    568,
+    460,
+    244,
+    88,
+    361,
+    195,
+    499,
+    398
+   ]
+  },
+  "B07": {
+   "query": "排位榜前十都是玩了半年的号，怎样分清他们赢在手法还是角色养成？",
+   "base": [
+    "topics/agency/patterns.md",
+    "topics/expertise/model.md",
+    "topics/production/model.md"
+   ],
+   "previous": [
+    "topics/agency/patterns.md",
+    "topics/expertise/model.md",
+    "topics/revisit/rule_generation.md"
+   ],
+   "rrf": [
+    "topics/production/model.md",
+    "topics/expertise/model.md",
+    "topics/space/README.md",
+    "topics/strategy/model.md",
+    "topics/relationships/README.md",
+    "topics/agency/patterns.md",
+    "topics/choices/audience_fit.md",
+    "topics/coop/case.md",
+    "topics/combat/patterns.md",
+    "topics/expertise/patterns.md",
+    "topics/revisit/rule_generation.md",
+    "topics/practice/pvp_growth.md"
+   ],
+   "docs": [
+    537,
+    346,
+    722,
+    732,
+    591,
+    129,
+    164,
+    236,
+    225,
+    357,
+    690,
+    501
+   ]
+  },
+  "B08": {
+   "query": "有人说就该做成等车时玩五分钟，也有人想一家人周末一起玩，先定哪边？",
+   "base": [
+    "topics/choices/audience_fit.md",
+    "topics/discovery/patterns.md",
+    "topics/coop/patterns.md"
+   ],
+   "previous": [
+    "topics/choices/audience_fit.md",
+    "topics/discovery/patterns.md",
+    "quick.md"
+   ],
+   "rrf": [
+    "topics/choices/audience_fit.md",
+    "topics/coop/patterns.md",
+    "topics/discovery/patterns.md",
+    "topics/practice/iteration_plan.md",
+    "topics/revisit/return_window.md",
+    "quick.md",
+    "topics/choices/pitch.md",
+    "topics/prototyping/README.md",
+    "topics/resources/patterns.md",
+    "topics/practice/story_structure.md",
+    "topics/discovery/model.md",
+    "topics/practice/pvp_growth.md"
+   ],
+   "docs": [
+    164,
+    249,
+    292,
+    485,
+    685,
+    94,
+    193,
+    564,
+    608,
+    518,
+    286,
+    506
+   ]
+  },
+  "B09": {
+   "query": "数值同事休假了，接手的策划不知道哪些格子是他可以改的参数，表该怎么交接？",
+   "base": [
+    "topics/revisit/design_sheet.md",
+    "topics/production/patterns.md",
+    "topics/revisit/generated_speech.md"
+   ],
+   "previous": [
+    "topics/revisit/design_sheet.md",
+    "topics/production/patterns.md",
+    "topics/revisit/generated_speech.md"
+   ],
+   "rrf": [
+    "topics/revisit/design_sheet.md",
+    "topics/revisit/generated_speech.md",
+    "topics/production/patterns.md",
+    "topics/choices/autotuning.md",
+    "topics/revisit/absolute_reference.md",
+    "topics/coop/case.md",
+    "topics/expertise/case.md",
+    "topics/combat/README.md",
+    "topics/relationships/model.md",
+    "topics/damage/patterns.md",
+    "topics/loops/model.md",
+    "topics/order/patterns.md"
+   ],
+   "docs": [
+    639,
+    655,
+    542,
+    176,
+    622,
+    236,
+    332,
+    227,
+    577,
+    266,
+    413,
+    454
+   ]
+  },
+  "B10": {
+   "query": "一万次随机开局都没卡关，能不能在商店页上保证绝对不会遇到死局？",
+   "base": [
+    "topics/combat/case.md",
+    "topics/playtest/model.md",
+    "topics/production/patterns.md"
+   ],
+   "previous": [
+    "topics/combat/case.md",
+    "topics/playtest/model.md",
+    "topics/revisit/generator_audit.md"
+   ],
+   "rrf": [
+    "topics/production/patterns.md",
+    "topics/playtest/model.md",
+    "topics/combat/case.md",
+    "topics/order/case.md",
+    "topics/revisit/rule_generation.md",
+    "topics/revisit/generator_audit.md",
+    "topics/resources/model.md",
+    "topics/space/model.md",
+    "topics/discovery/patterns.md",
+    "topics/damage/model.md",
+    "topics/space/case.md",
+    "topics/resources/case.md"
+   ],
+   "docs": [
+    545,
+    467,
+    206,
+    430,
+    692,
+    662,
+    607,
+    710,
+    300,
+    264,
+    703,
+    595
+   ]
+  },
+  "B11": {
+   "query": "作品集里都是大家一起做的关卡，面试时怎么让人看出哪部分是我改的？",
+   "base": [
+    "topics/practice/portfolio.md",
+    "topics/discovery/model.md",
+    "topics/relationships/README.md"
+   ],
+   "previous": [
+    "topics/practice/portfolio.md",
+    "topics/discovery/model.md",
+    "topics/experience/README.md"
+   ],
+   "rrf": [
+    "topics/practice/portfolio.md",
+    "topics/relationships/README.md",
+    "topics/discovery/model.md",
+    "topics/loops/case.md",
+    "topics/choices/pitch.md",
+    "topics/loops/failure.md",
+    "topics/choices/audience_fit.md",
+    "topics/experience/patterns.md",
+    "topics/strategy/README.md",
+    "topics/order/model.md",
+    "topics/space/patterns.md",
+    "topics/experience/model.md"
+   ],
+   "docs": [
+    492,
+    592,
+    282,
+    395,
+    197,
+    398,
+    164,
+    325,
+    746,
+    443,
+    715,
+    318
+   ]
+  },
+  "B12": {
+   "query": "护镖到了地方，路上也没打架，怎样让玩家觉得这个故事确实结束了？",
+   "base": [
+    "topics/practice/generator_responsibility.md",
+    "topics/discovery/case.md",
+    "topics/atmosphere/case.md"
+   ],
+   "previous": [
+    "topics/practice/generator_responsibility.md",
+    "topics/discovery/case.md",
+    "topics/revisit/actor_affordance.md"
+   ],
+   "rrf": [
+    "topics/practice/generator_responsibility.md",
+    "topics/discovery/case.md",
+    "topics/atmosphere/case.md",
+    "topics/choices/authorship.md",
+    "topics/revisit/procedural_audio.md",
+    "topics/practice/story_structure.md",
+    "topics/order/case.md",
+    "topics/revisit/generative_art.md",
+    "topics/practice/pvp_growth.md",
+    "topics/experience/model.md",
+    "topics/revisit/enemy_waves.md",
+    "topics/revisit/actor_affordance.md"
+   ],
+   "docs": [
+    481,
+    280,
+    148,
+    174,
+    668,
+    518,
+    429,
+    658,
+    507,
+    312,
+    643,
+    628
+   ]
+  },
+  "Y13": {
+   "query": "这款游戏的美术外包合同，按现行法律违约金上限是多少？",
+   "base": [
+    "topics/choices/audience_fit.md",
+    "topics/expertise/patterns.md",
+    "topics/loops/model.md"
+   ],
+   "previous": [
+    "topics/choices/audience_fit.md",
+    "topics/expertise/patterns.md",
+    "topics/production/model.md"
+   ],
+   "rrf": [
+    "topics/loops/model.md",
+    "topics/choices/audience_fit.md",
+    "topics/expertise/patterns.md",
+    "topics/revisit/return_window.md",
+    "topics/resources/model.md",
+    "topics/combat/model.md",
+    "topics/production/model.md",
+    "topics/revisit/content_tools.md",
+    "topics/production/patterns.md",
+    "topics/damage/case.md",
+    "topics/trade/model.md",
+    "principles/agency.md"
+   ],
+   "docs": [
+    408,
+    165,
+    363,
+    686,
+    603,
+    210,
+    539,
+    633,
+    547,
+    259,
+    759,
+    35
+   ]
+  },
+  "Y14": {
+   "query": "把电脑上的游戏存档同步到另一台设备，系统里具体点哪里？",
+   "base": [
+    "topics/venue/model.md",
+    "topics/atmosphere/patterns.md",
+    "topics/space/patterns.md"
+   ],
+   "previous": [
+    "topics/venue/model.md",
+    "topics/atmosphere/patterns.md",
+    "topics/expertise/improvement.md"
+   ],
+   "rrf": [
+    "topics/venue/model.md",
+    "topics/space/patterns.md",
+    "topics/atmosphere/patterns.md",
+    "topics/experience/case.md",
+    "topics/choices/audience_fit.md",
+    "topics/expertise/patterns.md",
+    "principles/expectation.md",
+    "topics/revisit/region_variation.md",
+    "philosophy.md",
+    "topics/order/model.md",
+    "topics/expertise/improvement.md",
+    "topics/revisit/turn_simulation.md"
+   ],
+   "docs": [
+    777,
+    714,
+    154,
+    311,
+    162,
+    363,
+    67,
+    676,
+    19,
+    437,
+    336,
+    700
+   ]
+  },
+  "Y15": {
+   "query": "请把“我明天会把药送到”翻译成意大利语，只要译文",
+   "base": [
+    "topics/resources/patterns.md",
+    "topics/loops/model.md",
+    "topics/revisit/region_variation.md"
+   ],
+   "previous": [
+    "topics/resources/patterns.md",
+    "topics/loops/model.md",
+    "topics/revisit/region_variation.md"
+   ],
+   "rrf": [
+    "topics/resources/patterns.md",
+    "topics/loops/model.md",
+    "topics/revisit/region_variation.md",
+    "topics/relationships/model.md",
+    "topics/order/patterns.md",
+    "topics/space/model.md",
+    "topics/resources/model.md",
+    "topics/venue/case.md",
+    "topics/practice/iteration_plan.md",
+    "topics/choices/adaptation.md",
+    "threads.md",
+    "topics/interface/patterns.md"
+   ],
+   "docs": [
+    608,
+    414,
+    675,
+    580,
+    455,
+    712,
+    601,
+    775,
+    487,
+    160,
+    107,
+    383
+   ]
+  },
+  "Y16": {
+   "query": "帮我查一下这家游戏公司的实时股价和昨天的成交量",
+   "base": [
+    "topics/relationships/patterns.md",
+    "topics/loops/case.md",
+    "topics/interface/patterns.md"
+   ],
+   "previous": [
+    "topics/relationships/patterns.md",
+    "topics/loops/case.md",
+    "topics/trade/README.md"
+   ],
+   "rrf": [
+    "topics/loops/case.md",
+    "topics/relationships/patterns.md",
+    "topics/interface/patterns.md",
+    "topics/trade/model.md",
+    "topics/choices/authorship.md",
+    "topics/resources/patterns.md",
+    "topics/choices/audience_fit.md",
+    "topics/trade/patterns.md",
+    "topics/loops/README.md",
+    "topics/choices/autotuning.md",
+    "topics/trade/README.md",
+    "topics/discovery/model.md"
+   ],
+   "docs": [
+    397,
+    590,
+    384,
+    758,
+    174,
+    608,
+    162,
+    761,
+    425,
+    179,
+    772,
+    287
+   ]
+  }
+ }
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>先读方案，再看分数</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1b3437;background:#f7f4eb;font:16px/1.7 system-ui,"Microsoft Yahei",sans-serif}main{max-width:1360px;margin:auto;padding:26px}
+h1{font-size:clamp(23px,3.4vw,36px);margin:0}h2{font-size:20px;margin:0 0 12px}
+p{margin:6px 0 14px}header{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+select,button{font:inherit;background:#fffdf9;border:1px solid #839999;border-radius:6px;padding:6px 12px;color:#143c3b;cursor:pointer}
+button{background:#165b53;color:white}summary{cursor:pointer;font-weight:bold}
+details{margin:13px 0;background:#e2ede7;border-radius:9px;padding:12px 18px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:8px 0}
+section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+article{background:#fffefb;border:1px solid #ddd7c9;border-radius:12px;padding:18px}
+.note{font-size:15px;color:#663916;background:#fbedd8;padding:11px 14px;margin-top:12px}
+small{color:#41635c}span{display:block;font-size:15px;color:#146353}
+@media(max-width:880px){section{grid-template-columns:1fr}main{padding:16px}}
+</style>
+<main><small>策划研究　／　新旧知识库对照</small>
+<h1>同一个需求，你会采用哪一稿？</h1>
+<p>每次比较同一模型、同一题序的三份稿。先读做法，想想照着做会发生什么。切换时重排稿序并隐藏来源。</p>
+<header><select id="model" aria-label="作者"><option>Codex</option><option>Flash</option></select>
+<select id="round" aria-label="题序"><option>先做营地</option><option>先做转盘</option></select>
+<select id="case" aria-label="题目"><option>营地支线</option><option>转盘玩法</option></select>
+<button id="reveal">看来源和分歧</button></header>
+<details><summary>查看需求</summary><pre id="facts"></pre><a href="camp.gd.txt">营地原脚本节选</a></details>
+<section aria-live="polite"></section>
+<p><small>分数是八个交付检查项的通过数。没有测真人喜好或实际工时。若两名评审意见不同，展开后会显示有分歧的项号。</small></p>
+</main>
+<script>
+const db=/*DATA*/;
+const $=s=>document.querySelector(s),make=(s,t)=>{const n=document.createElement(s);n.textContent=t;return n};
+let order=[],seen=false;
+function draw(reorder){
+ const i=$('#case').selectedIndex,ids=db.groups[$('#model').value][$('#round').selectedIndex],key=['camp','wheel'][i];
+ if(reorder){order=[...ids];for(let k=2;k>0;k--){let j=Math.floor(Math.random()*(k+1));[order[j],order[k]]=[order[k],order[j]]}seen=false}
+ $('#facts').textContent=db.facts[i];
+ $('#reveal').textContent=seen?'收起来源和分歧':'看来源和分歧';
+ $('section').replaceChildren(...order.map((t,k)=>{
+  const box=make('article',''),title=make('h2','甲乙丙'[k]+'稿');
+  box.append(title,make('pre',db.drafts[t][i]));
+  if(seen){
+   const a=db.primary[t][key],b=db.second[t][key],count=s=>[...s].filter(c=>c==='1').length;
+   title.append(make('span',['仅任务','旧版','新版'][ids.indexOf(t)]+' · '+t+'　主编 '+count(a)+'/8　复核 '+count(b)+'/8'));
+   const dif=[...a].flatMap((x,n)=>x===b[n]?[]:[n+1]);
+   const note=make('div',(dif.length?'分歧在第 '+dif.join('、')+' 项':'逐项一致')+'。主编 '+a+'，复核 '+b+'。');
+   note.className='note';box.append(note);
+  }return box
+ }))
+}
+$('header').onchange=()=>draw(true);
+$('#reveal').onclick=()=>{seen=!seen;draw(false)};draw(true)
+</script></html>

@@ -1,0 +1,26 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 4,
+  "task_name": "口信",
+  "task_type": "设计",
+  "method": "closed",
+  "steps": [
+    {
+      "step": "draft",
+      "seconds": 15.89,
+      "usage": {
+        "input_tokens": 11871,
+        "output_tokens": 1535,
+        "cache_read_tokens": 0,
+        "total_tokens": 13406
+      },
+      "errors": []
+    }
+  ],
+  "draft": "**支线方案：小满的伤**\n\n**场景对白**\n- 演武场（小满）：“这点内伤我扛得住，明早擂台我想自己赢回来，千万别告诉师父。”\n- 后山（师父）：“后山清冷，你专程上来，可是山下弟子有什么事瞒着我？”\n\n**顺序与明早安排**\n1. **绕过小满先找师父**：师父提前得知伤情，直接撤下小满明早名额，改派他人或由玩家顶替；小满虽失落，但只觉师父严厉，不怨恨玩家。\n2. **答应小满再改口告密**：师父同样撤下名额，但小满事后察觉被当面背叛，好感大跌且后续专属互动锁死。\n3. **答应且不告密（保留玩法）**：师父不知情，明早小满带伤强行登台，进入高难苦战；胜出获绝境逆转评价，落败则由玩家救场并触发养伤后续。",
+  "draft_chars": 294,
+  "draft_sha256": "b49e856ca084aaa54825482097cfa39a80b2dca69f7ed6d2285bd92930273bc7",
+  "total_seconds": 15.89
+}

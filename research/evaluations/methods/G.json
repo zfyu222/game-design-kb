@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "seconds": 59.3,
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "pack": "second",
+  "add": true,
+  "usage": {
+    "input_tokens": 12391,
+    "output_tokens": 11231,
+    "cache_read_tokens": 0,
+    "total_tokens": 23622
+  },
+  "tools": [],
+  "prompt_hash": "0e66daff6a07b9c30d5e9b6076b26479e3bcc6d094711e16fd866a1b30906654",
+  "response_hash": "d2462d30308be70f38780df423781c5f3f43801e52080157ab8a2cf113309bbd",
+  "chars": {
+    "比剑": 260,
+    "擂鼓": 237,
+    "鱼铺": 287
+  }
+}

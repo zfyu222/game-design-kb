@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>出手之前 · 武侠初见</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eae7da;color:#173635;font:17px/1.84 system-ui,"Microsoft YaHei",sans-serif}main{max-width:740px;margin:4vh auto;padding:0 4vw 30px}header,footer{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}small,footer,footer a{font-size:14px;color:#4c6961}h1,h2{font-family:SimSun,serif;line-height:1.25}h1{font-size:clamp(30px,5vw,44px);margin:8px 0 20px}h2{font-size:22px;margin:8px 0}article{padding:clamp(16px,4vw,32px);background:#fffcf2;border-top:4px solid #a94723;box-shadow:0 12px 35px #37483513}p{margin:.5em 0}#text,#echo{white-space:pre-line}section{display:grid;gap:10px;margin:20px 0 12px}button,select,textarea{font:inherit;color:#1a443f;background:#fffffa;border:1px solid #728d80;border-radius:5px;padding:10px 15px;text-align:left}select{font-size:15px;padding:5px 8px}button,select{cursor:pointer}textarea{resize:vertical;width:100%}button.main,button:hover,button:focus-visible{background:#174942;color:white}button:focus-visible,select:focus-visible{outline:3px solid #bb7540;outline-offset:3px}#echo{color:#8f3d20;font-size:16px}footer{margin-top:18px}summary{cursor:pointer;color:#335f51}details{margin-top:14px}
+</style>
+<main><header><small>江湖两件事　／　初见</small><select aria-label="切换段落" id="version">
+<option>客栈 · 甲</option><option>客栈 · 乙</option><option>渡口 · 丙</option><option>渡口 · 丁</option><option>渡口 · 戊</option></select></header>
+<h1 id="title"></h1>
+<article><div id="text"></div><section id="panel" aria-live="polite"></section><div id="echo"></div></article>
+<footer>内容只留在本页。切换段落会清空回答。<a href="README.md">看研究记录</a></footer></main>
+<script>
+const samples=SAMPLES;
+const $=s=>document.querySelector(s), panel=$('#panel'),v=$('#version');
+let key,menu,tail,first,pick;
+function el(tag,txt,parent=panel){let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
+function btn(txt,fn){const e=el('button',txt);e.onclick=fn;return e}
+function start(){
+ key=v.value.slice(-1);let txt;[txt,menu,tail]=samples[key];
+ $('#title').textContent=tail?'渡口的两筐梨':'雨停之前';
+ $('#text').textContent=txt;$('#echo').textContent='';panel.replaceChildren();
+ el('label','你接下来最想做的一件事是什么？').htmlFor='answer';
+ const box=el('textarea','');box.id='answer';box.rows=2;box.maxLength=100;
+ btn('看看能做什么',()=>{first=box.value.trim()||'跳过';panel.replaceChildren();
+ el('h2','现在轮到你了');[...menu,'都不选'].forEach((m,i)=>btn(m,()=>{pick=m;advance(i)}));panel.querySelector('button').focus()
+ }).className='main'
+}
+function advance(i){
+ $('#echo').textContent='刚才的想法　'+first+'\n选了　'+pick;
+ if(!tail){
+  let bag=key==='甲'?'你翻过布袋，袋口盖着半枚红印。':'你拿起刚才掉下来的布袋。';
+  finish(['画上只有一条黑辫子，中间一道白。','小满一眼瞧见燕青的辫子，闩上了门。','断辫落在你手里，中间夹着一道白。',bag+'小满把收条往袋口一贴，两半红印合成一个“顺”字。钱一文没少。','燕青走了。小满把收条揣回怀里。','你暂时没动。'][i]);return
+ }
+ if(key==='丙'&&i<2)return finish(i?'筐底破了个洞，拿半截草鞋底缝严了。':'筐底几根竹篾上，沾着横一道竖一道的湿墨。');
+ if((key==='丙'||key==='丁')&&i>=2&&i<4){
+   panel.replaceChildren();el('h2','抱起竹筐，你打算怎么做？');
+   const left=i===2;
+   const lines=key==='丙'?(left?['阿宁收了梨。“来，给你留个大的！”','小川摊开手。“又蹭我一手墨！我家那筐没上过案。”']:['阿宁缩手。“这补丁我可没见过。”','小川笑了。“嘿，爹的大脚趾还磨了个坑呢！”']):(left?['阿宁问：“我留的那半个呢？”','小川掰起指头。“娘回来那天，正好赶集！”']:['阿宁拣出半梨咬了一口。','小川数了两遍。“那我隔一天吃一个。”']);
+   for(const [j,a] of ['送给师姐','放到摊前','放回原处'].entries())btn(a,()=>{$('#echo').textContent+='\\n接着选　'+a;finish(lines[j]||'你把竹筐放回原处。')});
+   return
+ }
+ if(key==='戊'&&i<2){
+   panel.replaceChildren();el('h2','筐提起来了。接下来呢？');
+   for(const [a,b] of [['放回原处','竹筐放回草上。'],['把筐斜靠在腿上',i?'筐底粘着半干的红漆。':'筐底嵌着黑渣，一抹一手黑。'],['送到船上',i?'阿宁揭了旧布垫好竹筐。':'阿宁把手一摊。“我那筐可没挨过煤。”'],['送去摊前',i?'小川说：“咦？这红漆还粘手呢。”':'小川把梨放好，递给你一块湿布。']])btn(a,()=>{$('#echo').textContent+='\n接着选　'+a;finish(b)});
+   return
+ }
+ if(key==='戊'&&i<4)return finish('满筐黄梨。你把麻布盖了回去。');
+ if(key==='丁'&&i<2)return finish(i?'干草上有八个梨，还有半个带着一小截褐疤。':'三排梨，每排四个。');
+ if(key==='丁'&&i===4)return finish('你吃掉手里的半个梨。');
+ if(key==='戊'&&i===4)return finish('你空着手走开了。');
+ finish(i>=menu.length?'你暂时没动。':'对照下面的原稿，看看这一步之后还能做什么。')
+}
+function finish(result){
+ panel.replaceChildren();el('h2','这一步之后');el('p',result);
+ const d=el('details','');el('summary',tail?'展开作者写的后续规则':'这一段改了什么',d);
+ el('p',tail||'这次只看提问前有没有看见袋口的红印。原版可以直接对账。这里沿用原版菜单，补写了小布袋滑落的细节。',d).style.whiteSpace='pre-line';
+ btn('再看一遍',start)
+}
+v.onchange=start;
+const requested=decodeURIComponent(location.hash.slice(1));
+if(Object.hasOwn(samples,requested))v.selectedIndex=Object.keys(samples).indexOf(requested);
+start()
+</script></html>

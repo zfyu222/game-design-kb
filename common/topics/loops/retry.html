@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>再试一次 · 武馆和渡口</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#1c3633;background:#f4f1e8;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,800px);margin:24px auto}
+a,summary{color:#155c52}h1,h2{margin:0;line-height:1.35;font-family:serif}h1{font-size:clamp(1.6rem,5vw,2.1rem)}h2{font-size:1.35rem}
+p{margin:.5rem 0}small{font-size:.92rem;color:#515d56}
+article{padding:clamp(12px,3vw,26px);margin:16px 0;background:#fffef9;border:1px solid #d3cfc1;border-radius:12px}
+fieldset{border:0;padding:0;margin:12px 0;min-width:0}legend{font-weight:bold;padding:0;margin-bottom:5px}
+.row,#tokens,#worlds{display:flex;flex-wrap:wrap;gap:8px}
+button,label,.cell{font:inherit;border:1px solid #b8c2b6;background:#f6f4eb;border-radius:8px;min-height:44px;padding:8px 12px;color:inherit}
+label,button,summary{cursor:pointer}label{display:flex;gap:6px;align-items:center}
+input{margin:0;accent-color:#a93c13}input[type=range]{width:100%;min-height:32px}
+label:has(:checked),button[aria-pressed=true]{background:#15594f;color:white}
+button:focus-visible,input[type=range]:focus-visible,label:focus-within,summary:focus-visible{outline:3px solid #bc541f;outline-offset:2px}
+button:hover,label:hover{border-color:#a85821}#pressLabel{font-weight:bold}output{display:block;background:#f8eddb;border-left:4px solid #ae4d21;padding:9px 12px;margin:10px 0;font-weight:600}
+summary{font-weight:bold;padding:6px 0}table{border-collapse:collapse;table-layout:fixed;width:100%;font-variant-numeric:tabular-nums;margin:.6em 0}
+td,th{border:1px solid #ddd9c9;text-align:center;padding:.35em 0}th{width:3em}td.hit{background:#f8dfc7;color:#79371a;font-weight:bold}td.later{background:#eeede8}td.active{background:#176458;color:white}
+#tokens button,.cell{flex:1;text-align:center}#tokens button::before{content:"";display:block;width:32px;height:32px;border:2px solid #b89d76;margin:0 auto 6px;background:#fff}
+#tokens button[data-color=black]::before{background:#252c2d}#tokens button[data-shape=round]::before{border-radius:50%}
+#worlds b{display:block}#clear{margin-top:10px;font-size:.9rem}
+[hidden]{display:none!important}
+@media(max-width:480px){button,label,.cell{padding:7px 8px}table{font-size:.88rem}#tokens button{font-size:.91rem;padding-inline:2px}.row,#tokens,#worlds{gap:5px}body{font-size:15px}}
+</style>
+<main>
+<small>策划练习　/　失败反馈</small>
+<h1>这回没成，下回改哪一步？</h1>
+<article id="practice">
+<h2>一　竹刀落在第八拍</h2>
+<p>你只能按一次格挡。收拳前按了不算，收完的那一拍就能抬手。抬手之后的两拍挡得住。先猜该早按还是晚按，再展开回放。</p>
+<fieldset><legend>第几拍起能抬手？</legend>
+<div class="row"><label><input type="radio" name="ready" value="4" checked>第四拍</label>
+<label><input type="radio" name="ready" value="7">第七拍</label>
+<label><input type="radio" name="ready" value="8">第八拍</label></div></fieldset>
+<div id="pressLabel">第五拍按下</div>
+<input aria-label="第几拍按格挡" type="range" id="press" min="4" max="8" value="5" step="1">
+<output id="verdict" aria-live="polite"></output>
+<details><summary>逐拍回看，刚才发生了什么？</summary>
+<table aria-label="收拳、按键、格挡和刀落下的时刻"><tbody id="strip"></tbody></table>
+<small>拳表示还在收拳，抬表示刚抬手，挡表示能接住刀，点表示空着。第八拍以后的两格是假设动作没被打断时的安排。</small>
+<p id="reason" aria-live="polite"></p>
+</details>
+</article>
+<article id="ferry">
+<h2>二　渡口只剩一次试牌机会</h2>
+<p>师父说，门要么只认白牌，要么只认圆牌。今天不会换。黑方牌已经验过，门没开。你想办成哪件事？</p>
+<fieldset id="goals"><legend>先定目标，再挑一块牌</legend>
+<div class="row"><label><input type="radio" name="goal" value="cross" checked>保证把药送过河</label>
+<label><input type="radio" name="goal" value="learn">查清门认什么</label></div></fieldset>
+<div id="tokens">
+<button data-color="black" data-shape="square">黑方牌</button>
+<button data-color="white" data-shape="round">白圆牌</button>
+<button data-color="black" data-shape="round">黑圆牌</button>
+<button data-color="white" data-shape="square">白方牌</button>
+</div>
+<output id="report" aria-live="polite"></output>
+<div id="worlds" hidden><div class="cell">假如只认白<b id="ifWhite"></b></div><div class="cell">假如只认圆<b id="ifRound"></b></div></div>
+<small>每次点牌都从黑方牌被退回的那一刻重新推演。两列是两种假设下的结果。</small>
+<div><button id="clear">收起答案再想想</button></div>
+</article>
+<a href="failure.md">回到课程，看看给哪句提示合适</a>
+</main>
+<script src="retry.js"></script>
+</html>

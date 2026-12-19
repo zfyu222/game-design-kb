@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>火熄以前 · 暮松营地</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1d23;color:#f5edda;font:16px/1.65 "Microsoft YaHei",sans-serif}
+main{max-width:900px;margin:4vh auto;padding:0 22px 40px}header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:14px 0}h1,h2,p{margin:0}h1{font:700 32px 'SimSun',serif;letter-spacing:4px}h2{font:700 23px 'SimSun',serif;color:#ffcf83}small,footer,summary{font-size:13px;color:#a3bfb7}button,select{font:inherit;cursor:pointer;border:1px solid #50716c;border-radius:6px;background:#163036;color:#fff3db;padding:8px 14px}button:hover,button:focus-visible,select:focus-visible{outline:2px solid #ffbe66;background:#29453f}button:active{background:#4f543a}button kbd{padding:1px 6px;border:1px solid #74978b;border-radius:3px;font-size:14px;margin-right:10px;color:#ffcf83}.art{display:block;width:100%;border-radius:12px 12px 0 0}.box{padding:24px 28px;background:#132a30;border-radius:0 0 12px 12px;box-shadow:0 9px 28px #07121566}
+#actions{display:flex;gap:12px;flex-wrap:wrap}#actions button{min-height:50px;text-align:left}#words{margin:14px 0 20px;min-height:60px;font-size:18px;letter-spacing:.6px}#lamp{font-size:14px;color:#bed2c3}footer{margin:18px 0}details{border-top:1px solid #30484c;padding:12px 0}summary{cursor:pointer;color:#e1bd85}li{font-size:14px;color:#c5d5cd;margin:4px}ol{padding-left:24px}#reset{font-size:14px}#edition{max-width:100%;font-size:14px}#help{margin-top:14px;color:#afc5be;font-size:13px} @media(max-width:620px){main{margin:8px auto;padding:0 14px}#actions button{width:100%}.box{padding:18px}h1{font-size:28px}#words{font-size:16px}.art{height:135px;object-fit:cover}}
+</style>
+<main>
+<header><div><small>暮松营地　/　支线试演</small><h1>火熄以前</h1></div><select aria-label="切换稿件并重开" id="edition"></select></header>
+<svg class="art" viewBox="0 0 860 212" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#183041"/><stop offset="1" stop-color="#9a8a73"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#45646b"/><stop offset="1" stop-color="#1c393d"/></linearGradient>
+<radialGradient id="lit"><stop stop-color="#ffea91"/><stop offset=".19" stop-color="#ffb347" stop-opacity=".7"/><stop offset="1" stop-color="#ff9933" stop-opacity="0"/></radialGradient>
+<path id="pine" d="M0 0l-13 31 6-3-13 28 7-4-13 28h52L13 52l7 4L7 28l6 3Z"/>
+</defs>
+<rect width="860" height="212" fill="url(#sky)"/><circle cx="322" cy="55" r="27" fill="#f6dba7" id="moon"/>
+<path fill="#445969" d="M0 98L123 47 229 88 290 70 405 109 561 50 611 70 742 17 860 95V152H0"/>
+<path fill="#293f4c" d="M0 71L81 96 165 67 269 115 365 94 450 130 566 87 602 102 750 56 860 88V156H0"/>
+<path fill="#1c363c" d="M0 95L217 128 423 138 632 109 860 64V154H0"/>
+<path fill="url(#water)" d="M0 127L860 133V212H0Z"/>
+<path fill="none" stroke="#d1bf97" stroke-width="2" opacity=".59" d="M301 136h47m-72 6h87m-58 7h20m4 5h58m-96 8h63m-81 9h46m-69 12h61m105-32h42m-67-7h21"/>
+<path fill="#10262d" d="M0 160L202 178 242 201 384 202 426 172 587 154 860 105V212H0"/>
+<g fill="#112932"><use href="#pine" transform="translate(820 -24) scale(2.3)"/><use href="#pine" transform="translate(750 12) scale(1.6)"/><use href="#pine" transform="translate(574 62) scale(1.2)"/><use href="#pine" transform="translate(46 -15) scale(2.6)"/><use href="#pine" transform="translate(108 39) scale(1.55)"/></g>
+<path fill="#685648" d="M591 152L644 86 728 93 776 156Z"/><path fill="#ad9069" d="M586 155L644 86 684 155Z"/><path fill="#293039" d="M620 154L644 93 659 154Z"/>
+<path fill="#14272d" d="M104 147Q174 171 255 143L233 166H131Z"/><path fill="#383332" d="M146 154V109L200 99 222 109V153Z"/>
+<path d="M138 111L183 89 231 111Z" fill="#16252b"/><path d="M459 175l39 -5m-34-4 29 12" stroke="#77604a" stroke-width="6"/>
+<g id="glow"><circle r="49" fill="url(#lit)"/><rect x="-5" y="-8" width="10" height="17" fill="#ffe6a3" rx="3"/><path d="M-7-9H7M-7 10H7" stroke="#381d0a" stroke-width="3"/></g>
+</svg>
+<div class="box" id="box">
+<div class="bar"><h2 id="where"></h2><span id="lamp"></span></div>
+<p id="words" aria-live="polite"></p><div id="actions"></div>
+<p id="help"></p></div>
+<footer><span>明早要过河送药。营地里只剩一盏灯。</span><button id="reset">从头再来</button></footer>
+<details><summary>查看这次经过</summary><ol id="log"></ol></details>
+<details><summary>试试哪里可能出错</summary><p>切到旧表，用键盘去渡口，照按钮借灯。再重来一次，只用鼠标把灯借给船工，去药棚听一句就走。两次都看看灯去了哪里。换回试玩稿，再试一遍。</p></details>
+</main>
+<script>
+const tables={"试玩稿": {"c0": ["灯在你手里。熄火就定了，灯给谁，明早谁能搭把手。自己留灯，就得自己包药、走桥。", "boat|B|找船工|b0", "med|M|找郎中|m0", "sleep|S|留灯熄火，自己送药|d0"], "c1": ["渡口亮着。熄火前还能去取灯，留给船工，明早就有船坐。", "boat|B|去渡口|b1", "med|M|去药棚|m1", "sleep|S|熄火，明早坐船|d1"], "c2": ["药棚亮着。熄火前还能去取灯，留给郎中，明早拿上包好的药走桥。", "boat|B|去渡口|b2", "med|M|去药棚|m2", "sleep|S|熄火，明早走桥|d2"], "b0": ["“我差几针就缝好船篷了。借我照一晚，明早头班船给你留个位，省得扛着药绕远。”", "give|G|借灯，熄火前可取|c1", "back|Q|我再想想|c0"], "b1": ["“慢点儿，别踩着线。灯你要用就拿走，我明早接着缝，就是赶不上送你了。”", "take|T|取回灯|c0", "back|Q|接着缝吧|c1"], "b2": ["“篷子还漏雨呢。要有盏灯，今晚就能补完，明早还能捎你过河。”", "back|Q|回营地|c2"], "m0": ["“手上这几个伤员还等着换药。留盏灯，我今晚忙完就帮你把药包好。过河得你自己走桥。”", "give|G|借灯，熄火前可取|c2", "back|Q|我再想想|c0"], "m1": ["“这药得分开包。要是夜里有灯，我就能腾出手替你包好，明早你拎上走桥就成。”", "back|Q|回营地|c1"], "m2": ["“灯要拿走？行。那你明早得自己包药了。”", "take|T|取回灯|c0", "back|Q|灯先放这儿|c2"], "d0": ["灯在你脚边熄了。你把药一包包扎紧，背起来往桥上走。"], "d1": ["船篷的补丁还露着线头。船工挪开一只篓子喊你：“坐这儿，药搁我脚边！”"], "d2": ["郎中递来两串药包，每包都写了用量。你一手拎一串，迎着晨雾走上桥。"]}, "旧表 · 找问题": {"c0": ["快熄火了，灯在手里。", "boat|B|去渡口|b0", "med|M|去药棚|m0", "sleep|S|熄火|d0"], "c1": ["灯在渡口。", "boat|B|去渡口|b1", "med|M|去药棚|m1", "sleep|S|熄火|d1"], "c2": ["灯在药棚。", "boat|B|去渡口|b2", "med|M|去药棚|m2", "sleep|S|熄火|d2"], "b0": ["船工说，灯给我吧。", "give|E|借灯|c1", "back|Q|回去|c0"], "b1": ["船工说，灯还在我这儿。", "take|T|拿回|c0", "back|Q|回去|c1"], "b2": ["船工说，听说你把灯给郎中了。", "take|T|拿回|c0", "back|Q|回去|c2"], "m0": ["郎中说，灯给我吧。", "give|G|借灯|c2", "back|Q|回去|c0"], "m1": ["郎中说，夜里看不清。", "back|Q|回去|c0"], "m2": ["郎中说，这灯真亮。", "back|Q|回去|c2", "take|Q|取回|c0"], "d0": ["你自己包好药走上桥。"], "d1": ["你在船上打盹。"], "d2": ["天亮了，灯芯烧尽了。"]}, "稿 G · 终稿": {"c0": ["明早送药，只有早船能准时过河。唯一的灯在你手里，熄火前借出去还能取回。留着就得自己包药走桥。", "boat|B|去渡口问船工|b0", "med|M|去药棚问郎中|m0", "sleep|S|熄火定下，自己留灯|d0"], "c1": ["灯在渡口，找船工能取回。熄火就定了，明早你自己包药，坐早船准时过河。", "boat|B|去渡口找船工|b1", "med|M|去药棚问郎中|m1", "sleep|S|熄火定下，灯留渡口|d1"], "c2": ["灯在药棚，找郎中能取回。熄火就定了，伤员今晚能换药。明早你拿上包好的药走桥，过河会晚些。", "boat|B|去渡口问船工|b2", "med|M|去药棚找郎中|m2", "sleep|S|熄火定下，灯留药棚|d2"], "b0": ["船工说：“有灯我今晚就能补好帆，明早给你留个座。要赶着送药，坐早船才来得及。”", "give|G|借灯给船工，回营|c1", "back|Q|带着灯回营|c0"], "b1": ["船工说：“灯留这儿，我就能连夜补帆。你明早带上药来坐早船，误不了时辰。”", "take|T|取回灯，回营|c0", "back|Q|灯留渡口，回营|c1"], "b2": ["船工说：“想赶早船？得有灯我才能连夜补帆。你要能把灯拿来，我就给你留个座。”", "back|Q|回营，灯仍在药棚|c2"], "m0": ["郎中说：“借我照照吧，伤员的纱布都渗血了。有灯今晚就能换药，明早我还能帮你包好过河的药。”", "give|G|借灯给郎中，回营|c2", "back|Q|带着灯回营|c0"], "m1": ["郎中说：“伤员的纱布渗血了，摸黑换不了。要有灯，今晚就能换好，明早我还能帮你包药。”", "back|Q|回营，灯仍在渡口|c1"], "m2": ["郎中说：“灯留给我吧，今晚就能给伤员换药。明早你一来，药包就能提走。”", "take|T|取回灯，回营|c0", "back|Q|灯留药棚，回营|c2"], "d0": ["天刚蒙蒙亮，你就着灯光自己包好药，背着药绕去上游走桥。过了河，约好的时辰早过了。"], "d1": ["天亮了。你自己包好药赶到渡口，船工拍了拍空座。新补的帆一鼓，你准时过了河。"], "d2": ["天亮了，伤员胳膊上缠着新纱布。你从郎中手里接过包好的药，走桥过了河，比约好的时辰晚了些。"]}, "稿 R · 终稿": {"c0": ["对岸药摊明早开市等着收药。唯一的灯在你手里，借出去也能取回。熄了营火就定了。", "boat|B|去渡口问船工|b0", "med|M|去药棚问郎中|m0", "sleep|S|熄火留灯，明早自己包药走桥|d0"], "c1": ["灯在渡口，要换人得先去渡口取回。熄了营火就定了。明早坐早船能赶上开市。", "boat|B|去渡口找船工|b1", "med|M|去药棚问郎中|m1", "sleep|S|熄火，明早自己包药赶早船|d1"], "c2": ["灯在药棚，要换人得先去药棚取回。熄了营火就定了。郎中能给孩子挑刺、替你包药，走桥得晚些到。", "boat|B|去渡口问船工|b2", "med|M|去药棚找郎中|m2", "sleep|S|熄火，明早拿上包好的药走桥|d2"], "b0": ["船工说：“走桥得多绕两里地，开市可赶不上。借我一晚灯补帆，明早我给你留个早船的位子。”", "give|G|把灯借给船工|c1", "back|Q|带灯回营|c0"], "b1": ["船工说：“灯还在我这儿。留一宿，我补好帆就给你留早船。你要拿走，我就得等天亮再补了。”", "take|T|取回灯，回营|c0", "back|Q|灯留渡口，回营|c1"], "b2": ["船工说：“我得借盏灯补帆。今晚补好就能给你留早船，开市前准能到。走桥可就晚了。”", "back|Q|回营，灯仍在药棚|c2"], "m0": ["郎中说：“这孩子手心扎了刺，疼得睡不着。灯留我这儿，今晚挑完刺，我还能替你包好明早的药。”", "give|G|把灯借给郎中|c2", "back|Q|带灯回营|c0"], "m1": ["郎中说：“这孩子手心的刺得照亮了才好挑。借我一晚，孩子能睡个安稳觉，我也能替你包好药。”", "back|Q|回营，灯仍在渡口|c1"], "m2": ["郎中说：“你这灯照得清楚。留一晚，我能给孩子挑了刺，再替你包药。拿走就得等天亮了。”", "take|T|取回灯，回营|c0", "back|Q|灯留药棚，回营|c2"], "d0": ["天亮了。你吹灭手边的灯，自己称药、包药。走到桥头时，对岸已经响起了开市锣。"], "d1": ["天亮了。你自己包好药赶到渡口，船工拍拍给你留的空位。你刚把药送到摊上，开市锣就响了。"], "d2": ["天亮了。孩子摊着包好的手睡得正香。你接过郎中扎好的药包就上了桥，走到半路，开市锣响了。"]}, "稿 P · 终稿": {"c0": ["快熄火了，灯还够撑一夜，就在你手里。", "boat|B|去渡口|b0", "med|M|去药棚|m0", "sleep|S|熄火|d0"], "c1": ["灯留在渡口了，你手里空着。", "boat|B|去渡口|b1", "med|M|去药棚|m1", "sleep|S|熄火|d1"], "c2": ["灯留在药棚了，你手里空着。", "boat|B|去渡口|b2", "med|M|去药棚|m2", "sleep|S|熄火|d2"], "b0": ["船工说，灯借我吧，夜里我得探水路备早船；明早你坐早船过河，送药不耽误。", "give|G|借灯|c1", "back|Q|回去|c0"], "b1": ["船工说，灯在我这儿，我正探水路备早船；明早你坐早船过河，送药不耽误。", "take|T|拿回|c0", "back|Q|回去|c1"], "b2": ["船工说，我这儿没灯，探不了水路；早船备不出来，明早你坐不上船。", "back|Q|回去|c2"], "m0": ["郎中说，灯借我吧，伤员半夜要换药，没灯看不清；明早我腾得出手给你包药，你走桥过河。", "give|G|借灯|c2", "back|Q|回去|c0"], "m1": ["郎中说，我这儿没灯，看不清伤口，换不了药；明早也腾不出手替你包药。", "back|Q|回去|c1"], "m2": ["郎中说，灯在我这儿，我正给伤员换药；明早的药也替你包好，你走桥过河。", "take|T|拿回|c0", "back|Q|回去|c2"], "d0": ["灯留在你手里，没人腾得出手，你自己包好药走桥过河。"], "d1": ["船工用灯备好了早船，你坐上船，他撑船送你过河。"], "d2": ["郎中借着灯光替你包好药，你提着药走桥过河。"]}, "稿 L · 终稿": {"c0": ["灯快熄了，明早要送药。灯借给谁，明早谁才腾得出手。", "boat|B|去渡口|b0", "med|M|去药棚|m0", "sleep|S|熄火|d0"], "c1": ["灯在渡口。可以去找船工，也能去问问郎中。", "boat|B|去渡口|b1", "med|M|去药棚|m1", "sleep|S|熄火|d1"], "c2": ["灯在药棚。可以去找郎中，也能去问问船工。", "boat|B|去渡口|b2", "med|M|去药棚|m2", "sleep|S|熄火|d2"], "b0": ["船工说：夜里得看水守船，借我灯，明早才腾得出手给你留早船。", "give|G|借给船工|c1", "back|Q|回营地|c0"], "b1": ["船工说：灯我正用着，明早头班船准开。", "take|T|拿回灯|c0", "back|Q|回营地|c1"], "b2": ["船工说：灯没在我这儿，早船备不了。", "back|Q|回营地|c2"], "m0": ["郎中说：伤员夜里得换药，借我灯，明早才腾得出手给你包药。", "give|G|借给郎中|c2", "back|Q|回营地|c0"], "m1": ["郎中说：没有灯，我连伤员换药都看不清。", "back|Q|回营地|c1"], "m2": ["郎中说：灯亮着，我正给伤员换药，也替你包药。", "take|T|拿回灯|c0", "back|Q|回营地|c2"], "d0": ["你借着自己的灯光包好药，走上桥过河。"], "d1": ["船工举灯照路，你搭上早船过了河。"], "d2": ["郎中借灯光包好药，你提药箱走桥过河。"]}}, el=id=>document.getElementById(id), select=el("edition");
+for(const title of Object.keys(tables))select.add(new Option(title,title));
+let pos,buttons;
+function go(node,label){
+ pos=node;
+ const [text,...raw]=tables[select.value][node], morning=node[0]==='d';
+ buttons=raw.map(x=>x.split('|'));
+ el('where').textContent=({b:'渡口 · 船工',m:'药棚 · 郎中',c:'营地 · 火堆旁',d:'次日清晨'})[node[0]];
+ el('lamp').textContent=(morning?'昨夜留在':'灯在')+['你手里','渡口','药棚'][node[1]];
+ el('words').textContent=text;
+ el('glow').setAttribute('transform','translate('+['476 154','182 130','640 132'][node[1]]+')');
+ el('glow').style.display=morning?'none':'';
+ el('moon').setAttribute('fill',morning?'#ffb765':'#f6dba7');
+ el('sky').firstElementChild.setAttribute('stop-color',morning?'#bb8263':'#183041');
+ el('actions').replaceChildren();
+ for(const [id,key,name,dest] of buttons){
+  const b=document.createElement('button'),k=document.createElement('kbd');
+  k.textContent=key;b.append(k,name); b.dataset.action=id;
+  b.onclick=()=>go(dest,'点击「'+name+'」');el('actions').append(b)
+ }
+ el('help').textContent=morning?'故事到这里结束了。换一种决定再试一次。':('bm'.includes(node[0])?'E、Esc 或点对话框空白处，只收起对话。':'点选按钮或按对应的字母键。');
+ const item=document.createElement('li');item.textContent=label+'　→　'+el('where').textContent+' · '+el('lamp').textContent;el('log').append(item);
+}
+function start(){el('log').replaceChildren();go('c0','入夜')}
+function input(key){
+ const back='bm'.includes(pos[0])&&['E','ESCAPE','空白'].includes(key);
+ const hit=buttons.find(b=>back?b[0]==='back':b[1].toUpperCase()===key);
+ if(hit)go(hit[3],key+'「'+hit[2]+'」')
+}
+document.addEventListener('keydown',e=>{if(e.repeat||e.altKey||e.metaKey||e.ctrlKey||e.target===select)return;input(e.key.toUpperCase())});
+el('box').onclick=e=>{if(!e.target.closest('button')&&!window.getSelection().toString())input('空白')};
+el('reset').onclick=start;select.onchange=()=>{start();select.blur()};start()
+</script></html>

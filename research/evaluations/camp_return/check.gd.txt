@@ -1,0 +1,248 @@
+extends SceneTree
+const SCENE = preload("res://game/areas/camp/camp.tscn")
+var c
+
+func _initialize():
+	call_deferred("run")
+
+func press(key):
+	for down in [true,false]:
+		var e = InputEventKey.new()
+		e.keycode = key
+		e.pressed = down
+		root.push_input(e,true)
+
+func click(point):
+	for down in [true,false]:
+		var e = InputEventMouseButton.new()
+		e.button_index = MOUSE_BUTTON_LEFT
+		e.position = point
+		e.global_position = point
+		e.pressed = down
+		root.push_input(e,true)
+
+func visit(actor,mouse):
+	assert(actor.visible)
+	if mouse:
+		click(actor.position)
+		for step in range(480):
+			c._physics_process(1.0/60)
+			if c.dialogue.visible:
+				break
+	else:
+		move_keys(actor.position)
+		press(KEY_E)
+	assert(c.dialogue.visible and not c.walking)
+
+func move_keys(pos):
+	for axis in [0,1]:
+		var dist=pos[axis]-c.player.position[axis]
+		var dir=[["ui_left","ui_right"],["ui_up","ui_down"]][axis][int(dist>0)]
+		Input.action_press(dir)
+		for n in range(400):
+			if abs(pos[axis]-c.player.position[axis])<=2:
+				break
+			c._physics_process(1.0/60)
+		Input.action_release(dir)
+	assert(pos.distance_to(c.player.position)<4)
+
+func select(n,mouse):
+	assert(c.rows[n-1].is_visible_in_tree())
+	if mouse:
+		click(c.rows[n-1].get_global_rect().get_center())
+	else:
+		press(KEY_1+n-1)
+
+func held():
+	assert(c.quest==2 and c.leader==0 and c.scout.marker=="?")
+	assert(not c.relic.visible and not c.walking and c.target==null)
+	assert(c.get_node("HUD/Objective").text==c.data.goal)
+
+func complete(who):
+	assert(c.quest==3 and c.leader==who and c.scout.marker=="")
+	assert(not c.relic.visible and not c.walking and c.target==null)
+	assert("已完成" in c.get_node("HUD/Objective").text)
+
+func dismiss(mouse):
+	if mouse:
+		click(c.dialogue.position+Vector2(45,18))
+	else:
+		press(KEY_E)
+	assert(not c.dialogue.visible and not c.walking)
+
+func leave(mouse):
+	if c.version=="X" and mouse:
+		select(4 if c.quest==2 else 2,true)
+	elif mouse:
+		click(Vector2(50,70))
+	else:
+		press(KEY_ESCAPE)
+	assert(not c.dialogue.visible and not c.walking)
+
+func layout():
+	var line=c.get_node("HUD/Dialogue/Line")
+	assert(line.get_minimum_size().y<=40, line.text)
+	for row in c.rows:
+		if row.is_visible_in_tree():
+			assert(c.dialogue.get_global_rect().encloses(row.get_global_rect()))
+			assert(not row.get_global_rect().intersects(line.get_global_rect()))
+
+func play(v,mouse,who,ask):
+	c=SCENE.instantiate()
+	c.version=v
+	root.add_child(c)
+	c.set_physics_process(false)
+	await process_frame
+	assert(c.quest==0 and not c.relic.visible and c.leader==0)
+	if v=="P":
+		assert(c.get_node("HUD/Area").text==c.data.area)
+		assert("林岚" in c.get_node("HUD/Objective").text)
+	press(KEY_E)
+	assert(not c.dialogue.visible)
+	for n in range(2):
+		visit(c.scout,mouse)
+		assert(c.quest==1 and c.relic.visible)
+		if v=="P":
+			assert(c.get_node("HUD/Dialogue/Speaker").text==c.data.speaker)
+			assert(c.get_node("HUD/Dialogue/Line").text==[c.data.intro,c.data.again][n])
+			assert("木剑" in c.get_node("HUD/Objective").text)
+		dismiss(mouse)
+		if v=="P":
+			c._physics_process(1.0/60)
+			assert("林岚" in c.hint.text)
+	if v=="P" and not mouse:
+		move_keys(c.relic.position)
+		assert("木剑" in c.hint.text)
+	visit(c.relic,mouse)
+	if v=="P":
+		assert(c.get_node("HUD/Dialogue/Speaker").text=="木剑")
+		assert(c.get_node("HUD/Dialogue/Line").text==c.data.pickup)
+	dismiss(mouse)
+	held()
+	visit(c.scout,mouse)
+	held()
+	layout()
+	if ask:
+		for n in range(1 if v=="P" else 2):
+			select(1,mouse)
+			held()
+			assert(c.get_node("HUD/Dialogue/Line").text==c.data.answer)
+			if v=="P":
+				assert(c.rows[0].text.begins_with("✓") and c.rows[1].visible)
+				select(1,mouse)
+				assert(c.dialogue.visible and c.page=="asked")
+				held()
+			if v=="F":
+				if mouse: click(Vector2(100,175))
+				else: press(KEY_E)
+			assert(c.page==("asked" if v=="P" else "hold"))
+		if v=="P": select(4,mouse)
+		else: leave(mouse)
+		held()
+		if mouse:
+			click(Vector2(265,195))
+			c._physics_process(2)
+		else:
+			move_keys(Vector2(265,195))
+		assert(not c.dialogue.visible and not c.walking)
+		visit(c.scout,mouse)
+		held()
+		assert(c.get_node("HUD/Dialogue/Line").text==c.data.open)
+	select(who+1,mouse)
+	complete(who)
+	if v=="P": assert("师妹的木剑" in c.get_node("HUD/Objective").text)
+	assert(c.page=="result" and c.get_node("HUD/Dialogue/Line").text==c.data.sent[who-1])
+	layout()
+	dismiss(mouse)
+	visit(c.scout,mouse)
+	complete(who)
+	if mouse: click(c.dialogue.position+Vector2(180,15))
+	else: press(KEY_E)
+	assert(c.dialogue.visible==(v=="X") and not c.walking)
+	if c.dialogue.visible: leave(mouse)
+	for n in range(2):
+		visit(c.scout,mouse)
+		complete(who)
+		assert(c.page=="later" and c.data.after[who-1][1] in c.rows[0].text)
+		assert(c.rows[1].visible==c.data.exit and not c.rows[2].visible)
+		select(1,mouse)
+		assert(c.page=="result" and c.get_node("HUD/Dialogue/Line").text==c.data.after[who-1][2])
+		dismiss(mouse)
+		complete(who)
+	c.free()
+
+func run():
+	for v in ["B","X","F","N","O","P"]:
+		await exits(v)
+		for mouse in [true,false]:
+			for ask in [true,false]:
+				for who in [1,2]:
+					await play(v,mouse,who,ask)
+		print(v," 8 routes")
+	await restart()
+	print("PASS check: originals 32 + 48 exit probes, O and P each 8 + 12 exit probes, restart")
+	quit()
+
+func restart():
+	change_scene_to_packed(SCENE)
+	await scene_changed
+	c=current_scene
+	assert(c.version=="P")
+	visit(c.scout,true)
+	press(KEY_E)
+	visit(c.relic,true)
+	press(KEY_E)
+	visit(c.scout,true)
+	select(2,true)
+	press(KEY_R)
+	complete(1)
+	press(KEY_E)
+	press(KEY_R)
+	await scene_changed
+	c=current_scene
+	assert(c.leader==0 and c.quest==0 and not c.relic.visible)
+	visit(c.scout,false)
+	press(KEY_E)
+	visit(c.relic,false)
+	press(KEY_E)
+	visit(c.scout,false)
+	select(3,false)
+	complete(2)
+
+func exits(v):
+	c=SCENE.instantiate()
+	c.version=v
+	root.add_child(c)
+	c.set_physics_process(false)
+	await process_frame
+	visit(c.scout,true)
+	press(KEY_ESCAPE)
+	visit(c.relic,true)
+	press(KEY_ESCAPE)
+	for stage in ["hold","answer","later"]:
+		if stage=="later":
+			visit(c.scout,true)
+			select(2,true)
+			press(KEY_ESCAPE)
+		for action in ["E","Esc","inside","outside"]:
+			visit(c.scout,false)
+			if stage=="answer":
+				select(1,true)
+			match action:
+				"E": press(KEY_E)
+				"Esc": press(KEY_ESCAPE)
+				"inside": click(c.dialogue.position+Vector2(180,15))
+				"outside": click(Vector2(225,100))
+			var remains=(v=="X" or (v=="F" and stage=="answer")) and action!="Esc"
+			assert(c.dialogue.visible==remains)
+			if remains:
+				assert(c.page==("later" if stage=="later" else "hold"))
+				press(KEY_ESCAPE)
+			if stage=="later": complete(1)
+			else: held()
+	if v=="P":
+		visit(c.scout,false)
+		select(2,false)
+		complete(1)
+		assert(not c.dialogue.visible)
+	c.free()

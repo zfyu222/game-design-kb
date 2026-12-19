@@ -1,0 +1,38 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 6,
+  "task_name": "带路",
+  "task_type": "研究",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 10.2,
+      "usage": {
+        "input_tokens": 11880,
+        "output_tokens": 847,
+        "cache_read_tokens": 0,
+        "total_tokens": 12727
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 21.76,
+      "usage": {
+        "input_tokens": 11866,
+        "output_tokens": 2664,
+        "cache_read_tokens": 0,
+        "total_tokens": 14530
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "【测试方案（10分钟）】\n别让学徒原样重跑，否则分不清是“真学会”还是“背位置”。按三步测：\n1. 改题（3分钟）：打乱原10对门的出场顺序和左右位置，再加2~3对符合原表规律的新数字。断掉师父提示，关掉点错重来，只记首次点击。\n2. 实测（5分钟）：学徒单独通关，记录每关耗时和首次对错。\n3. 追问（2分钟）：测完立刻问一句“你按什么规律选门”。\n\n【判断标准】\n- 真学会：乱序换位题和新数字题首次正确率都≥80%，且能讲出对应逻辑。\n- 假学会：一换位就错、新数字靠蒙（正确率近50%），或说不出规律——说明之前只是听指挥或背答案，判定为未学会。",
+  "draft_chars": 264,
+  "draft_sha256": "c160605f8998ffd60c11e35aa0afa187a2052e7e61b85a8e51b4c7cca880978c",
+  "total_seconds": 31.96
+}

@@ -1,0 +1,55 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 2,
+  "task_name": "借船",
+  "task_type": "评审",
+  "method": "kb_forced",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 11.31,
+      "usage": {
+        "input_tokens": 12387,
+        "output_tokens": 421,
+        "cache_read_tokens": 0,
+        "total_tokens": 12808
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 11.44,
+      "usage": {
+        "input_tokens": 12512,
+        "output_tokens": 480,
+        "cache_read_tokens": 0,
+        "total_tokens": 12992
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 24.87,
+      "usage": {
+        "input_tokens": 13328,
+        "output_tokens": 3128,
+        "cache_read_tokens": 0,
+        "total_tokens": 16456
+      },
+      "errors": []
+    }
+  ],
+  "core_sha256": "1a775548858cfab82dceb90dc6bc023d1690ecafd08b2ae99ec46ced305e6ac8",
+  "query": "CRPG 跨日任务 状态机分支覆盖缺失 单一布尔变量误判 未触发与中途弃船兜底 NPC认知闭环 交接校验清单",
+  "summary": "人物与关系 · 队友答应帮一次，还是每次都帮　common/topics/relationships/case.md\n核心结论：在 CRPG 或合作演出中，如果不同队友同时存在“长期承诺”和“一次性临时承诺”，只记一个笼统的状态变量（例如“队友是否愿意帮忙”）必然会互相覆盖，或者让测试员在一次顺畅体验里漏掉隐藏的逻辑 Bug。 先用一个常见的队友管理冲突来理解： - 杜姐…\n课程依据 research/relationships/gesture.md\n任务换序 · 排演两件事的先后 · 只改变他看不见的事　common/topics/order/patterns.md\n警惕“碰巧总是一起发生”的偷懒耦合：如果原稿里“去对岸报名”和“艇主收到通知”总是捆绑瞬间同步，写起来似乎不会出错，但在评审时务必单独推演一版“假设名单送晚了半小时”，看程序逻辑会不会瞬间穿帮。至于那些本来就带有随机性格或各自小算盘的角色，固定好外部环境，…\n课程依据 research/order/README.md\n任务换序 · 先开红门，为什么就过不去了 · 进阶坑：加入一个旁观角色，最容易写错的“知情判断”　common/topics/order/case.md\n如果程序在放飞结算时偷懒，写成 if 两窗都开了 and 风铃响过: 就让小猫抬头，那么路线二里小猫就会隔着关着的窗凭空听见风铃——这就是网状叙事里经典的“漏记事件发生时的前置状态”。 还有一个更隐蔽的“巧合替代”陷阱： 在改法 1 里，细心的程序可能会发…\n课程依据 research/order/README.md\n经验 [有争议] 两个记录都用来记锁，谁来记口信　research/wiki/cases/message.md\n经验 [已核对] 药送到了，郎中还记得你改过口吗　research/wiki/cases/receipt.md",
+  "choice": "5",
+  "read": "research/wiki/cases/receipt.md",
+  "read_chars": 845,
+  "read_sha256": "44a9cd6ff8780cb20e862969e81000a1a7d50aa12aa2add12caff4b5a07e8e4e",
+  "draft": "### 「借夜船」任务评审与修改方案\n\n**一、核心结构缺口**\n1. **单变量代判**：仅凭 `gave_herb_to_ally` 决定次日全部分支，把“是否借船、是否还船、药给谁”硬捆在一起，导致只问价者白拿航线、弃船者也能受谢。\n2. **隔空知情**：玩家私下转送草药时船娘不在场，次日未经核实或捎信就直接骂失信，叙事穿帮。\n3. **状态遗漏与无锁**：漏掉“只问价未接活”和“半途弃船”，且缺少结案锁，重复对话易回滚态度。\n\n**二、最小落地修改**\n1. **拆出三组独立状态**：\n   - 船：`未借` / `已借未还` / `已归还`；\n   - 药：`未拿` / `在包里` / `已交郎中` / `已给同伴`；\n   - 船娘知情凭证：次日不直接读 `gave_herb_to_ally`，改由“郎中收条、对岸回信、当面坦白或交不出药”触发知情。\n2. **收口次日清晨四分支**：\n   - `未借`：日常卖票，不走任务结算。\n   - `已借未还`（丢船河滩）：无论药去哪，先追责找船/赔船，解决前不开放新航线。\n   - `已归还` + 确认药到（凭收条或回信）：道谢并开新航线。\n   - `已归还` + 确认未送达（无条/坦白/回信得知违约）：骂失信赶人；若药仍在包里，给一次坦白或补送机会。\n   - 任一结果落地后即锁死“已结案”，再对话只播余波台词。\n\n**三、交接校验清单（编剧/程序必测）**\n1. **只问价不借船**：次日仅正常搭话，不开航线也不骂人。\n2. **半途弃船**：丢船在河滩时，次日必先追责船只，禁止直接开航线。\n3. **知情隔离**：私吞药后若无对岸回信且未坦白，船娘只能追问“收条/药呢”，不得直接点破给了同伴。\n4. **重复对话**：开航或翻脸后再次对话，状态与奖励均不回滚、不重发。",
+  "draft_chars": 698,
+  "draft_sha256": "de63ee2e2205ff2d465bc4445e2a11dfac484867aab3e102229031f61eaf169c",
+  "total_seconds": 47.62
+}

@@ -1,0 +1,1 @@
+common/threads.md 影响了先贴告示后的选择。小满见辫影闩门，玩家仍可开门放人。common/topics/order/patterns.md 影响了断辫的处理。小满看不见辫影时，只有玩家亮出断辫并指向屏风，他才闩门。

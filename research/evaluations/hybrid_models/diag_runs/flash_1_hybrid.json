@@ -1,0 +1,55 @@
+{
+  "diagnostic": "forced_query",
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 1,
+  "task_name": "夜渡",
+  "task_type": "设计",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 15.38,
+      "usage": {
+        "input_tokens": 6379,
+        "output_tokens": 307,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 5.48,
+      "usage": {
+        "input_tokens": 6756,
+        "output_tokens": 258,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 16.18,
+      "usage": {
+        "input_tokens": 7107,
+        "output_tokens": 1419,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    }
+  ],
+  "query": "栅栏可钻人、马车需两格宽、三乘三掉头、渡船仅白天、急件当夜入库，接单前导航检查以到仓门为准。",
+  "summary": "玩家能过的桥，镖车也过得去吗 · 镖车为什么停在桥边　common/topics/revisit/actor_affordance.md\n两边由独木桥和渡口相连。侠客占一格，镖车要两格宽。船夫只在白天接车。地图从玩家起点到城门连通，夜里押镖仍会停在桥头。 先判是哪一类委托。若承诺今晚必到，生成时至少保留一条今晚能过车的路，连拐弯和终点停车也要能完成。若委托本来让人挑启程时间，事前能查开船时刻…\n课程依据 research/revisit/generation.md#敌人有路可走以后\n关卡空间 · 带着电池回来 · 给自己一道题　common/topics/space/case.md\n3. 只能改一处，提前看见桥况、给车多两格电、把仓库屋顶涂得更亮，哪一种能让玩家保住送货机会？\n课程依据 research/space/README.md\n一座城先有河，还是先有桥 · 两种合理的造城顺序　common/topics/choices/generation_model.md\n- 让玩家当城主。河道先生成，造桥的钱从粮仓拨。两馆都救不了火可以是一段有用的经历，前提是玩家有机会预防，事后也能看出桥该建在哪儿。 - 让玩家当接单的镖师。出发前不许修桥，承诺每单都能完成。先留一条五刻内可走的路，再排街巷。若生成后才决定哪里失火，就只从…\n课程依据 research/choices/generation_model.md",
+  "choice": "1",
+  "read": "topics/revisit/actor_affordance.md",
+  "read_chars": 667,
+  "read_sha256": "e93400e9fc8461c83a733acedf301ce2f9eec68925490a64458b0c8fa27d0728",
+  "draft": "接单前做两道检查：\n\n1. **定时限**：承诺今晚必到的单，生成时先按镖车规则寻路：只能走2格宽通道，每个转弯和掉头处有3×3空地，终点能停进仓库，夜间渡船不算路。跑不通就改派或不发此单。可自选出发时间的单，把船期和“能等到天亮”明示给玩家。\n2. **双角色复核**：主角和镖车各跑一次寻路，两者都到仓门才放单。\n\n地图例子：玩家起点经1格宽栅栏缝直通仓门，旧检查判“可达”；但镖车要2格宽，钻不过栅栏，唯一车行桥是独木桥，夜里渡船又停航，车必卡在桥头。生成后用镖车规则重跑即可拦下。",
+  "draft_chars": 237,
+  "draft_sha256": "356ff98220d58334fe95a7ebe5f731b750f38c2dcd4efa865a9daaea1588d157",
+  "total_seconds": 37.04
+}

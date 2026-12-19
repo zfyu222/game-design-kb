@@ -1,0 +1,128 @@
+<!doctype html><html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>风筝 · 两份提案试玩</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f0e6;color:#163d42;font:16px/1.65 "Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1000px;margin:auto;padding:22px 4vw}header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{margin-bottom:16px}
+h1{font:700 30px SimSun,serif;letter-spacing:.08em;margin:0}small{color:#456469;font-size:13px}
+button,a{background:#fcfaf4;border:1px solid #90a7a4;border-radius:30px;padding:6px 16px;color:#19484c;font:inherit;cursor:pointer;text-decoration:none}
+button[aria-pressed=true]{background:#134b50;color:#fff}button:hover,a:hover,button:focus-visible{outline:2px solid #be6737;outline-offset:2px}
+canvas{display:block;width:100%;border-radius:18px;background:#b6d6dc;touch-action:manipulation}
+footer{margin-top:13px}details{margin-top:15px;border-top:1px solid #bac7be;padding-top:12px}summary{cursor:pointer}
+@media(max-width:550px){main{padding:18px 10px}nav{gap:5px}button,a{font-size:14px;padding:6px 11px}}
+</style>
+<main><header><div><small>CGAME　/　纸上提案试玩</small><h1>山坡上的风筝</h1></div>
+<nav><button id="braid">编线</button><button id="beat">排节拍</button><button id="reset">重来</button></nav></header>
+<canvas width="1680" height="1280" aria-label="依次点任意颜色的风筝"></canvas>
+<footer><span>直接点风筝。试着连点同一只，再换一只。</span><a href="read.html">匿名读稿</a></footer>
+<details><summary>试过以后再看玩法</summary>
+<p><b>编线</b>　点红，再点红，交叉会解开。重来，点红再点黄，位置复原，线却拧成了麻花。它能记住最近十二次交叉。</p>
+<p><b>排节拍</b>　点红后看白光。它进入下一截时点黄，再下一截点蓝。停手，看它们轮流跳。点到已经染色的一截就能擦掉它。</p>
+<small>两份原稿各取一版，选在盲评之前。操作区外的说明和重来按钮只用于比较。配色、运动幅度和点选范围为试作决定。</small></details></main>
+<script src="kites.js"></script>
+<script>
+const cv=document.querySelector('canvas'),c=cv.getContext('2d'),by=id=>document.getElementById(id);
+const colors=['#cb3c30','#ce790d','#225497'],light=['#f47853','#ffc33b','#4f97dc'],sky='#e5f3e9';
+let mode,game,targets=[],lastHover=-1;
+function change(v){
+ mode=v;game=v==='braid'?new Braid():new Beat();
+ for(const name of ['braid','beat'])by(name).setAttribute('aria-pressed',String(mode===name));
+ draw(performance.now());
+}
+function line(x,y,a,b,color,width){
+ c.beginPath();c.moveTo(x,y);c.lineTo(a,b);c.strokeStyle=color;c.lineWidth=width;c.stroke();
+}
+function dot(x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()}
+function poly(points,col){
+ c.fillStyle=col;c.beginPath();for(const p of points)c.lineTo(...p);c.closePath();c.fill()
+}
+function landscape(){
+ const g=c.createLinearGradient(0,0,0,640);g.addColorStop(0,'#91c6d4');g.addColorStop(.61,'#def0e5');g.addColorStop(1,'#ffe6b6');
+ c.fillStyle=g;c.fillRect(0,0,840,640);
+ dot(699,89,55,'#fff2c2');
+ for(const [x,y,s] of [[75,96,.9],[492,63,.62],[795,196,.74],[218,344,.56]]){
+  c.save();c.translate(x,y);c.scale(s,s);c.fillStyle='#ffffff65';c.beginPath();c.moveTo(-115,0);c.bezierCurveTo(-68,-3,-56,-25,-26,-18);c.bezierCurveTo(12,-65,40,-12,58,-13);c.quadraticCurveTo(87,-11,120,0);c.fill();c.restore()
+ }
+ for(const [h,k,f,col] of [[493,20,.011,'#95b8a7'],[530,34,.008,'#6a9b85'],[573,38,.006,'#3e7d6e'],[608,21,.012,'#225d57']]){
+  c.fillStyle=col;c.beginPath();c.moveTo(0,640);
+  for(let i=0;i<=840;i+=4)c.lineTo(i,h+Math.sin(i*f+h)*k+Math.cos(i*.023)*4);
+  c.lineTo(840,640);c.fill()
+ }
+}
+function kite(t){
+ const {x,y,id,angle,turn}=t;
+ c.save();c.translate(x,y);c.rotate(angle);c.scale(1,turn);
+ const a=[0,-61],b=[62,-6],d=[-62,-6],e=[0,73],o=[0,-6];
+ poly([a,b,e,d],'#fff7d8');poly([a,b,o],light[id]);poly([a,o,d],colors[id]);poly([d,o,e],light[id]);poly([b,e,o],colors[id]);
+ poly([[-49,-11],[0,9],[49,-11],[0,23]],'#fff2cc');
+ poly([[-9,-24],[0,-34],[9,-24],[0,-14]],'#fff4d5');
+ const edge=id===lastHover?'white':'#213f4855';
+ for(const [u,v] of [[a,b],[b,e],[e,d],[d,a]])line(...u,...v,edge,id===lastHover?4:2);
+ for(const dir of [-1,1]){
+  c.save();c.translate(dir*58,-6);c.rotate(dir*-.12);
+  poly([[0,0],[-4,27],[-12,43],[-2,40],[5,54],[6,25]],colors[id]);c.restore()
+ }
+ c.restore()
+}
+const slot=i=>174+246*i, braidX=i=>420+(i-1)*68;
+function braided(now){
+ const active=game.start!==null;
+ const u=active?(now-game.start)/500:0,t=u*u*(3-2*u),w=Math.sin(Math.PI*t);
+ const a=game.order.slice(),m=game.move;
+ const moving=active?m.id:-1;
+ const ids=[0,1,2].sort((i,j)=>(i===moving)-(j===moving));
+ const h=24,offset=active?h*t*(m.undo?-1:1):0;
+ let y=333+offset;
+ targets=ids.map(id=>{
+  const i=a.indexOf(id),k=id===moving?m.j:active&&id===m.other?m.i:i;
+  const dx=(k-i)*t;
+  return {id,x:slot(i+dx),y:178+(i===k?0:id===moving?-80:80)*w,angle:(i===1?game.side:1-i)*.16+dx*.12,turn:1}
+ });
+ const rows=game.rows.slice();
+ if(active&&m.undo){
+  [a[m.i],a[m.j]]=[a[m.j],a[m.i]];rows.shift();y+=h;
+ }
+ const rope=(id,x,y,a,b)=>{line(x,y,a,b,sky,11);line(x,y,a,b,colors[id],6)};
+ // 相同的上层绳连续换回时，最近的一格被收走。
+ for(const k of targets)rope(k.id,k.x,k.y,braidX(a.indexOf(k.id)),y);
+ for(const row of rows){
+  const b=a.slice(),l=a.indexOf(row.id),r=a.indexOf(row.other);
+  b[l]=row.other;b[r]=row.id;
+  for(const id of [...a.filter(v=>v!==row.id),row.id])rope(id,braidX(a.indexOf(id)),y,braidX(b.indexOf(id)),y+h);
+  a.splice(0,3,...b);y+=h;
+ }
+ for(const [i,id] of a.entries())rope(id,braidX(i),y,braidX(i),670);
+}
+function rhythm(now){
+ targets=[0,1,2].map(id=>{
+  const x=slot(id),jump=game.height(id,now),y=193-77*Math.min(1.32,jump);
+  const top=y+13,len=(615-top)/4,mask=game.bits[id];
+  for(let j=0;j<4;j++){
+   const low=615-j*len;
+   line(x,low-6,x,low-len+6,'#fbf6df',12);
+   line(x,low-6,x,low-len+6,mask&(1<<j)?colors[id]:'#738e92',7)
+  }
+  if(game.start!==null){
+   const cy=615-len*((now-game.start)%2000)/500;
+   dot(x,cy,16,'#ffffff66');dot(x,cy,10,'#fff')
+  }
+  const a=game.anim[id],progress=a?Math.min(1,(now-a.time)/500):0;
+  const angle=a?.jump>0?Math.PI*2*progress*progress*(3-2*progress):.6*jump;
+  return {id,x,y,angle,turn:1-.12*Math.max(0,jump)};
+ })
+}
+function draw(now){
+ c.setTransform(2,0,0,2,0,0);c.lineCap='round';landscape();
+ game.update(now);if(mode==='braid')braided(now);else rhythm(now);
+ targets.forEach(kite)
+}
+function hit(e){
+ const r=cv.getBoundingClientRect(),x=840*(e.clientX-r.left)/r.width,y=640*(e.clientY-r.top)/r.height;
+ return [...targets].reverse().find(t=>Math.hypot(t.x-x,t.y-y)<79)?.id??-1
+}
+cv.onpointermove=e=>{lastHover=hit(e);cv.style.cursor=lastHover<0?'default':'pointer';draw(performance.now())};
+cv.onpointerleave=()=>{lastHover=-1;draw(performance.now())};
+cv.onclick=e=>{const id=hit(e);if(id>=0){game.press(id,performance.now());draw(performance.now())}};
+for(const id of ['braid','beat'])by(id).onclick=()=>change(id);
+by('reset').onclick=()=>change(mode);change('braid');
+function frame(){const now=performance.now();if(game.start!==null||game.anim?.some(a=>a&&now-a.time<550))draw(now);requestAnimationFrame(frame)}requestAnimationFrame(frame)
+</script></html>

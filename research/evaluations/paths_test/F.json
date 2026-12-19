@@ -1,0 +1,47 @@
+{
+  "code": 0,
+  "seconds": 65.9,
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "reverse": false,
+  "condition": "o",
+  "tools": [
+    {
+      "tool": "read_file",
+      "ok": true,
+      "path": "knowledge_base/design/common/core.md",
+      "sha256": "1a775548858cfab82dceb90dc6bc023d1690ecafd08b2ae99ec46ced305e6ac8",
+      "example": false
+    },
+    {
+      "tool": "read_file",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/consequences.md",
+      "sha256": "b1e82bcc996db7d88e4a1b4c0d650633816f4d37fbea5e8c7764c2d22c0cbfb9",
+      "example": false
+    },
+    {
+      "tool": "read_file",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/agency.md",
+      "sha256": "e9af2789bd34088773a3371dc192b5583b25ec7bacdcb10c07ac106e04df9703",
+      "example": false
+    },
+    {
+      "tool": "read_file",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/order/patterns.md",
+      "sha256": "7ff3b6d27ced5ba7cf930ecd52e73452356661894989c7ff194c7d2eecd04ee8",
+      "StartLine": 1,
+      "EndLine": 120,
+      "example": false
+    }
+  ],
+  "prompt": "f772da47bb3dd9c4f050b0f0ed7aa05c2b3c2f4b49edc461e103b714179d494e",
+  "lengths": {
+    "镖局": 346,
+    "修琴": 356,
+    "渡船": 350
+  },
+  "response": "d0bf9751188d01d597af6aa44bc0848092514f1be85ba874b2b96f0935c90e1f"
+}

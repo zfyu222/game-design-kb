@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>武馆开门以后 · 六道策划练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f1e9;color:#21352e;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(94%,920px);margin:4vh auto}header,.row{display:flex;gap:.7em;align-items:center;flex-wrap:wrap}header{justify-content:space-between}
+h1,h2{font-family:serif;line-height:1.35;margin:0}h1{font-size:2.1em}h2{font-size:1.55em}p{margin:.6em 0}
+small,footer{font-size:.9rem;color:#535e56}nav{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:18px 0}a{color:#166456}
+nav a,select,button,input{font:inherit;background:#fffefa;border:1px solid #b7bcaf;border-radius:8px;color:#193e33;padding:8px;min-height:44px;max-width:100%}
+nav a{text-decoration:none;text-align:center}nav a[aria-current]{background:#1d5044;color:white;border-color:#1d5044}
+button,select{cursor:pointer}input{width:5em}button:hover,nav a:hover{box-shadow:0 0 0 2px #638578}:focus-visible{outline:3px solid #b8572b;outline-offset:2px}
+article{padding:clamp(15px,4vw,34px);background:#fffefa;border-radius:12px;border:1px solid #d5d4c7}
+.row{padding:10px 0}.row label{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+table{width:100%;font-variant-numeric:tabular-nums;border-collapse:collapse;margin:.8em 0}th,td{padding:9px 6px;text-align:center;border-bottom:1px solid #e4dfd3}th{background:#f3f1e8}th:first-child,td:first-child{text-align:left}
+output{display:block;font-weight:bold;margin:1em 0;border-left:4px solid #2c7060;background:#e7f1e9;padding:14px}
+details{margin:.7em 0}summary{color:#92421c;cursor:pointer;font-weight:bold}
+footer{margin-top:1em}b{color:#973c18}.bands{display:grid;gap:6px;margin:1em 0}.bands div{padding:.3em .5em;background:linear-gradient(to right,#f4d4ac var(--w),#f7f3e9 var(--w));border-radius:5px}
+[hidden]{display:none!important}@media(max-width:650px){nav{grid-template-columns:repeat(3,1fr)}h1{font-size:1.65em}h2{font-size:1.25em}table{font-size:.9em}td,th{padding:7px 3px}.row{gap:.5em}#visit .row label{width:100%;flex-direction:column;align-items:stretch}main{margin:1em auto}select{font-size:1em}}
+</style>
+<main><header><h1>武馆开门以后</h1><small>公共策划课　／　六道自拟练习</small></header>
+<nav aria-label="练习"><a id="v" href="#visit">回访</a><a id="c" href="#cards">抽签</a><a id="n" href="#numbers">学费</a><a id="t" href="#turns">冷却</a><a id="w" href="#waves">增援</a><a id="m" href="#market">夜市</a></nav>
+<article>
+<section id="visit">
+<h2>回来两人，几人练了拳？</h2>
+<p>同一时区，周一首次进馆。周四看记录，三人的观察期都已结束。猜猜换一种算法，谁会从名单里消失。</p>
+<div class="row"><label>什么时候算回来<select id="windowType"><option value="day">周二全天</option><option value="hours">满 24 到未满 48 小时</option></select></label>
+<label>算哪种行为<select id="eventType"><option value="open">再次打开</option><option value="play">再次打开并主动开局</option></select></label></div>
+<div id="visits"></div><output id="vr"></output>
+<details><summary>如果我想知道玩家喜欢哪一招呢？</summary>查回访后主动选择的招式、尝试的对手和作决定时的理由。仅领一次奖励和坚持练一招，在打开次数上可以完全相同。</details>
+</section>
+<section id="cards" hidden>
+<h2>四支签，一支能进内院</h2>
+<p>猜一猜，连续抽四次，哪种规则能保证进内院？第一次抽中就停。除保底那一次，每支在筒里的签都一样容易抽到。</p>
+<div class="row"><label>规则<select id="pool"><option value="put">放回独立重抽</option><option value="take">抽走不放回</option><option value="pity">放回，第四次必给</option></select></label></div>
+<div id="chances"></div><output id="cr"></output>
+<details><summary>为什么只看第一抽不够？</summary>三种规则第一抽都是四分之一。抽走空签会改变下一次的条件机会。第四次必给则把前三次都没中的人一起送进内院。表内显示值经过四舍五入。</details>
+</section>
+<section id="numbers" hidden>
+<h2>升到四段，最后一段最慢吗？</h2>
+<p>累计学费等于段位乘以前一段位，再乘系数。每场付清后多的钱可以留到下一段。从一段开始，起步没钱。每场结束时结算一次，至多升一段。</p>
+<div class="row"><label>系数<input type="number" min="1" max="50" step="1" value="5" id="coeff"></label><label>每场挣的钱<select id="earn"><option value="flat">固定 5</option><option value="rise">依次 5、10、30</option><option value="odd">固定 7</option></select></label></div>
+<div id="fees"></div><output id="nr"></output>
+<details><summary>如何检查有没有多收一遍？</summary>到了四段，所有收入减去余钱，应该刚好等于四段的累计学费。若更关心耗时，还要补上每场需要几分钟。</details>
+</section>
+<section id="turns" hidden>
+<h2>第三回合，能挡师兄的重拳吗？</h2>
+<p>从你选定的回合开始，格挡一好就用。师兄在第三回合出重拳。换一条约定，观察第一次分歧。</p>
+<div class="row"><label>两回合<select id="cool"><option value="skip">用完跳过两个完整回合</option><option value="gap">两次出手回合号至少差 2</option></select></label>
+<label>首次格挡<select id="hold"><option value="now">立刻出手</option><option value="wait">一直留到第三回合</option></select></label></div>
+<div id="moves"></div><output id="tr"></output>
+<details><summary>为什么还要改第一次格挡的时机？</summary>只测一好就用，只能验证这一种打法。少出一次招有时刚好能留到最需要的时刻。</details>
+</section>
+<section id="waves" hidden>
+<h2>三拨人来踢馆，会不会越积越多？</h2>
+<p>每拨五人。第一拨在第 0 秒到。每 10 秒结算一次击退，随后检查是否来人。先比较第 20 秒，再看第三拨实际到达时刻。</p>
+<div class="row"><label>每次能击退<select id="power"><option>4</option><option>6</option><option>2</option></select>人</label>
+<label>增援<select id="spawn"><option value="time">每 10 秒</option><option value="clear">结算后清场才来</option></select></label></div>
+<div id="band" class="bands"></div><output id="wr"></output>
+<details><summary>把节奏改成清场触发，会失去什么？</summary>本次只比较积压，忽略受伤、恢复与停手。改成清场后，前一拨剩下的人不会叠上来，但故意留一人等冷却可能划算。</details>
+</section>
+<section id="market" hidden>
+<h2>夜市送药，随机出来的委托都能做吗？</h2>
+<p>北桥只在白天开。南巷只能步行。接单后不能等，也不能换运输方式。想让每一单都有路，同时保留一半夜市。</p>
+<div class="row"><label>生成方式<select id="policy"><option value="raw">昼夜、运输各自等概率</option><option value="retry">整单不通就全部重抽</option><option value="fixed">先定昼夜，只重选运输</option></select></label></div>
+<div id="routes"></div><output id="mr"></output>
+<details><summary>如果夜里也得有推车订单呢？</summary>现有道路和时限下办不到。可以把北桥改成夜间凭证过桥，让玩家接单前就能判断自己有没有证。再测无证、没看见告示和可以补证的情形。</details>
+</section>
+<div class="row"><button id="reset">恢复本题初始值</button><a id="read" href="return_window.md">读对应课程</a></div>
+</article>
+<footer>数据均为虚构，练习只按给定规则推算。无存档，无网络请求。　<a href="README.md">返回课程目录</a></footer>
+</main>
+<script id="rules">
+const visits=[['甲',1438,1443,false],['乙',720,2160,true],['丙',1380,2910,true]];
+function counted(start,back,played,win,kind){
+ const t=win==='day'?back:back-start;
+ return t>=1440 && t<2880 && (kind==='open'||played);
+}
+function chance(mode){
+ let left=1;
+ return [1,2,3,4].map(k=>{
+   const p=mode==='take'?1/(5-k):mode==='pity'&&k===4?1:.25;
+   const added=left*p;left-=added;return [k,added,1-left,left]
+ })
+}
+function fees(k,mode){
+ let prev=0,balance=0;
+ return [2,3,4].map(level=>{
+   const total=k*level*(level-1),cost=total-prev,rate=mode==='rise'?[5,10,30][level-2]:mode==='odd'?7:5;
+   const games=Math.max(1,Math.ceil((cost-balance)/rate));
+   balance+=games*rate-cost;prev=total;
+   return [level,total,cost,rate,games,balance]
+ })
+}
+function turns(skip,hold){
+ let next=hold?3:1;
+ return Array.from({length:7},(_,i)=>{
+   if(i+1<next)return false;
+   next=i+1+(skip?3:2);return true
+ })
+}
+function waves(cap,clear){
+ if(!(cap>0))throw Error('需要正数');
+ let size=0,arrived=0,rows=[];
+ for(let t=0;arrived<3;t+=10){
+   const left=Math.max(0,size-cap),add=!clear||left===0;
+   size=left+(add?5:0);if(add)arrived++;
+   rows.push([t,left,add?5:0,size])
+ }
+ return rows
+}
+function market(mode){
+ const rows=[];
+ for(const night of [false,true])for(const cart of [false,true]){
+   const routes=[...(!night?['北桥']:[]),...(!cart?['南巷']:[])];
+   const p=mode==='raw' ? 0.25 : !routes.length ? 0 : mode==='retry' ? 1/3 : night ? 0.5 : 0.25;
+   rows.push([night,cart,routes,p])
+ }
+ return rows
+}
+</script>
+<script>
+const $=id=>document.getElementById(id),value=id=>$(id).value,write=(id,v)=>$(id).textContent=v;
+const pct=p=>Number((100*p).toFixed(2))+'%';
+function table(id,heads,rows){
+ const block=document.createElement('table');
+ for(const [i,row] of [heads,...rows].entries()){
+   const tr=block.insertRow();
+   row.forEach(val=>{const cell=document.createElement(i?'td':'th');cell.textContent=val;tr.append(cell)})
+ }
+ $(id).replaceChildren(block)
+}
+function stamp(m){
+ return ['周一','周二','周三'][Math.floor(m/1440)]+' '+String(Math.floor(m%1440/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')
+}
+function update(){
+ const names=[];
+ table('visits',['人','第一次进馆','再次进馆','行动','计入'],visits.map(([id,s,b,p])=>{
+ const ok=counted(s,b,p,value('windowType'),value('eventType'));if(ok)names.push(id);
+ return [id,stamp(s),stamp(b),p?'开局':'领奖',ok?'是':'否']
+ }));
+ write('vr','计入 '+names.join('、')+'，共 '+names.length+' / 3 人。');
+ const odds=chance(value('pool'));
+ table('chances',['第几抽','恰好首次中','累计抽中','仍未中'],odds.map(([i,...p])=>[i,...p.map(pct)]));
+ write('cr','抽四次后，仍有 '+pct(odds[3][3])+' 的人没进内院。');
+ const k=Number(value('coeff'));
+ if(Number.isInteger(k)&&k>=1&&k<=50){
+ const stats=fees(k,value('earn'));
+ table('fees',['升到','累计','再交','每场','场次','余钱'],stats);
+ write('nr','从一段到四段合计 '+stats.reduce((s,r)=>s+r[4],0)+' 场，最后一段 '+stats[2][4]+' 场。')
+ }else{$('fees').replaceChildren();write('nr','系数请填 1 到 50 之间的整数。')}
+ const seq=turns(value('cool')==='skip',value('hold')==='wait');
+ table('moves',['回合',1,2,3,4,5,6,7],[['格挡',...seq.map(x=>x?'出':'等')]]);
+ write('tr','第三回合'+(seq[2]?'挡住了。':'没有格挡。')+'七回合共出手 '+seq.filter(Boolean).length+' 次。');
+ const wave=waves(Number(value('power')),value('spawn')==='clear');
+ $('band').replaceChildren(...wave.map(([t,left,add,total])=>{
+ const bar=document.createElement('div');bar.style.setProperty('--w',total/15*100+'%');
+ bar.textContent=t+' 秒　剩 '+left+' ＋ 来 '+add+' ＝ '+total+' 人';return bar
+ }));
+ write('wr','第 20 秒场上 '+wave[2][3]+' 人。第三拨在第 '+wave.at(-1)[0]+' 秒到。');
+ const plans=market(value('policy'));
+ table('routes',['时段','运送','可走路线','出现机会'],plans.map(([night,cart,paths,p])=>[night?'夜间':'白天',cart?'推车':'步行',paths.join('、')||'无路',pct(p)]));
+ write('mr','无路的订单占 '+pct(plans[3][3])+'，夜市占 '+pct(plans[2][3]+plans[3][3])+'。')
+}
+const topics={visit:'return_window',cards:'first_passage',numbers:'balance_chart',turns:'turn_simulation',waves:'enemy_waves',market:'generator_audit'};
+function page(){
+ const hash=location.hash.slice(1),id=Object.hasOwn(topics,hash)?hash:'visit';
+ document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id);
+ document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $('read').href=topics[id]+'.md';scrollTo(0,0)
+}
+$('reset').onclick=()=>{
+ const section=document.querySelector('section:not([hidden])');
+ section.querySelectorAll('select').forEach(s=>s.selectedIndex=0);
+ section.querySelectorAll('input').forEach(s=>s.value=s.defaultValue);
+ section.querySelector('details').open=false;update()
+};
+document.addEventListener('input',update);window.onhashchange=page;update();page()
+</script>
+</html>

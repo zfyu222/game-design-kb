@@ -1,0 +1,26 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 6,
+  "task_name": "带路",
+  "task_type": "研究",
+  "method": "closed",
+  "steps": [
+    {
+      "step": "draft",
+      "seconds": 38.15,
+      "usage": {
+        "input_tokens": 6347,
+        "output_tokens": 2373,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    }
+  ],
+  "draft": "保留原房间，但门位、对应表和线索顺序都重洗，旧答案作废；测试时让学徒能看对应表，师父在门外不发声、不提示。学徒单独连续开3次门，记录是否自己查表、指对门、一次开对。3次全对且全程无求助，才算学会认门；若只会复现旧门序、靠猜，或错1次及以上，只能算记住答案或听指令。若表仍只给师父看，学徒独测无解，结果不能采信。",
+  "draft_chars": 155,
+  "draft_sha256": "febf2e1b2d8757025d111e21e4b1bea83d8769a172726d35d169ea8fc1d8f194",
+  "total_seconds": 38.15
+}

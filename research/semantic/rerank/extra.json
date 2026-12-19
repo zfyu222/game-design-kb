@@ -1,0 +1,3746 @@
+{
+ "A01": {
+  "coverage": [
+   "topics/order/model.md",
+   "topics/production/model.md",
+   "topics/coop/model.md",
+   "topics/practice/rules_meaning.md",
+   "topics/order/patterns.md",
+   "threads.md",
+   "topics/resources/patterns.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/strategy/case.md",
+   "topics/relationships/model.md",
+   "topics/combat/README.md",
+   "topics/discovery/patterns.md"
+  ],
+  "scores": [
+   -1.00593,
+   -5.76988,
+   -2.12808,
+   -2.6043,
+   -1.5222,
+   -1.60857,
+   -3.41866,
+   -5.46606,
+   -3.91995,
+   -3.03004,
+   -6.07425,
+   -4.40794
+  ],
+  "top": [
+   "topics/order/model.md",
+   "topics/order/patterns.md",
+   "threads.md"
+  ],
+  "keep": [
+   "topics/order/model.md",
+   "topics/order/patterns.md",
+   "threads.md"
+  ],
+  "heads": [
+   "topics/practice/rules_meaning.md",
+   "threads.md",
+   "topics/resources/patterns.md"
+  ],
+  "semantic": [
+   "topics/practice/rules_meaning.md",
+   "topics/order/patterns.md",
+   "threads.md"
+  ],
+  "digest": "510251d33af6d4c3dca426b5cf5757759eb62a7d38934868feb3944a55015aa5",
+  "ms": 674.43
+ },
+ "A02": {
+  "coverage": [
+   "topics/practice/rules_meaning.md",
+   "topics/expertise/case.md",
+   "topics/relationships/model.md",
+   "topics/agency/radio.md",
+   "topics/combat/case.md",
+   "topics/practice/living_city.md",
+   "topics/choices/elegance.md",
+   "topics/experience/case.md",
+   "topics/expertise/model.md",
+   "principles/consequences.md",
+   "topics/practice/scene_timing.md",
+   "topics/revisit/generator_audit.md"
+  ],
+  "scores": [
+   -1.43135,
+   -5.17613,
+   -1.82547,
+   -2.40213,
+   -1.56113,
+   -3.32642,
+   -5.9681,
+   -5.75758,
+   -6.28864,
+   -4.51328,
+   -2.73386,
+   -6.2086
+  ],
+  "top": [
+   "topics/practice/rules_meaning.md",
+   "topics/combat/case.md",
+   "topics/relationships/model.md"
+  ],
+  "keep": [
+   "topics/practice/rules_meaning.md",
+   "topics/combat/case.md",
+   "topics/relationships/model.md"
+  ],
+  "heads": [
+   "topics/combat/case.md",
+   "topics/practice/rules_meaning.md",
+   "topics/relationships/model.md"
+  ],
+  "semantic": [
+   "topics/relationships/model.md",
+   "topics/practice/rules_meaning.md",
+   "topics/agency/radio.md"
+  ],
+  "digest": "2286cc9769e34d22381b92b1c1d6eba4ff3d7bf769c8ffb76441b701301bf910",
+  "ms": 647.49
+ },
+ "A03": {
+  "coverage": [
+   "topics/practice/portfolio.md",
+   "topics/discovery/case.md",
+   "topics/space/README.md",
+   "topics/choices/playable_writing.md",
+   "topics/interface/patterns.md",
+   "topics/practice/scene_timing.md",
+   "topics/resources/case.md",
+   "topics/practice/prototype_sequence.md",
+   "topics/loops/patterns.md",
+   "topics/strategy/README.md",
+   "topics/discovery/patterns.md",
+   "quick.md"
+  ],
+  "scores": [
+   -3.52917,
+   -6.97888,
+   -5.11352,
+   -1.67578,
+   -6.10987,
+   -7.14402,
+   -7.24687,
+   -4.36227,
+   -7.55794,
+   -7.34298,
+   -2.67918,
+   -5.29965
+  ],
+  "top": [
+   "topics/choices/playable_writing.md",
+   "topics/discovery/patterns.md",
+   "topics/practice/portfolio.md"
+  ],
+  "keep": [
+   "topics/practice/portfolio.md",
+   "topics/choices/playable_writing.md",
+   "topics/discovery/patterns.md"
+  ],
+  "heads": [
+   "topics/practice/scene_timing.md",
+   "topics/choices/playable_writing.md",
+   "topics/resources/case.md"
+  ],
+  "semantic": [
+   "topics/choices/playable_writing.md",
+   "topics/interface/patterns.md",
+   "topics/practice/scene_timing.md"
+  ],
+  "digest": "ad2881149cc7c6907d41deac5e55828df0ef68114642a9df2947ac3628261371",
+  "ms": 686.58
+ },
+ "A04": {
+  "coverage": [
+   "topics/expertise/model.md",
+   "topics/resources/patterns.md",
+   "topics/discovery/patterns.md",
+   "thinking.md",
+   "topics/combat/patterns.md",
+   "topics/agency/options.md",
+   "topics/expertise/improvement.md",
+   "topics/choices/generation_model.md",
+   "topics/loops/failure.md",
+   "topics/space/model.md",
+   "topics/production/case.md",
+   "topics/experience/patterns.md"
+  ],
+  "scores": [
+   -2.17568,
+   -3.44809,
+   1.39285,
+   -4.57168,
+   -0.97984,
+   -3.28577,
+   -3.68507,
+   -4.82196,
+   -4.48629,
+   -3.57622,
+   -1.15495,
+   -1.73278
+  ],
+  "top": [
+   "topics/discovery/patterns.md",
+   "topics/combat/patterns.md",
+   "topics/production/case.md"
+  ],
+  "keep": [
+   "topics/expertise/model.md",
+   "topics/discovery/patterns.md",
+   "topics/combat/patterns.md"
+  ],
+  "heads": [
+   "topics/expertise/improvement.md",
+   "topics/choices/generation_model.md",
+   "topics/loops/failure.md"
+  ],
+  "semantic": [
+   "thinking.md",
+   "topics/combat/patterns.md",
+   "topics/agency/options.md"
+  ],
+  "digest": "60902365667d259d84c1556714329a26601ecf448e7cd81752c9d96db9466df4",
+  "ms": 756.26
+ },
+ "A05": {
+  "coverage": [
+   "topics/interface/README.md",
+   "topics/revisit/stakes.md",
+   "topics/discovery/patterns.md",
+   "topics/combat/patterns.md",
+   "topics/practice/pvp_growth.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/revisit/enemy_waves.md",
+   "topics/discovery/case.md",
+   "judgement.md",
+   "topics/loops/patterns.md",
+   "topics/damage/patterns.md",
+   "topics/loops/failure.md"
+  ],
+  "scores": [
+   -3.24722,
+   -2.60975,
+   -2.43317,
+   -1.70481,
+   -2.71889,
+   -0.28653,
+   -3.05643,
+   -3.39324,
+   -2.80022,
+   -0.49866,
+   -0.37227,
+   -1.04177
+  ],
+  "top": [
+   "topics/revisit/procedural_audio.md",
+   "topics/damage/patterns.md",
+   "topics/loops/patterns.md"
+  ],
+  "keep": [
+   "topics/interface/README.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/damage/patterns.md"
+  ],
+  "heads": [
+   "topics/revisit/enemy_waves.md",
+   "topics/discovery/case.md",
+   "judgement.md"
+  ],
+  "semantic": [
+   "topics/combat/patterns.md",
+   "topics/practice/pvp_growth.md",
+   "topics/revisit/procedural_audio.md"
+  ],
+  "digest": "c0f99c4f5c5881d8d49578f5a1509582dd646c6681e5b61851ffcbbb60ae8650",
+  "ms": 676.71
+ },
+ "A06": {
+  "coverage": [
+   "topics/trade/patterns.md",
+   "topics/resources/model.md",
+   "topics/revisit/balance_chart.md",
+   "topics/revisit/stakes.md",
+   "topics/revisit/return_reasons.md",
+   "topics/coop/patterns.md",
+   "topics/trade/case.md",
+   "topics/coop/README.md",
+   "topics/expertise/README.md",
+   "topics/order/patterns.md",
+   "topics/combat/model.md",
+   "topics/practice/rules_meaning.md"
+  ],
+  "scores": [
+   -1.28261,
+   -3.81524,
+   -3.74346,
+   -3.79397,
+   -2.4194,
+   -3.76272,
+   -5.81617,
+   -5.33186,
+   -6.90756,
+   -4.17704,
+   -3.91006,
+   -2.2333
+  ],
+  "top": [
+   "topics/trade/patterns.md",
+   "topics/practice/rules_meaning.md",
+   "topics/revisit/return_reasons.md"
+  ],
+  "keep": [
+   "topics/trade/patterns.md",
+   "topics/practice/rules_meaning.md",
+   "topics/revisit/return_reasons.md"
+  ],
+  "heads": [
+   "topics/trade/case.md",
+   "topics/resources/model.md",
+   "topics/coop/README.md"
+  ],
+  "semantic": [
+   "topics/revisit/stakes.md",
+   "topics/revisit/return_reasons.md",
+   "topics/coop/patterns.md"
+  ],
+  "digest": "80e726a2823d7bdab695d621a5e62b732e689dab7c0d8a70dc5204e9007d5312",
+  "ms": 800.78
+ },
+ "A07": {
+  "coverage": [
+   "topics/playtest/case.md",
+   "topics/practice/iteration_plan.md",
+   "topics/practice/rules_meaning.md",
+   "topics/space/model.md",
+   "topics/coop/patterns.md",
+   "topics/expertise/improvement.md",
+   "topics/revisit/puzzle_solvability.md",
+   "quick.md",
+   "topics/expertise/model.md",
+   "topics/coop/case.md",
+   "topics/playtest/model.md",
+   "topics/production/model.md"
+  ],
+  "scores": [
+   -3.71462,
+   -3.04117,
+   -1.81125,
+   -4.88314,
+   -2.71033,
+   -2.89509,
+   -2.75568,
+   -3.55627,
+   -2.53454,
+   -3.54639,
+   -3.88871,
+   -4.61157
+  ],
+  "top": [
+   "topics/practice/rules_meaning.md",
+   "topics/expertise/model.md",
+   "topics/coop/patterns.md"
+  ],
+  "keep": [
+   "topics/playtest/case.md",
+   "topics/practice/rules_meaning.md",
+   "topics/expertise/model.md"
+  ],
+  "heads": [
+   "topics/coop/patterns.md",
+   "topics/revisit/puzzle_solvability.md",
+   "quick.md"
+  ],
+  "semantic": [
+   "topics/space/model.md",
+   "topics/coop/patterns.md",
+   "topics/expertise/improvement.md"
+  ],
+  "digest": "d899f5324adc863ef64366522645f1fa55fc981a244e62976f616299fc32543e",
+  "ms": 652.11
+ },
+ "A08": {
+  "coverage": [
+   "topics/damage/README.md",
+   "topics/expertise/model.md",
+   "topics/loops/case.md",
+   "topics/revisit/enemy_waves.md",
+   "topics/choices/balance_target.md",
+   "topics/relationships/case.md",
+   "topics/combat/case.md",
+   "topics/expertise/improvement.md",
+   "topics/interface/README.md",
+   "topics/combat/patterns.md",
+   "topics/venue/patterns.md",
+   "topics/strategy/case.md"
+  ],
+  "scores": [
+   -3.37718,
+   -3.43659,
+   -8.96702,
+   -3.01992,
+   -3.7004,
+   -4.06115,
+   -3.97868,
+   -4.61201,
+   -6.92035,
+   -4.55022,
+   -4.65504,
+   -4.65138
+  ],
+  "top": [
+   "topics/revisit/enemy_waves.md",
+   "topics/damage/README.md",
+   "topics/expertise/model.md"
+  ],
+  "keep": [
+   "topics/damage/README.md",
+   "topics/revisit/enemy_waves.md",
+   "topics/expertise/model.md"
+  ],
+  "heads": [
+   "topics/revisit/enemy_waves.md",
+   "topics/combat/case.md",
+   "topics/expertise/improvement.md"
+  ],
+  "semantic": [
+   "topics/revisit/enemy_waves.md",
+   "topics/choices/balance_target.md",
+   "topics/relationships/case.md"
+  ],
+  "digest": "f9e4bf0423a3dfccb5b5b572b07f970cc838975d4f31ba1a5b351703dd5a2522",
+  "ms": 540.76
+ },
+ "A09": {
+  "coverage": [
+   "topics/production/case.md",
+   "topics/revisit/content_tools.md",
+   "topics/prototyping/model.md",
+   "topics/production/model.md",
+   "topics/production/README.md",
+   "topics/revisit/enemy_waves.md",
+   "topics/practice/iteration_plan.md",
+   "topics/choices/authority.md",
+   "topics/revisit/return_window.md",
+   "topics/revisit/return_reasons.md",
+   "topics/relationships/patterns.md",
+   "topics/loops/model.md"
+  ],
+  "scores": [
+   1.84287,
+   -4.68244,
+   -3.04068,
+   2.68138,
+   -2.54881,
+   -2.79541,
+   -2.47153,
+   0.31193,
+   -4.23959,
+   -4.75141,
+   -6.08457,
+   -5.82271
+  ],
+  "top": [
+   "topics/production/model.md",
+   "topics/production/case.md",
+   "topics/choices/authority.md"
+  ],
+  "keep": [
+   "topics/production/case.md",
+   "topics/production/model.md",
+   "topics/choices/authority.md"
+  ],
+  "heads": [
+   "topics/production/README.md",
+   "topics/production/model.md",
+   "topics/revisit/enemy_waves.md"
+  ],
+  "semantic": [
+   "topics/production/model.md",
+   "topics/production/case.md",
+   "topics/production/README.md"
+  ],
+  "digest": "7689d2f402c9a410150d97c39c6c8b1805a0c10590461c671711f7033371707c",
+  "ms": 577.93
+ },
+ "A10": {
+  "coverage": [
+   "topics/discovery/patterns.md",
+   "topics/playtest/case.md",
+   "topics/prototyping/case.md",
+   "topics/playtest/patterns.md",
+   "topics/playtest/model.md",
+   "topics/loops/patterns.md",
+   "principles/expectation.md",
+   "topics/discovery/README.md",
+   "topics/revisit/region_variation.md",
+   "topics/resources/patterns.md",
+   "topics/order/model.md",
+   "topics/production/case.md"
+  ],
+  "scores": [
+   0.72479,
+   -2.21784,
+   -1.2122,
+   1.59014,
+   0.49733,
+   -2.42337,
+   -3.33792,
+   -3.9213,
+   -1.95823,
+   1.09404,
+   -0.4416,
+   -4.31489
+  ],
+  "top": [
+   "topics/playtest/patterns.md",
+   "topics/resources/patterns.md",
+   "topics/discovery/patterns.md"
+  ],
+  "keep": [
+   "topics/discovery/patterns.md",
+   "topics/playtest/patterns.md",
+   "topics/resources/patterns.md"
+  ],
+  "heads": [
+   "topics/playtest/patterns.md",
+   "topics/playtest/model.md",
+   "principles/expectation.md"
+  ],
+  "semantic": [
+   "topics/playtest/patterns.md",
+   "topics/playtest/model.md",
+   "topics/loops/patterns.md"
+  ],
+  "digest": "25cbdbf2aa0ad9659dacb4b99a92923cbb434ee895d0322692068ef83500786b",
+  "ms": 583.48
+ },
+ "A11": {
+  "coverage": [
+   "topics/practice/pvp_growth.md",
+   "topics/resources/patterns.md",
+   "topics/choices/audience_fit.md",
+   "topics/damage/model.md",
+   "topics/damage/patterns.md",
+   "topics/prototyping/model.md",
+   "topics/strategy/model.md",
+   "topics/expertise/patterns.md",
+   "topics/loops/patterns.md",
+   "topics/revisit/generative_art.md",
+   "topics/relationships/patterns.md",
+   "topics/playtest/patterns.md"
+  ],
+  "scores": [
+   -1.94022,
+   -2.97337,
+   -6.54965,
+   -3.09053,
+   -1.70268,
+   -2.7196,
+   -1.55275,
+   -5.55074,
+   -4.44036,
+   -7.33548,
+   -4.87706,
+   -5.80201
+  ],
+  "top": [
+   "topics/strategy/model.md",
+   "topics/damage/patterns.md",
+   "topics/practice/pvp_growth.md"
+  ],
+  "keep": [
+   "topics/practice/pvp_growth.md",
+   "topics/strategy/model.md",
+   "topics/damage/patterns.md"
+  ],
+  "heads": [
+   "topics/damage/patterns.md",
+   "topics/damage/model.md",
+   "topics/strategy/model.md"
+  ],
+  "semantic": [
+   "topics/damage/model.md",
+   "topics/damage/patterns.md",
+   "topics/prototyping/model.md"
+  ],
+  "digest": "0bf66c2952dc7fb2358cf4f77563c7112cbb4b3dbe9ff7be65a05dc009de96a0",
+  "ms": 772.25
+ },
+ "A12": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/production/patterns.md",
+   "topics/prototyping/README.md",
+   "invention.md",
+   "topics/choices/pitch.md",
+   "topics/prototyping/patterns.md",
+   "topics/agency/model.md",
+   "topics/relationships/model.md",
+   "topics/playtest/model.md",
+   "topics/resources/patterns.md",
+   "topics/atmosphere/patterns.md",
+   "topics/revisit/stakes.md"
+  ],
+  "scores": [
+   -0.84195,
+   -1.23574,
+   2.79752,
+   0.6797,
+   -1.41165,
+   -2.15258,
+   -3.07585,
+   -5.49671,
+   -1.64605,
+   -2.36021,
+   -1.99331,
+   -3.41684
+  ],
+  "top": [
+   "topics/prototyping/README.md",
+   "invention.md",
+   "topics/agency/patterns.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/prototyping/README.md",
+   "invention.md"
+  ],
+  "heads": [
+   "topics/prototyping/README.md",
+   "topics/prototyping/patterns.md",
+   "topics/agency/model.md"
+  ],
+  "semantic": [
+   "invention.md",
+   "topics/choices/pitch.md",
+   "topics/agency/patterns.md"
+  ],
+  "digest": "76a9493e7749b43ddae0f50437025f267b6dd5e87fd8bf88bdc493ff552babd4",
+  "ms": 569.3
+ },
+ "A13": {
+  "coverage": [
+   "topics/playtest/model.md",
+   "topics/space/README.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/discovery/patterns.md",
+   "topics/interface/patterns.md",
+   "topics/revisit/first_passage.md",
+   "topics/discovery/case.md",
+   "topics/revisit/return_window.md",
+   "topics/revisit/return_reasons.md",
+   "topics/practice/iteration_plan.md",
+   "topics/choices/autotuning.md",
+   "topics/trade/model.md"
+  ],
+  "scores": [
+   -1.79122,
+   -3.64787,
+   -1.8383,
+   -3.08509,
+   -1.22127,
+   -1.13131,
+   -6.09138,
+   -3.24668,
+   -1.99801,
+   -3.32405,
+   -3.28565,
+   -2.28816
+  ],
+  "top": [
+   "topics/revisit/first_passage.md",
+   "topics/interface/patterns.md",
+   "topics/playtest/model.md"
+  ],
+  "keep": [
+   "topics/playtest/model.md",
+   "topics/revisit/first_passage.md",
+   "topics/interface/patterns.md"
+  ],
+  "heads": [
+   "topics/discovery/case.md",
+   "topics/revisit/return_window.md",
+   "topics/revisit/return_reasons.md"
+  ],
+  "semantic": [
+   "topics/discovery/patterns.md",
+   "topics/interface/patterns.md",
+   "topics/revisit/first_passage.md"
+  ],
+  "digest": "aa4fc6253ef470962737e17a509d518f30513d82a28085c1108035faaf9fe0af",
+  "ms": 589.51
+ },
+ "A14": {
+  "coverage": [
+   "topics/revisit/absolute_reference.md",
+   "topics/damage/case.md",
+   "topics/resources/patterns.md",
+   "topics/trade/README.md",
+   "topics/trade/patterns.md",
+   "topics/revisit/design_sheet.md",
+   "topics/damage/patterns.md",
+   "topics/damage/README.md",
+   "topics/practice/living_city.md",
+   "topics/relationships/case.md",
+   "topics/atmosphere/case.md",
+   "topics/prototyping/patterns.md"
+  ],
+  "scores": [
+   -1.07522,
+   -6.14825,
+   -4.4858,
+   -4.03897,
+   -5.80572,
+   -5.04648,
+   -7.34175,
+   -7.72786,
+   -7.21803,
+   -6.82954,
+   -7.81221,
+   -4.60634
+  ],
+  "top": [
+   "topics/revisit/absolute_reference.md",
+   "topics/trade/README.md",
+   "topics/resources/patterns.md"
+  ],
+  "keep": [
+   "topics/revisit/absolute_reference.md",
+   "topics/trade/README.md",
+   "topics/resources/patterns.md"
+  ],
+  "heads": [
+   "topics/trade/patterns.md",
+   "topics/damage/patterns.md",
+   "topics/damage/README.md"
+  ],
+  "semantic": [
+   "topics/trade/README.md",
+   "topics/trade/patterns.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "digest": "36f0ebcfaee032aa7f01d488907ff90b3b3e240cffa9464989fc0a51fc3f5a77",
+  "ms": 578.08
+ },
+ "A15": {
+  "coverage": [
+   "topics/combat/model.md",
+   "topics/resources/model.md",
+   "topics/revisit/content_tools.md",
+   "topics/revisit/rule_generation.md",
+   "topics/damage/model.md",
+   "topics/expertise/patterns.md",
+   "topics/choices/balance_target.md",
+   "topics/discovery/case.md",
+   "topics/revisit/generator_audit.md",
+   "topics/damage/case.md",
+   "topics/revisit/deck_shuffle.md",
+   "topics/playtest/model.md"
+  ],
+  "scores": [
+   -2.63603,
+   -0.43801,
+   -5.46442,
+   -5.35274,
+   -6.72721,
+   -1.8131,
+   -4.10297,
+   -5.31124,
+   -4.62162,
+   -5.0252,
+   -4.51916,
+   -3.37756
+  ],
+  "top": [
+   "topics/resources/model.md",
+   "topics/expertise/patterns.md",
+   "topics/combat/model.md"
+  ],
+  "keep": [
+   "topics/combat/model.md",
+   "topics/resources/model.md",
+   "topics/expertise/patterns.md"
+  ],
+  "heads": [
+   "topics/revisit/rule_generation.md",
+   "topics/choices/balance_target.md",
+   "topics/discovery/case.md"
+  ],
+  "semantic": [
+   "topics/revisit/rule_generation.md",
+   "topics/damage/model.md",
+   "topics/expertise/patterns.md"
+  ],
+  "digest": "ab9668d33169f5ff830b10c4a7caced432384b5fef7d3753137f24d71d19cb5a",
+  "ms": 614.31
+ },
+ "A16": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/practice/system_boundary.md",
+   "topics/discovery/patterns.md",
+   "topics/revisit/generated_speech.md",
+   "topics/revisit/generative_art.md",
+   "topics/choices/playable_writing.md",
+   "topics/practice/generator_responsibility.md",
+   "threads.md",
+   "topics/choices/authorship.md",
+   "topics/practice/pvp_growth.md",
+   "topics/order/patterns.md",
+   "topics/loops/README.md"
+  ],
+  "scores": [
+   -2.12486,
+   -4.22216,
+   -0.70165,
+   -4.25084,
+   -8.95695,
+   -3.21158,
+   -3.1687,
+   -3.77748,
+   -3.42962,
+   -10.18105,
+   -4.13953,
+   -6.86566
+  ],
+  "top": [
+   "topics/discovery/patterns.md",
+   "topics/agency/patterns.md",
+   "topics/practice/generator_responsibility.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/discovery/patterns.md",
+   "topics/practice/generator_responsibility.md"
+  ],
+  "heads": [
+   "topics/practice/generator_responsibility.md",
+   "topics/revisit/generated_speech.md",
+   "threads.md"
+  ],
+  "semantic": [
+   "topics/revisit/generated_speech.md",
+   "topics/revisit/generative_art.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "digest": "34c4892e9b17210a6b4ceb42f5058b079892b54fbfc9440ab0945bbb14f1a6cb",
+  "ms": 601.71
+ },
+ "A17": {
+  "coverage": [
+   "topics/choices/elegance.md",
+   "topics/prototyping/case.md",
+   "topics/revisit/deck_shuffle.md",
+   "topics/agency/patterns.md",
+   "topics/agency/options.md",
+   "topics/agency/README.md",
+   "topics/discovery/case.md",
+   "topics/practice/scene_timing.md",
+   "topics/revisit/return_reasons.md",
+   "topics/combat/patterns.md",
+   "topics/order/patterns.md",
+   "topics/trade/patterns.md"
+  ],
+  "scores": [
+   -1.27761,
+   -3.64628,
+   -4.02278,
+   -1.2105,
+   -0.82963,
+   -1.22195,
+   -3.58463,
+   -5.46092,
+   -3.58261,
+   0.5384,
+   -3.6563,
+   -5.32997
+  ],
+  "top": [
+   "topics/combat/patterns.md",
+   "topics/agency/options.md",
+   "topics/agency/patterns.md"
+  ],
+  "keep": [
+   "topics/choices/elegance.md",
+   "topics/combat/patterns.md",
+   "topics/agency/options.md"
+  ],
+  "heads": [
+   "topics/discovery/case.md",
+   "topics/practice/scene_timing.md",
+   "topics/revisit/return_reasons.md"
+  ],
+  "semantic": [
+   "topics/agency/patterns.md",
+   "topics/agency/options.md",
+   "topics/agency/README.md"
+  ],
+  "digest": "384994507b5c3987efa5928b8789223fb47a1c25d0239f8c7c380d67435f1ea7",
+  "ms": 566.94
+ },
+ "A18": {
+  "coverage": [
+   "topics/choices/balance_target.md",
+   "topics/revisit/stakes.md",
+   "topics/combat/case.md",
+   "topics/combat/model.md",
+   "topics/revisit/first_passage.md",
+   "topics/strategy/model.md",
+   "topics/expertise/patterns.md",
+   "topics/relationships/case.md",
+   "topics/coop/model.md",
+   "topics/strategy/README.md",
+   "topics/trade/patterns.md",
+   "topics/damage/patterns.md"
+  ],
+  "scores": [
+   2.40789,
+   -1.94365,
+   -1.02585,
+   -3.67336,
+   -2.98699,
+   -2.72363,
+   -2.71502,
+   -2.95398,
+   -2.97256,
+   -3.25285,
+   -3.34988,
+   -3.6689
+  ],
+  "top": [
+   "topics/choices/balance_target.md",
+   "topics/combat/case.md",
+   "topics/revisit/stakes.md"
+  ],
+  "keep": [
+   "topics/choices/balance_target.md",
+   "topics/combat/case.md",
+   "topics/revisit/stakes.md"
+  ],
+  "heads": [
+   "topics/choices/balance_target.md",
+   "topics/combat/model.md",
+   "topics/strategy/model.md"
+  ],
+  "semantic": [
+   "topics/choices/balance_target.md",
+   "topics/combat/model.md",
+   "topics/revisit/first_passage.md"
+  ],
+  "digest": "1e518e6c8f4b37e7acb1c32ae4a67ac94311ae74edb5aa8cc15bd06bafd82e29",
+  "ms": 639.4
+ },
+ "A19": {
+  "coverage": [
+   "topics/choices/pitch.md",
+   "topics/combat/model.md",
+   "topics/practice/portfolio.md",
+   "threads.md",
+   "topics/choices/playable_writing.md",
+   "topics/atmosphere/model.md",
+   "topics/playtest/patterns.md",
+   "topics/venue/model.md",
+   "topics/strategy/model.md",
+   "topics/prototyping/patterns.md",
+   "topics/coop/README.md",
+   "topics/relationships/model.md"
+  ],
+  "scores": [
+   -1.60185,
+   -1.3491,
+   -5.15231,
+   -4.35712,
+   -3.59971,
+   -3.1371,
+   -3.2218,
+   -5.64648,
+   -3.05321,
+   -1.90823,
+   -3.55906,
+   0.13364
+  ],
+  "top": [
+   "topics/relationships/model.md",
+   "topics/combat/model.md",
+   "topics/choices/pitch.md"
+  ],
+  "keep": [
+   "topics/choices/pitch.md",
+   "topics/relationships/model.md",
+   "topics/combat/model.md"
+  ],
+  "heads": [
+   "topics/atmosphere/model.md",
+   "topics/choices/pitch.md",
+   "topics/playtest/patterns.md"
+  ],
+  "semantic": [
+   "threads.md",
+   "topics/choices/pitch.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "digest": "fc61d1625a91de4a9cdfd5e2f1042b4b6aff99a3e50f5d6fc3e7215231b7d9be",
+  "ms": 624.2
+ },
+ "A20": {
+  "coverage": [
+   "topics/practice/portfolio.md",
+   "topics/practice/rules_meaning.md",
+   "topics/loops/patterns.md",
+   "invention.md",
+   "topics/choices/authorship.md",
+   "topics/combat/case.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/order/model.md",
+   "topics/resources/patterns.md",
+   "topics/expertise/case.md",
+   "topics/combat/README.md",
+   "threads.md"
+  ],
+  "scores": [
+   -4.2172,
+   3.1238,
+   -2.11475,
+   -1.68289,
+   0.65758,
+   1.69017,
+   -2.001,
+   -1.63519,
+   -0.06861,
+   0.0599,
+   1.70452,
+   -2.3522
+  ],
+  "top": [
+   "topics/practice/rules_meaning.md",
+   "topics/combat/README.md",
+   "topics/combat/case.md"
+  ],
+  "keep": [
+   "topics/practice/portfolio.md",
+   "topics/practice/rules_meaning.md",
+   "topics/combat/README.md"
+  ],
+  "heads": [
+   "topics/practice/rules_meaning.md",
+   "topics/combat/case.md",
+   "topics/revisit/puzzle_solvability.md"
+  ],
+  "semantic": [
+   "topics/practice/rules_meaning.md",
+   "invention.md",
+   "topics/choices/authorship.md"
+  ],
+  "digest": "a6207ae293d923cf48a8c562f1c08e38df977b19b179e4549d776915142b948b",
+  "ms": 615.56
+ },
+ "A21": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/choices/adaptation.md",
+   "topics/practice/iteration_plan.md",
+   "topics/playtest/case.md",
+   "topics/playtest/model.md",
+   "topics/revisit/generator_audit.md",
+   "topics/revisit/return_window.md",
+   "topics/choices/authority.md",
+   "topics/resources/patterns.md",
+   "topics/experience/model.md",
+   "topics/combat/README.md",
+   "topics/venue/case.md"
+  ],
+  "scores": [
+   -1.57597,
+   -5.31779,
+   -0.54822,
+   -6.81773,
+   -4.02855,
+   -5.84698,
+   -5.26804,
+   -3.456,
+   -1.61437,
+   -2.33924,
+   -5.18786,
+   -7.65025
+  ],
+  "top": [
+   "topics/practice/iteration_plan.md",
+   "topics/agency/patterns.md",
+   "topics/resources/patterns.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/practice/iteration_plan.md",
+   "topics/resources/patterns.md"
+  ],
+  "heads": [
+   "topics/revisit/generator_audit.md",
+   "topics/revisit/return_window.md",
+   "topics/playtest/model.md"
+  ],
+  "semantic": [
+   "topics/practice/iteration_plan.md",
+   "topics/playtest/case.md",
+   "topics/playtest/model.md"
+  ],
+  "digest": "6ae5b264b753be930d98c1b821fa46d7ef8a2b845c7ba9a94171243c0c5f8dc2",
+  "ms": 660.84
+ },
+ "A22": {
+  "coverage": [
+   "topics/practice/living_city.md",
+   "topics/coop/model.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/revisit/design_sheet.md",
+   "topics/choices/authorship.md",
+   "topics/revisit/generative_art.md",
+   "topics/agency/radio.md",
+   "topics/practice/portfolio.md",
+   "topics/choices/audience_fit.md",
+   "topics/choices/pitch.md",
+   "topics/venue/patterns.md",
+   "topics/practice/story_tools.md"
+  ],
+  "scores": [
+   1.80663,
+   -0.88358,
+   -5.53375,
+   -4.91958,
+   -0.46144,
+   -5.01304,
+   -0.01956,
+   -3.53343,
+   -3.70738,
+   -1.59131,
+   -6.05541,
+   -7.55511
+  ],
+  "top": [
+   "topics/practice/living_city.md",
+   "topics/agency/radio.md",
+   "topics/choices/authorship.md"
+  ],
+  "keep": [
+   "topics/practice/living_city.md",
+   "topics/agency/radio.md",
+   "topics/choices/authorship.md"
+  ],
+  "heads": [
+   "topics/practice/living_city.md",
+   "topics/agency/radio.md",
+   "topics/practice/portfolio.md"
+  ],
+  "semantic": [
+   "topics/revisit/design_sheet.md",
+   "topics/choices/authorship.md",
+   "topics/revisit/generative_art.md"
+  ],
+  "digest": "6ed6c6f1636af2d22eaa6774f452208342953fe67a350d5ddee82319e7140b0d",
+  "ms": 527.21
+ },
+ "A23": {
+  "coverage": [
+   "topics/experience/model.md",
+   "topics/practice/portfolio.md",
+   "topics/coop/model.md",
+   "topics/choices/authority.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/practice/scene_timing.md",
+   "topics/resources/patterns.md",
+   "topics/revisit/generated_speech.md",
+   "topics/combat/README.md",
+   "topics/playtest/README.md",
+   "principles/challenge.md",
+   "topics/practice/pvp_growth.md"
+  ],
+  "scores": [
+   -1.86326,
+   -1.46984,
+   -2.88669,
+   3.24147,
+   -3.32443,
+   -1.51453,
+   -2.60665,
+   -3.72193,
+   -3.05799,
+   -3.94583,
+   -0.77769,
+   -3.53858
+  ],
+  "top": [
+   "topics/choices/authority.md",
+   "principles/challenge.md",
+   "topics/practice/portfolio.md"
+  ],
+  "keep": [
+   "topics/experience/model.md",
+   "topics/choices/authority.md",
+   "principles/challenge.md"
+  ],
+  "heads": [
+   "topics/practice/generator_responsibility.md",
+   "topics/resources/patterns.md",
+   "topics/choices/authority.md"
+  ],
+  "semantic": [
+   "topics/choices/authority.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/practice/scene_timing.md"
+  ],
+  "digest": "58574281ce50cb9d41580d3f36e9746e2b3b66df7fb6c601d63765856aa500f7",
+  "ms": 593.4
+ },
+ "A24": {
+  "coverage": [
+   "topics/order/patterns.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/production/README.md",
+   "topics/playtest/model.md",
+   "topics/loops/failure.md",
+   "topics/expertise/patterns.md",
+   "topics/practice/pvp_growth.md",
+   "topics/playtest/patterns.md",
+   "topics/experience/case.md",
+   "topics/interface/README.md",
+   "topics/experience/patterns.md",
+   "topics/choices/audience_fit.md"
+  ],
+  "scores": [
+   -3.78298,
+   2.13874,
+   -4.09293,
+   -3.53221,
+   -1.67616,
+   -2.32485,
+   -3.20265,
+   -3.04219,
+   -4.36523,
+   -5.98112,
+   -2.53015,
+   -7.35538
+  ],
+  "top": [
+   "topics/practice/generator_responsibility.md",
+   "topics/loops/failure.md",
+   "topics/expertise/patterns.md"
+  ],
+  "keep": [
+   "topics/order/patterns.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/loops/failure.md"
+  ],
+  "heads": [
+   "topics/playtest/model.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/order/patterns.md"
+  ],
+  "semantic": [
+   "topics/practice/generator_responsibility.md",
+   "topics/playtest/model.md",
+   "topics/loops/failure.md"
+  ],
+  "digest": "fdab9afb2b9890d9b58f9e6b019cde49f84017b04b34da6418ce74535400d44d",
+  "ms": 545.37
+ },
+ "X25": {
+  "coverage": [
+   "topics/revisit/generative_art.md",
+   "topics/relationships/patterns.md",
+   "topics/playtest/model.md",
+   "topics/interface/patterns.md",
+   "topics/discovery/case.md",
+   "topics/revisit/content_tools.md",
+   "topics/interface/model.md",
+   "topics/revisit/return_window.md",
+   "philosophy.md",
+   "topics/practice/portfolio.md",
+   "topics/space/model.md",
+   "topics/choices/pitch.md"
+  ],
+  "scores": [
+   -10.17809,
+   -10.17385,
+   -9.69055,
+   -0.96118,
+   -8.21974,
+   -3.07707,
+   -2.68544,
+   -5.62825,
+   -8.99934,
+   -10.17225,
+   -10.17455,
+   -8.29582
+  ],
+  "top": [
+   "topics/interface/patterns.md",
+   "topics/interface/model.md",
+   "topics/revisit/content_tools.md"
+  ],
+  "keep": [
+   "topics/revisit/generative_art.md",
+   "topics/interface/patterns.md",
+   "topics/interface/model.md"
+  ],
+  "heads": [
+   "topics/interface/model.md",
+   "topics/revisit/return_window.md",
+   "topics/revisit/content_tools.md"
+  ],
+  "semantic": [
+   "topics/interface/patterns.md",
+   "topics/discovery/case.md",
+   "topics/revisit/content_tools.md"
+  ],
+  "digest": "9ef6337352f692471f0c41b96d6b7c9d0b3cbf7a98f8c287fe464f9614e19fb5",
+  "ms": 533.89
+ },
+ "X26": {
+  "coverage": [
+   "topics/loops/model.md",
+   "topics/discovery/patterns.md",
+   "topics/combat/patterns.md",
+   "topics/discovery/model.md",
+   "topics/order/patterns.md",
+   "topics/revisit/return_window.md",
+   "topics/resources/case.md",
+   "topics/revisit/generator_audit.md",
+   "quick.md",
+   "topics/order/model.md",
+   "topics/resources/patterns.md",
+   "topics/relationships/model.md"
+  ],
+  "scores": [
+   -4.10249,
+   -6.95455,
+   -10.18105,
+   -4.40285,
+   -1.29308,
+   -5.80301,
+   -7.18446,
+   -3.34622,
+   -3.42038,
+   -6.49271,
+   -6.46357,
+   -8.4024
+  ],
+  "top": [
+   "topics/order/patterns.md",
+   "topics/revisit/generator_audit.md",
+   "quick.md"
+  ],
+  "keep": [
+   "topics/loops/model.md",
+   "topics/order/patterns.md",
+   "topics/revisit/generator_audit.md"
+  ],
+  "heads": [
+   "topics/revisit/return_window.md",
+   "topics/resources/case.md",
+   "topics/revisit/generator_audit.md"
+  ],
+  "semantic": [
+   "topics/discovery/model.md",
+   "topics/discovery/patterns.md",
+   "topics/order/patterns.md"
+  ],
+  "digest": "a7bebc51be4672b25ae53aa466424908185dd1d7aad599670d55c994bf13241a",
+  "ms": 610.4
+ },
+ "X27": {
+  "coverage": [
+   "topics/relationships/model.md",
+   "topics/choices/playable_writing.md",
+   "topics/interface/case.md",
+   "topics/discovery/patterns.md",
+   "topics/experience/patterns.md",
+   "topics/discovery/model.md",
+   "topics/resources/case.md",
+   "threads.md",
+   "topics/order/case.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/expertise/model.md",
+   "topics/revisit/rule_generation.md"
+  ],
+  "scores": [
+   -9.07704,
+   -5.22688,
+   -8.20256,
+   -7.32496,
+   -5.83334,
+   -9.7311,
+   -9.16421,
+   -6.82558,
+   -4.98479,
+   -2.41593,
+   -7.56797,
+   -9.69894
+  ],
+  "top": [
+   "topics/revisit/puzzle_solvability.md",
+   "topics/order/case.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "keep": [
+   "topics/relationships/model.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/order/case.md"
+  ],
+  "heads": [
+   "topics/resources/case.md",
+   "topics/discovery/model.md",
+   "threads.md"
+  ],
+  "semantic": [
+   "topics/discovery/patterns.md",
+   "topics/experience/patterns.md",
+   "topics/discovery/model.md"
+  ],
+  "digest": "5c2ea7aec3cc0f725cee4ac077c74cd2cbe777ebee20b4f11fe6583381128cff",
+  "ms": 632.67
+ },
+ "X28": {
+  "coverage": [
+   "topics/strategy/model.md",
+   "topics/discovery/model.md",
+   "topics/resources/patterns.md",
+   "topics/revisit/content_tools.md",
+   "topics/agency/options.md",
+   "topics/prototyping/case.md",
+   "topics/interface/README.md",
+   "topics/choices/balance_target.md",
+   "topics/choices/audience_fit.md",
+   "topics/expertise/model.md",
+   "topics/choices/elegance.md",
+   "topics/coop/model.md"
+  ],
+  "scores": [
+   -10.18189,
+   -10.18146,
+   -10.18124,
+   -9.71298,
+   -7.74411,
+   -10.03357,
+   -10.18156,
+   -10.17997,
+   -9.19512,
+   -10.18115,
+   -9.99606,
+   -10.17993
+  ],
+  "top": [
+   "topics/agency/options.md",
+   "topics/choices/audience_fit.md",
+   "topics/revisit/content_tools.md"
+  ],
+  "keep": [
+   "topics/strategy/model.md",
+   "topics/agency/options.md",
+   "topics/choices/audience_fit.md"
+  ],
+  "heads": [
+   "topics/interface/README.md",
+   "topics/revisit/content_tools.md",
+   "topics/choices/balance_target.md"
+  ],
+  "semantic": [
+   "topics/revisit/content_tools.md",
+   "topics/agency/options.md",
+   "topics/prototyping/case.md"
+  ],
+  "digest": "26dff231ca7d6cd59b92f2d6e9912a761550861054dedda51dc09e1e5694131e",
+  "ms": 536.65
+ },
+ "D01": {
+  "coverage": [
+   "topics/loops/README.md",
+   "topics/space/patterns.md",
+   "topics/resources/patterns.md",
+   "topics/trade/case.md",
+   "topics/trade/patterns.md",
+   "topics/trade/model.md",
+   "topics/trade/README.md",
+   "topics/resources/case.md",
+   "topics/damage/model.md",
+   "topics/loops/case.md",
+   "topics/coop/model.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "scores": [
+   -4.3124,
+   -7.49325,
+   -3.94817,
+   -3.5579,
+   -0.87135,
+   -3.80429,
+   -2.54747,
+   -4.7934,
+   -7.73401,
+   -2.23637,
+   -4.69999,
+   -6.72513
+  ],
+  "top": [
+   "topics/trade/patterns.md",
+   "topics/loops/case.md",
+   "topics/trade/README.md"
+  ],
+  "keep": [
+   "topics/loops/README.md",
+   "topics/trade/patterns.md",
+   "topics/loops/case.md"
+  ],
+  "heads": [
+   "topics/trade/case.md",
+   "topics/trade/README.md",
+   "topics/resources/case.md"
+  ],
+  "semantic": [
+   "topics/trade/case.md",
+   "topics/trade/patterns.md",
+   "topics/trade/model.md"
+  ],
+  "digest": "8356497305ecf4c6c7d93955e1cc38ba11d175a80ad644ad358b81a9ee497a7a",
+  "ms": 587.9
+ },
+ "D02": {
+  "coverage": [
+   "topics/combat/model.md",
+   "topics/resources/README.md",
+   "topics/choices/autotuning.md",
+   "topics/revisit/stakes.md",
+   "topics/loops/failure.md",
+   "topics/combat/patterns.md",
+   "topics/combat/README.md",
+   "topics/expertise/model.md",
+   "topics/agency/options.md",
+   "topics/interface/case.md",
+   "topics/choices/adaptation.md",
+   "topics/choices/audience_fit.md"
+  ],
+  "scores": [
+   1.88501,
+   -7.40921,
+   -0.17356,
+   -0.8111,
+   1.00057,
+   -1.13063,
+   1.59102,
+   -3.70058,
+   -0.47421,
+   -8.80609,
+   -5.87223,
+   -8.11723
+  ],
+  "top": [
+   "topics/combat/model.md",
+   "topics/combat/README.md",
+   "topics/loops/failure.md"
+  ],
+  "keep": [
+   "topics/combat/model.md",
+   "topics/combat/README.md",
+   "topics/loops/failure.md"
+  ],
+  "heads": [
+   "topics/combat/model.md",
+   "topics/combat/patterns.md",
+   "topics/revisit/stakes.md"
+  ],
+  "semantic": [
+   "topics/combat/model.md",
+   "topics/revisit/stakes.md",
+   "topics/loops/failure.md"
+  ],
+  "digest": "abd0414e110ee3d10e3cbd77d8c91c8a05b468a9b5f4431ba6499712b2581680",
+  "ms": 610.3
+ },
+ "D03": {
+  "coverage": [
+   "topics/playtest/model.md",
+   "topics/discovery/case.md",
+   "topics/resources/patterns.md",
+   "quick.md",
+   "topics/practice/iteration_plan.md",
+   "topics/playtest/case.md",
+   "topics/order/patterns.md",
+   "topics/loops/README.md",
+   "topics/choices/authority.md",
+   "topics/coop/model.md",
+   "topics/coop/patterns.md",
+   "topics/space/patterns.md"
+  ],
+  "scores": [
+   3.37998,
+   -0.60408,
+   -0.08477,
+   -4.59952,
+   -3.25233,
+   -1.53423,
+   -4.88584,
+   -0.83536,
+   -0.0445,
+   0.04044,
+   1.60677,
+   -0.98658
+  ],
+  "top": [
+   "topics/playtest/model.md",
+   "topics/coop/patterns.md",
+   "topics/coop/model.md"
+  ],
+  "keep": [
+   "topics/playtest/model.md",
+   "topics/coop/patterns.md",
+   "topics/coop/model.md"
+  ],
+  "heads": [
+   "quick.md",
+   "topics/playtest/model.md",
+   "topics/practice/iteration_plan.md"
+  ],
+  "semantic": [
+   "topics/discovery/case.md",
+   "topics/playtest/model.md",
+   "topics/resources/patterns.md"
+  ],
+  "digest": "eb98a0638b931ad30debd7f5193038204c25255e3c2bdf616a5dae798fed7ebb",
+  "ms": 611.5
+ },
+ "D04": {
+  "coverage": [
+   "topics/order/model.md",
+   "topics/choices/pitch.md",
+   "topics/loops/patterns.md",
+   "threads.md",
+   "topics/choices/playable_writing.md",
+   "judgement.md",
+   "topics/agency/patterns.md",
+   "invention.md",
+   "quick.md",
+   "topics/combat/README.md",
+   "topics/practice/story_structure.md",
+   "topics/playtest/model.md"
+  ],
+  "scores": [
+   2.41986,
+   -4.13318,
+   -0.49262,
+   1.0091,
+   0.28147,
+   -0.58542,
+   -0.77191,
+   -0.15978,
+   -0.70281,
+   -3.65067,
+   -3.18684,
+   -2.6833
+  ],
+  "top": [
+   "topics/order/model.md",
+   "threads.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "keep": [
+   "topics/order/model.md",
+   "threads.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "heads": [
+   "judgement.md",
+   "topics/order/model.md",
+   "topics/agency/patterns.md"
+  ],
+  "semantic": [
+   "topics/order/model.md",
+   "threads.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "digest": "e78e877c8c925879b7e261144d67978e3421af52ed6c49714e0e866f2acd97b6",
+  "ms": 543.28
+ },
+ "D05": {
+  "coverage": [
+   "topics/relationships/patterns.md",
+   "topics/revisit/absolute_reference.md",
+   "topics/strategy/case.md",
+   "topics/resources/patterns.md",
+   "topics/revisit/design_sheet.md",
+   "topics/trade/case.md",
+   "topics/trade/README.md",
+   "topics/loops/model.md",
+   "topics/production/case.md",
+   "topics/expertise/model.md",
+   "topics/coop/case.md",
+   "topics/strategy/patterns.md"
+  ],
+  "scores": [
+   -5.36824,
+   -1.78959,
+   -5.12865,
+   -3.4156,
+   -3.65736,
+   -6.01381,
+   -4.54098,
+   -6.47168,
+   -4.92996,
+   -4.61812,
+   -4.78861,
+   -4.59345
+  ],
+  "top": [
+   "topics/revisit/absolute_reference.md",
+   "topics/resources/patterns.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "keep": [
+   "topics/relationships/patterns.md",
+   "topics/revisit/absolute_reference.md",
+   "topics/resources/patterns.md"
+  ],
+  "heads": [
+   "topics/revisit/absolute_reference.md",
+   "topics/trade/case.md",
+   "topics/trade/README.md"
+  ],
+  "semantic": [
+   "topics/revisit/absolute_reference.md",
+   "topics/resources/patterns.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "digest": "4f840ecb46e6f1dd00a792430b62dc7d1c3393d2f0ca290cb4adee846b22bbe8",
+  "ms": 608.69
+ },
+ "D06": {
+  "coverage": [
+   "topics/revisit/enemy_waves.md",
+   "topics/combat/README.md",
+   "topics/strategy/case.md",
+   "topics/playtest/model.md",
+   "topics/choices/adaptation.md",
+   "topics/resources/patterns.md",
+   "topics/combat/case.md",
+   "topics/damage/model.md",
+   "topics/practice/system_boundary.md",
+   "topics/combat/patterns.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/revisit/return_window.md"
+  ],
+  "scores": [
+   1.18201,
+   -2.64119,
+   -3.88528,
+   -5.49618,
+   -6.12145,
+   -3.39623,
+   -5.69323,
+   -4.37203,
+   -3.90551,
+   -1.52383,
+   -5.04934,
+   -0.61929
+  ],
+  "top": [
+   "topics/revisit/enemy_waves.md",
+   "topics/revisit/return_window.md",
+   "topics/combat/patterns.md"
+  ],
+  "keep": [
+   "topics/revisit/enemy_waves.md",
+   "topics/revisit/return_window.md",
+   "topics/combat/patterns.md"
+  ],
+  "heads": [
+   "topics/revisit/enemy_waves.md",
+   "topics/resources/patterns.md",
+   "topics/combat/case.md"
+  ],
+  "semantic": [
+   "topics/revisit/enemy_waves.md",
+   "topics/playtest/model.md",
+   "topics/choices/adaptation.md"
+  ],
+  "digest": "27783822d2bca5ddfdf5df67ea6aee5985ca5a018682486770c8eeb36cf81c51",
+  "ms": 590.21
+ },
+ "D07": {
+  "coverage": [
+   "topics/revisit/generated_speech.md",
+   "topics/discovery/patterns.md",
+   "topics/order/patterns.md",
+   "topics/choices/authorship.md",
+   "topics/practice/scene_timing.md",
+   "topics/playtest/patterns.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/choices/playable_writing.md",
+   "topics/practice/story_structure.md",
+   "principles/coherence.md",
+   "topics/resources/model.md",
+   "topics/revisit/puzzle_solvability.md"
+  ],
+  "scores": [
+   1.42939,
+   -3.14682,
+   -3.50306,
+   -0.72035,
+   -3.16988,
+   -4.82803,
+   0.08704,
+   -2.63468,
+   -2.69951,
+   -4.65881,
+   -4.62453,
+   -0.38843
+  ],
+  "top": [
+   "topics/revisit/generated_speech.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/revisit/puzzle_solvability.md"
+  ],
+  "keep": [
+   "topics/revisit/generated_speech.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/revisit/puzzle_solvability.md"
+  ],
+  "heads": [
+   "topics/playtest/patterns.md",
+   "topics/revisit/generated_speech.md",
+   "topics/practice/generator_responsibility.md"
+  ],
+  "semantic": [
+   "topics/choices/authorship.md",
+   "topics/revisit/generated_speech.md",
+   "topics/practice/scene_timing.md"
+  ],
+  "digest": "04ab7b355c5176cb33a064726c0d2fdf59daf3a33640a08b2539576bcfa3a92b",
+  "ms": 685.55
+ },
+ "D08": {
+  "coverage": [
+   "topics/choices/authorship.md",
+   "topics/order/patterns.md",
+   "topics/resources/model.md",
+   "topics/resources/patterns.md",
+   "principles/consequences.md",
+   "topics/resources/case.md",
+   "topics/relationships/model.md",
+   "topics/discovery/model.md",
+   "topics/strategy/model.md",
+   "topics/loops/patterns.md",
+   "topics/playtest/README.md",
+   "topics/expertise/patterns.md"
+  ],
+  "scores": [
+   1.38505,
+   -3.41629,
+   -4.17241,
+   -5.25189,
+   -4.00714,
+   -5.83303,
+   -3.63135,
+   -3.29293,
+   -4.90708,
+   -5.88869,
+   -5.60376,
+   -4.89766
+  ],
+  "top": [
+   "topics/choices/authorship.md",
+   "topics/discovery/model.md",
+   "topics/order/patterns.md"
+  ],
+  "keep": [
+   "topics/choices/authorship.md",
+   "topics/discovery/model.md",
+   "topics/order/patterns.md"
+  ],
+  "heads": [
+   "topics/choices/authorship.md",
+   "topics/resources/case.md",
+   "topics/resources/patterns.md"
+  ],
+  "semantic": [
+   "topics/choices/authorship.md",
+   "topics/resources/patterns.md",
+   "principles/consequences.md"
+  ],
+  "digest": "833ecaa8ba9d17719061a07f13401c992b2b322dcadbbbebad60f2b30b8dd998",
+  "ms": 564.64
+ },
+ "D09": {
+  "coverage": [
+   "topics/production/README.md",
+   "topics/playtest/case.md",
+   "topics/choices/pitch.md",
+   "topics/choices/authority.md",
+   "topics/relationships/case.md",
+   "topics/playtest/patterns.md",
+   "topics/production/patterns.md",
+   "topics/choices/audience_fit.md",
+   "topics/production/case.md",
+   "topics/coop/case.md",
+   "topics/practice/pvp_growth.md",
+   "invention.md"
+  ],
+  "scores": [
+   -3.26201,
+   -3.09973,
+   0.23123,
+   -2.06648,
+   -4.12962,
+   -0.80432,
+   -2.30122,
+   -3.67708,
+   -0.5973,
+   -2.85402,
+   -5.68022,
+   -1.77396
+  ],
+  "top": [
+   "topics/choices/pitch.md",
+   "topics/production/case.md",
+   "topics/playtest/patterns.md"
+  ],
+  "keep": [
+   "topics/production/README.md",
+   "topics/choices/pitch.md",
+   "topics/production/case.md"
+  ],
+  "heads": [
+   "topics/choices/pitch.md",
+   "topics/playtest/patterns.md",
+   "topics/production/patterns.md"
+  ],
+  "semantic": [
+   "topics/choices/pitch.md",
+   "topics/choices/authority.md",
+   "topics/relationships/case.md"
+  ],
+  "digest": "fb789cf6bba20e7786bdcf13350b4367b28caf1ca6587b5425ac9d0bd885f9d3",
+  "ms": 631.76
+ },
+ "D10": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/prototyping/patterns.md",
+   "topics/choices/authority.md",
+   "topics/discovery/case.md",
+   "topics/revisit/design_sheet.md",
+   "topics/experience/model.md",
+   "topics/revisit/flow.md",
+   "topics/resources/model.md",
+   "topics/relationships/patterns.md",
+   "principles/agency.md",
+   "topics/relationships/case.md",
+   "topics/playtest/patterns.md"
+  ],
+  "scores": [
+   -4.84558,
+   -1.29616,
+   4.4911,
+   -3.72785,
+   -2.09014,
+   -4.00095,
+   -3.9148,
+   -4.05046,
+   -2.55833,
+   -4.27979,
+   -3.68706,
+   -4.27945
+  ],
+  "top": [
+   "topics/choices/authority.md",
+   "topics/prototyping/patterns.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/choices/authority.md",
+   "topics/prototyping/patterns.md"
+  ],
+  "heads": [
+   "topics/choices/authority.md",
+   "topics/revisit/design_sheet.md",
+   "topics/agency/patterns.md"
+  ],
+  "semantic": [
+   "topics/prototyping/patterns.md",
+   "topics/choices/authority.md",
+   "topics/discovery/case.md"
+  ],
+  "digest": "53efd75592d79b754794fa9aaba9c24d018cd68ff960fdbaac121903dd18389a",
+  "ms": 499.41
+ },
+ "D11": {
+  "coverage": [
+   "topics/practice/rules_meaning.md",
+   "topics/expertise/patterns.md",
+   "topics/resources/README.md",
+   "principles/consequences.md",
+   "principles/coherence.md",
+   "topics/resources/patterns.md",
+   "principles/motivation.md",
+   "topics/combat/case.md",
+   "topics/experience/model.md",
+   "topics/trade/patterns.md",
+   "thinking.md",
+   "topics/damage/patterns.md"
+  ],
+  "scores": [
+   0.58949,
+   -0.53093,
+   -3.90549,
+   -5.14999,
+   1.0995,
+   -2.98928,
+   -1.956,
+   -0.93144,
+   -2.14036,
+   -0.00522,
+   -2.34927,
+   -2.14674
+  ],
+  "top": [
+   "principles/coherence.md",
+   "topics/practice/rules_meaning.md",
+   "topics/trade/patterns.md"
+  ],
+  "keep": [
+   "topics/practice/rules_meaning.md",
+   "principles/coherence.md",
+   "topics/trade/patterns.md"
+  ],
+  "heads": [
+   "topics/practice/rules_meaning.md",
+   "topics/resources/patterns.md",
+   "principles/motivation.md"
+  ],
+  "semantic": [
+   "topics/practice/rules_meaning.md",
+   "principles/consequences.md",
+   "principles/coherence.md"
+  ],
+  "digest": "ac3c2dd4919be3053d4b86a7858b24ef6aad13c081744c308f572d36b9e6a07e",
+  "ms": 581.07
+ },
+ "D12": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/practice/story_tools.md",
+   "topics/production/patterns.md",
+   "topics/choices/playable_writing.md",
+   "topics/agency/radio.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/resources/case.md",
+   "topics/expertise/patterns.md",
+   "topics/discovery/patterns.md",
+   "topics/coop/case.md",
+   "topics/revisit/flow.md",
+   "topics/order/model.md"
+  ],
+  "scores": [
+   -2.86814,
+   1.36618,
+   -5.63819,
+   -4.13439,
+   -0.8293,
+   -6.91824,
+   -10.18111,
+   -8.98858,
+   -4.15707,
+   -9.10954,
+   -8.57648,
+   -10.15313
+  ],
+  "top": [
+   "topics/practice/story_tools.md",
+   "topics/agency/radio.md",
+   "topics/agency/patterns.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/practice/story_tools.md",
+   "topics/agency/radio.md"
+  ],
+  "heads": [
+   "topics/practice/story_tools.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/resources/case.md"
+  ],
+  "semantic": [
+   "topics/practice/story_tools.md",
+   "topics/choices/playable_writing.md",
+   "topics/agency/radio.md"
+  ],
+  "digest": "7e1d4b597a1e3cd9fa1558f039b3bb4257f61ae364fd82bad29ba7c1200c91fd",
+  "ms": 568.26
+ },
+ "C01": {
+  "coverage": [
+   "topics/experience/model.md",
+   "topics/discovery/case.md",
+   "topics/relationships/README.md",
+   "topics/atmosphere/patterns.md",
+   "principles/expectation.md",
+   "judgement.md",
+   "topics/agency/README.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/expertise/patterns.md",
+   "topics/resources/case.md",
+   "topics/coop/README.md",
+   "topics/loops/README.md"
+  ],
+  "scores": [
+   -2.99333,
+   -3.315,
+   -1.27945,
+   -2.45902,
+   -1.98694,
+   -2.89103,
+   -4.98624,
+   -4.22035,
+   -3.67233,
+   -4.98447,
+   -3.39648,
+   -2.69148
+  ],
+  "top": [
+   "topics/relationships/README.md",
+   "principles/expectation.md",
+   "topics/atmosphere/patterns.md"
+  ],
+  "keep": [
+   "topics/experience/model.md",
+   "topics/relationships/README.md",
+   "principles/expectation.md"
+  ],
+  "heads": [
+   "topics/agency/README.md",
+   "topics/revisit/puzzle_solvability.md",
+   "judgement.md"
+  ],
+  "semantic": [
+   "topics/atmosphere/patterns.md",
+   "principles/expectation.md",
+   "judgement.md"
+  ],
+  "digest": "98856815465ed4036e7bf76262fc28a8b0cb273e8ddf5a2f1aef1b0128f015fe",
+  "ms": 603.96
+ },
+ "C02": {
+  "coverage": [
+   "topics/revisit/return_reasons.md",
+   "topics/space/patterns.md",
+   "topics/loops/model.md",
+   "topics/choices/pitch.md",
+   "topics/loops/README.md",
+   "topics/venue/README.md",
+   "topics/agency/README.md",
+   "topics/revisit/flow.md",
+   "topics/choices/playable_writing.md",
+   "topics/relationships/patterns.md",
+   "topics/coop/patterns.md",
+   "topics/revisit/generator_audit.md"
+  ],
+  "scores": [
+   -2.25748,
+   -3.49515,
+   -2.22537,
+   -4.02206,
+   -1.26343,
+   -4.02559,
+   -4.6985,
+   -0.65565,
+   -2.7698,
+   -1.96925,
+   -2.95582,
+   -2.8525
+  ],
+  "top": [
+   "topics/revisit/flow.md",
+   "topics/loops/README.md",
+   "topics/relationships/patterns.md"
+  ],
+  "keep": [
+   "topics/revisit/return_reasons.md",
+   "topics/revisit/flow.md",
+   "topics/loops/README.md"
+  ],
+  "heads": [
+   "topics/venue/README.md",
+   "topics/agency/README.md",
+   "topics/revisit/return_reasons.md"
+  ],
+  "semantic": [
+   "topics/revisit/return_reasons.md",
+   "topics/choices/pitch.md",
+   "topics/loops/README.md"
+  ],
+  "digest": "7bf972c64bd57a5c90c1f7569453b57790710a5fc2bf8b96cd634eb5336f54f0",
+  "ms": 561.77
+ },
+ "C03": {
+  "coverage": [
+   "topics/agency/options.md",
+   "topics/order/patterns.md",
+   "topics/revisit/balance_chart.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/interface/patterns.md",
+   "topics/interface/README.md",
+   "topics/choices/playable_writing.md",
+   "topics/practice/scene_timing.md",
+   "topics/damage/patterns.md",
+   "topics/revisit/insight.md",
+   "topics/resources/patterns.md",
+   "topics/loops/case.md"
+  ],
+  "scores": [
+   0.22398,
+   -1.51424,
+   -3.95905,
+   -2.71836,
+   -2.04262,
+   -2.51328,
+   -1.19865,
+   -2.99656,
+   -1.66486,
+   -2.64877,
+   -1.64717,
+   -5.26446
+  ],
+  "top": [
+   "topics/agency/options.md",
+   "topics/choices/playable_writing.md",
+   "topics/order/patterns.md"
+  ],
+  "keep": [
+   "topics/agency/options.md",
+   "topics/choices/playable_writing.md",
+   "topics/order/patterns.md"
+  ],
+  "heads": [
+   "topics/choices/playable_writing.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/practice/scene_timing.md"
+  ],
+  "semantic": [
+   "topics/revisit/puzzle_solvability.md",
+   "topics/interface/patterns.md",
+   "topics/interface/README.md"
+  ],
+  "digest": "b7fb08e727a34ec2ffb1b5a69cbf01dec797b78a8d1e5c1b0f22e4abfd8d204c",
+  "ms": 554.28
+ },
+ "C04": {
+  "coverage": [
+   "principles/feedback.md",
+   "topics/expertise/model.md",
+   "topics/trade/model.md",
+   "topics/coop/model.md",
+   "topics/revisit/stakes.md",
+   "topics/coop/README.md",
+   "topics/trade/case.md",
+   "topics/agency/README.md",
+   "topics/coop/patterns.md",
+   "topics/discovery/patterns.md",
+   "topics/practice/pvp_growth.md",
+   "topics/order/patterns.md"
+  ],
+  "scores": [
+   1.90448,
+   -0.65318,
+   -4.48849,
+   -4.12692,
+   -4.61078,
+   -5.6495,
+   -6.88215,
+   -6.3445,
+   -3.20514,
+   -5.80204,
+   -5.0536,
+   -9.95611
+  ],
+  "top": [
+   "principles/feedback.md",
+   "topics/expertise/model.md",
+   "topics/coop/patterns.md"
+  ],
+  "keep": [
+   "principles/feedback.md",
+   "topics/expertise/model.md",
+   "topics/coop/patterns.md"
+  ],
+  "heads": [
+   "topics/coop/README.md",
+   "topics/trade/case.md",
+   "topics/agency/README.md"
+  ],
+  "semantic": [
+   "topics/coop/model.md",
+   "topics/revisit/stakes.md",
+   "principles/feedback.md"
+  ],
+  "digest": "9d3486ab7caf1ad85c7a7bc3b90aa80a46447f81fc90abdb3eb1df3fb4ad1ee1",
+  "ms": 550.86
+ },
+ "C05": {
+  "coverage": [
+   "topics/strategy/model.md",
+   "topics/production/model.md",
+   "topics/space/model.md",
+   "topics/expertise/patterns.md",
+   "topics/expertise/model.md",
+   "threads.md",
+   "topics/relationships/model.md",
+   "quick.md",
+   "topics/practice/rules_meaning.md",
+   "topics/coop/README.md",
+   "topics/combat/README.md",
+   "invention.md"
+  ],
+  "scores": [
+   -2.83771,
+   -3.58411,
+   -3.73234,
+   0.48857,
+   -4.02479,
+   -4.63764,
+   -3.91506,
+   -2.88269,
+   -6.75915,
+   -0.38081,
+   -8.12944,
+   -1.38084
+  ],
+  "top": [
+   "topics/expertise/patterns.md",
+   "topics/coop/README.md",
+   "invention.md"
+  ],
+  "keep": [
+   "topics/strategy/model.md",
+   "topics/expertise/patterns.md",
+   "topics/coop/README.md"
+  ],
+  "heads": [
+   "topics/relationships/model.md",
+   "quick.md",
+   "topics/practice/rules_meaning.md"
+  ],
+  "semantic": [
+   "topics/expertise/patterns.md",
+   "topics/expertise/model.md",
+   "threads.md"
+  ],
+  "digest": "4e0ceab6cd1f21035c3ea4a4829292dc7dc419162c251c6c13e0e75fcf1d52e1",
+  "ms": 575.38
+ },
+ "C06": {
+  "coverage": [
+   "topics/damage/model.md",
+   "topics/combat/model.md",
+   "topics/expertise/patterns.md",
+   "topics/damage/README.md",
+   "topics/damage/case.md",
+   "topics/damage/patterns.md",
+   "topics/prototyping/model.md",
+   "topics/space/model.md",
+   "topics/strategy/model.md",
+   "topics/strategy/case.md",
+   "topics/revisit/first_passage.md",
+   "topics/practice/pvp_growth.md"
+  ],
+  "scores": [
+   -0.74786,
+   1.87489,
+   -0.84932,
+   2.56089,
+   2.71947,
+   -0.80152,
+   -3.94598,
+   -5.23416,
+   -3.51655,
+   -4.09228,
+   -1.81718,
+   -5.73741
+  ],
+  "top": [
+   "topics/damage/case.md",
+   "topics/damage/README.md",
+   "topics/combat/model.md"
+  ],
+  "keep": [
+   "topics/damage/model.md",
+   "topics/damage/case.md",
+   "topics/damage/README.md"
+  ],
+  "heads": [
+   "topics/damage/case.md",
+   "topics/damage/model.md",
+   "topics/damage/patterns.md"
+  ],
+  "semantic": [
+   "topics/damage/README.md",
+   "topics/damage/case.md",
+   "topics/damage/model.md"
+  ],
+  "digest": "3b8e7886894b535b3f5686e704b080c2cf2ba585f675948d03171b0a59cd1088",
+  "ms": 671.76
+ },
+ "C07": {
+  "coverage": [
+   "topics/trade/patterns.md",
+   "topics/resources/model.md",
+   "topics/venue/README.md",
+   "topics/trade/case.md",
+   "topics/trade/model.md",
+   "topics/space/case.md",
+   "topics/practice/iteration_plan.md",
+   "topics/relationships/case.md",
+   "topics/revisit/absolute_reference.md",
+   "topics/practice/living_city.md",
+   "topics/choices/authorship.md",
+   "topics/revisit/puzzle_solvability.md"
+  ],
+  "scores": [
+   0.30252,
+   -3.93804,
+   -5.76767,
+   -2.16589,
+   -0.95943,
+   -4.35865,
+   -3.82277,
+   -6.98811,
+   -4.72635,
+   -4.55891,
+   -7.43908,
+   -3.90043
+  ],
+  "top": [
+   "topics/trade/patterns.md",
+   "topics/trade/model.md",
+   "topics/trade/case.md"
+  ],
+  "keep": [
+   "topics/trade/patterns.md",
+   "topics/trade/model.md",
+   "topics/trade/case.md"
+  ],
+  "heads": [
+   "topics/trade/case.md",
+   "topics/space/case.md",
+   "topics/trade/model.md"
+  ],
+  "semantic": [
+   "topics/trade/patterns.md",
+   "topics/trade/case.md",
+   "topics/trade/model.md"
+  ],
+  "digest": "70c356114b7ac2930700860a5b88c611a8639182969590d61905ac3bc73fd875",
+  "ms": 585.71
+ },
+ "C08": {
+  "coverage": [
+   "topics/expertise/improvement.md",
+   "topics/revisit/generated_speech.md",
+   "topics/practice/rules_meaning.md",
+   "topics/expertise/patterns.md",
+   "topics/damage/patterns.md",
+   "topics/discovery/case.md",
+   "topics/practice/scene_timing.md",
+   "topics/space/case.md",
+   "topics/order/patterns.md",
+   "topics/discovery/patterns.md",
+   "topics/trade/model.md",
+   "topics/relationships/patterns.md"
+  ],
+  "scores": [
+   -0.26267,
+   -1.54085,
+   -2.49726,
+   -1.48925,
+   -3.12485,
+   -2.53074,
+   -4.78367,
+   -1.71975,
+   -1.681,
+   -0.88977,
+   -3.49251,
+   -2.41109
+  ],
+  "top": [
+   "topics/expertise/improvement.md",
+   "topics/discovery/patterns.md",
+   "topics/expertise/patterns.md"
+  ],
+  "keep": [
+   "topics/expertise/improvement.md",
+   "topics/discovery/patterns.md",
+   "topics/expertise/patterns.md"
+  ],
+  "heads": [
+   "topics/discovery/case.md",
+   "topics/practice/scene_timing.md",
+   "topics/space/case.md"
+  ],
+  "semantic": [
+   "topics/expertise/improvement.md",
+   "topics/expertise/patterns.md",
+   "topics/damage/patterns.md"
+  ],
+  "digest": "bf6837d7d53b92503ffe7adbe8876618e6fc030c22f9cdeac86c252a81cf0542",
+  "ms": 487.88
+ },
+ "C09": {
+  "coverage": [
+   "topics/combat/model.md",
+   "topics/choices/audience_fit.md",
+   "topics/resources/README.md",
+   "topics/combat/README.md",
+   "topics/combat/patterns.md",
+   "topics/loops/failure.md",
+   "topics/practice/scene_timing.md",
+   "topics/loops/patterns.md",
+   "topics/expertise/README.md",
+   "topics/relationships/model.md",
+   "topics/playtest/model.md",
+   "topics/expertise/improvement.md"
+  ],
+  "scores": [
+   -0.28789,
+   -6.00178,
+   -8.64441,
+   1.11196,
+   -4.05516,
+   -1.13423,
+   -7.55575,
+   -0.62466,
+   -6.20428,
+   -5.73465,
+   -6.1237,
+   -4.38211
+  ],
+  "top": [
+   "topics/combat/README.md",
+   "topics/combat/model.md",
+   "topics/loops/patterns.md"
+  ],
+  "keep": [
+   "topics/combat/model.md",
+   "topics/combat/README.md",
+   "topics/loops/patterns.md"
+  ],
+  "heads": [
+   "topics/combat/patterns.md",
+   "topics/practice/scene_timing.md",
+   "topics/loops/failure.md"
+  ],
+  "semantic": [
+   "topics/combat/README.md",
+   "topics/combat/patterns.md",
+   "topics/loops/failure.md"
+  ],
+  "digest": "ba36bdf47bde7d0906c908b25153acac8e1c24a82a81ecbab9e14d874f0197ba",
+  "ms": 567.31
+ },
+ "C10": {
+  "coverage": [
+   "topics/space/model.md",
+   "topics/practice/portfolio.md",
+   "topics/discovery/patterns.md",
+   "thinking.md",
+   "topics/space/README.md",
+   "topics/coop/patterns.md",
+   "topics/practice/scene_timing.md",
+   "topics/space/case.md",
+   "quick.md",
+   "topics/space/patterns.md",
+   "topics/practice/prototype_sequence.md",
+   "topics/strategy/README.md"
+  ],
+  "scores": [
+   -2.03055,
+   -4.08341,
+   -2.96948,
+   -4.48517,
+   -4.03603,
+   -4.44293,
+   -4.72098,
+   -2.60987,
+   -2.41043,
+   -1.72525,
+   -2.55387,
+   -8.93294
+  ],
+  "top": [
+   "topics/space/patterns.md",
+   "topics/space/model.md",
+   "quick.md"
+  ],
+  "keep": [
+   "topics/space/model.md",
+   "topics/space/patterns.md",
+   "quick.md"
+  ],
+  "heads": [
+   "topics/practice/scene_timing.md",
+   "topics/space/case.md",
+   "quick.md"
+  ],
+  "semantic": [
+   "thinking.md",
+   "topics/space/README.md",
+   "topics/coop/patterns.md"
+  ],
+  "digest": "156d96e194c60aff6437c3f9953a5e5a6b4694417a2419e7ad9bb8cc13e24985",
+  "ms": 586.58
+ },
+ "C11": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/practice/story_tools.md",
+   "topics/expertise/model.md",
+   "topics/practice/living_city.md",
+   "thinking.md",
+   "topics/resources/patterns.md",
+   "principles/consequences.md",
+   "topics/space/README.md",
+   "topics/relationships/README.md",
+   "topics/order/README.md",
+   "topics/relationships/patterns.md"
+  ],
+  "scores": [
+   -2.99654,
+   -6.14154,
+   -5.39293,
+   -2.78629,
+   -2.05718,
+   -3.01008,
+   -3.68594,
+   -4.68339,
+   -7.07231,
+   -4.00588,
+   -5.22175,
+   -3.34254
+  ],
+  "top": [
+   "topics/practice/living_city.md",
+   "topics/expertise/model.md",
+   "topics/agency/patterns.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/practice/living_city.md",
+   "topics/expertise/model.md"
+  ],
+  "heads": [
+   "topics/practice/living_city.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/expertise/model.md"
+  ],
+  "semantic": [
+   "topics/expertise/model.md",
+   "topics/practice/living_city.md",
+   "thinking.md"
+  ],
+  "digest": "e92dbd35afce526bc32ad86068f0790bc1ccfa74d50b5599d93e3ea39316952f",
+  "ms": 568.5
+ },
+ "C12": {
+  "coverage": [
+   "topics/interface/case.md",
+   "topics/choices/pitch.md",
+   "topics/prototyping/model.md",
+   "topics/order/patterns.md",
+   "topics/revisit/design_sheet.md",
+   "topics/revisit/absolute_reference.md",
+   "topics/prototyping/patterns.md",
+   "topics/order/README.md",
+   "topics/order/case.md",
+   "topics/production/model.md",
+   "topics/atmosphere/patterns.md",
+   "topics/discovery/patterns.md"
+  ],
+  "scores": [
+   -1.47807,
+   -4.45315,
+   -5.1101,
+   -2.70943,
+   -3.13709,
+   -4.14115,
+   -3.88696,
+   -2.85259,
+   -3.97194,
+   -5.00577,
+   -4.4981,
+   -4.29332
+  ],
+  "top": [
+   "topics/interface/case.md",
+   "topics/order/patterns.md",
+   "topics/order/README.md"
+  ],
+  "keep": [
+   "topics/interface/case.md",
+   "topics/order/patterns.md",
+   "topics/order/README.md"
+  ],
+  "heads": [
+   "topics/order/patterns.md",
+   "topics/prototyping/patterns.md",
+   "topics/order/README.md"
+  ],
+  "semantic": [
+   "topics/order/patterns.md",
+   "topics/revisit/design_sheet.md",
+   "topics/revisit/absolute_reference.md"
+  ],
+  "digest": "ee1a3571d35c715f16da74606fc298f1fff39cdcef06609b1c0a3bb3b244062f",
+  "ms": 483.84
+ },
+ "C13": {
+  "coverage": [
+   "topics/coop/patterns.md",
+   "topics/practice/pvp_growth.md",
+   "topics/loops/README.md",
+   "topics/practice/scene_timing.md",
+   "topics/loops/patterns.md",
+   "topics/expertise/model.md",
+   "topics/choices/playable_writing.md",
+   "judgement.md",
+   "topics/choices/authorship.md",
+   "topics/revisit/region_variation.md",
+   "topics/practice/living_city.md",
+   "topics/production/case.md"
+  ],
+  "scores": [
+   -3.44641,
+   -3.4869,
+   -3.39501,
+   -4.43322,
+   -2.6158,
+   -3.2363,
+   -3.40386,
+   -5.17181,
+   -3.70185,
+   -3.27804,
+   -3.09157,
+   -2.92903
+  ],
+  "top": [
+   "topics/loops/patterns.md",
+   "topics/production/case.md",
+   "topics/practice/living_city.md"
+  ],
+  "keep": [
+   "topics/coop/patterns.md",
+   "topics/loops/patterns.md",
+   "topics/production/case.md"
+  ],
+  "heads": [
+   "topics/practice/scene_timing.md",
+   "topics/choices/playable_writing.md",
+   "judgement.md"
+  ],
+  "semantic": [
+   "topics/practice/scene_timing.md",
+   "topics/loops/patterns.md",
+   "topics/expertise/model.md"
+  ],
+  "digest": "25f02a2bbc23d835c9226ba40dd287b639d045d97bd8aa34dca4928fc2c45a3e",
+  "ms": 580.89
+ },
+ "C14": {
+  "coverage": [
+   "topics/prototyping/patterns.md",
+   "topics/order/model.md",
+   "topics/production/patterns.md",
+   "invention.md",
+   "topics/choices/pitch.md",
+   "topics/expertise/case.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/playtest/patterns.md",
+   "topics/prototyping/README.md",
+   "topics/resources/patterns.md",
+   "topics/relationships/case.md",
+   "topics/space/model.md"
+  ],
+  "scores": [
+   -0.43598,
+   2.4758,
+   2.14049,
+   4.49127,
+   0.61137,
+   -2.59134,
+   -2.47509,
+   -0.34328,
+   0.27099,
+   -0.20276,
+   0.94516,
+   -0.64504
+  ],
+  "top": [
+   "invention.md",
+   "topics/order/model.md",
+   "topics/production/patterns.md"
+  ],
+  "keep": [
+   "topics/prototyping/patterns.md",
+   "invention.md",
+   "topics/order/model.md"
+  ],
+  "heads": [
+   "topics/revisit/puzzle_solvability.md",
+   "invention.md",
+   "topics/playtest/patterns.md"
+  ],
+  "semantic": [
+   "invention.md",
+   "topics/choices/pitch.md",
+   "topics/expertise/case.md"
+  ],
+  "digest": "9719937e488f00adbe041396ab1eff7f04515b728073d02a587655461a356aad",
+  "ms": 618.11
+ },
+ "C15": {
+  "coverage": [
+   "topics/playtest/model.md",
+   "topics/combat/model.md",
+   "topics/expertise/model.md",
+   "topics/playtest/case.md",
+   "topics/playtest/patterns.md",
+   "topics/agency/README.md",
+   "topics/venue/case.md",
+   "topics/discovery/patterns.md",
+   "topics/loops/case.md",
+   "topics/choices/autotuning.md",
+   "topics/damage/patterns.md",
+   "topics/trade/patterns.md"
+  ],
+  "scores": [
+   4.67326,
+   -4.11446,
+   -2.96165,
+   -0.67485,
+   -0.77701,
+   -4.52322,
+   -4.66426,
+   -3.18465,
+   -2.7291,
+   -1.22106,
+   -5.90965,
+   -5.40785
+  ],
+  "top": [
+   "topics/playtest/model.md",
+   "topics/playtest/case.md",
+   "topics/playtest/patterns.md"
+  ],
+  "keep": [
+   "topics/playtest/model.md",
+   "topics/playtest/case.md",
+   "topics/playtest/patterns.md"
+  ],
+  "heads": [
+   "topics/playtest/model.md",
+   "topics/agency/README.md",
+   "topics/venue/case.md"
+  ],
+  "semantic": [
+   "topics/playtest/model.md",
+   "topics/playtest/case.md",
+   "topics/playtest/patterns.md"
+  ],
+  "digest": "e26c36c94abd2ba19a167092a83b0ff257328623fbdbe523079d48cc152ab0a2",
+  "ms": 547.05
+ },
+ "C16": {
+  "coverage": [
+   "topics/production/model.md",
+   "topics/expertise/patterns.md",
+   "topics/resources/README.md",
+   "topics/practice/iteration_plan.md",
+   "topics/order/model.md",
+   "topics/agency/patterns.md",
+   "topics/space/case.md",
+   "topics/practice/prototype_sequence.md",
+   "topics/strategy/patterns.md",
+   "topics/resources/patterns.md",
+   "topics/order/patterns.md",
+   "topics/trade/README.md"
+  ],
+  "scores": [
+   -2.20471,
+   -2.23302,
+   -2.09304,
+   -3.0793,
+   -1.9177,
+   -3.1551,
+   -0.85413,
+   -4.55937,
+   -1.86503,
+   -1.9281,
+   -3.36704,
+   -3.64987
+  ],
+  "top": [
+   "topics/space/case.md",
+   "topics/strategy/patterns.md",
+   "topics/order/model.md"
+  ],
+  "keep": [
+   "topics/production/model.md",
+   "topics/space/case.md",
+   "topics/strategy/patterns.md"
+  ],
+  "heads": [
+   "topics/practice/iteration_plan.md",
+   "topics/production/model.md",
+   "topics/agency/patterns.md"
+  ],
+  "semantic": [
+   "topics/production/model.md",
+   "topics/practice/iteration_plan.md",
+   "topics/order/model.md"
+  ],
+  "digest": "bddc3c50fcadc67941a2958a1978ff0a6328e954a26e54cdbf045cb607bc1255",
+  "ms": 594.82
+ },
+ "B01": {
+  "coverage": [
+   "topics/choices/elegance.md",
+   "topics/practice/living_city.md",
+   "topics/space/model.md",
+   "topics/expertise/model.md",
+   "thinking.md",
+   "topics/trade/case.md",
+   "topics/revisit/actor_affordance.md",
+   "topics/practice/story_structure.md",
+   "topics/choices/pitch.md",
+   "topics/playtest/model.md",
+   "topics/loops/patterns.md",
+   "topics/space/README.md"
+  ],
+  "scores": [
+   -5.10301,
+   -4.88189,
+   -5.57552,
+   -4.10001,
+   -5.80346,
+   -6.15214,
+   -1.90524,
+   -5.10335,
+   -8.24578,
+   -6.66745,
+   -5.88617,
+   -5.56746
+  ],
+  "top": [
+   "topics/revisit/actor_affordance.md",
+   "topics/expertise/model.md",
+   "topics/practice/living_city.md"
+  ],
+  "keep": [
+   "topics/choices/elegance.md",
+   "topics/revisit/actor_affordance.md",
+   "topics/expertise/model.md"
+  ],
+  "heads": [
+   "topics/trade/case.md",
+   "topics/revisit/actor_affordance.md",
+   "topics/space/model.md"
+  ],
+  "semantic": [
+   "topics/expertise/model.md",
+   "topics/practice/living_city.md",
+   "thinking.md"
+  ],
+  "digest": "18161642ae5592f667570873343a1c570a020d90fb07e7e70f2c3bd5edbef45e",
+  "ms": 692.62
+ },
+ "B02": {
+  "coverage": [
+   "topics/production/model.md",
+   "topics/space/case.md",
+   "topics/resources/model.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/playtest/case.md",
+   "topics/choices/pitch.md",
+   "topics/practice/scene_timing.md",
+   "topics/atmosphere/model.md",
+   "topics/combat/patterns.md",
+   "topics/atmosphere/README.md",
+   "topics/discovery/model.md",
+   "topics/prototyping/model.md"
+  ],
+  "scores": [
+   -6.10257,
+   -5.53361,
+   -5.85593,
+   -1.2181,
+   -5.4096,
+   -3.72535,
+   -2.73397,
+   -3.21738,
+   -3.99696,
+   -2.19753,
+   -3.4844,
+   -4.60289
+  ],
+  "top": [
+   "topics/revisit/procedural_audio.md",
+   "topics/atmosphere/README.md",
+   "topics/practice/scene_timing.md"
+  ],
+  "keep": [
+   "topics/production/model.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/atmosphere/README.md"
+  ],
+  "heads": [
+   "topics/revisit/procedural_audio.md",
+   "topics/practice/scene_timing.md",
+   "topics/atmosphere/model.md"
+  ],
+  "semantic": [
+   "topics/revisit/procedural_audio.md",
+   "topics/playtest/case.md",
+   "topics/choices/pitch.md"
+  ],
+  "digest": "649c8462034c858f12183b2aa9b8660ddd308752697351576293e68e46f4a092",
+  "ms": 618.4
+ },
+ "B03": {
+  "coverage": [
+   "topics/revisit/turn_simulation.md",
+   "topics/combat/case.md",
+   "topics/choices/adaptation.md",
+   "invention.md",
+   "topics/discovery/patterns.md",
+   "quick.md",
+   "topics/practice/iteration_plan.md",
+   "topics/order/case.md",
+   "topics/resources/case.md",
+   "topics/practice/pvp_growth.md",
+   "topics/revisit/deck_shuffle.md",
+   "topics/resources/model.md"
+  ],
+  "scores": [
+   -1.66864,
+   1.39204,
+   0.03266,
+   -2.51714,
+   -2.75064,
+   -1.38532,
+   -3.51817,
+   -5.05885,
+   -4.92926,
+   -2.65987,
+   -2.73131,
+   0.11891
+  ],
+  "top": [
+   "topics/combat/case.md",
+   "topics/resources/model.md",
+   "topics/choices/adaptation.md"
+  ],
+  "keep": [
+   "topics/revisit/turn_simulation.md",
+   "topics/combat/case.md",
+   "topics/resources/model.md"
+  ],
+  "heads": [
+   "topics/practice/iteration_plan.md",
+   "topics/order/case.md",
+   "topics/resources/case.md"
+  ],
+  "semantic": [
+   "invention.md",
+   "topics/discovery/patterns.md",
+   "quick.md"
+  ],
+  "digest": "77640ce812fa287cdc2ae15bcf774af0d1025e03e6ca89300953f8311c8d7024",
+  "ms": 623.72
+ },
+ "B04": {
+  "coverage": [
+   "topics/interface/case.md",
+   "topics/experience/README.md",
+   "topics/expertise/patterns.md",
+   "topics/revisit/region_variation.md",
+   "topics/order/patterns.md",
+   "topics/space/patterns.md",
+   "topics/space/case.md",
+   "topics/trade/model.md",
+   "principles/variation.md",
+   "topics/space/model.md",
+   "topics/space/README.md",
+   "topics/production/case.md"
+  ],
+  "scores": [
+   -2.25446,
+   -1.50408,
+   -2.08431,
+   -1.11553,
+   -1.9507,
+   -0.99798,
+   -1.94338,
+   -5.14597,
+   -1.48382,
+   -2.81438,
+   -0.5435,
+   -4.26728
+  ],
+  "top": [
+   "topics/space/README.md",
+   "topics/space/patterns.md",
+   "topics/revisit/region_variation.md"
+  ],
+  "keep": [
+   "topics/interface/case.md",
+   "topics/space/README.md",
+   "topics/space/patterns.md"
+  ],
+  "heads": [
+   "topics/revisit/region_variation.md",
+   "topics/space/case.md",
+   "topics/space/patterns.md"
+  ],
+  "semantic": [
+   "topics/revisit/region_variation.md",
+   "topics/order/patterns.md",
+   "topics/space/patterns.md"
+  ],
+  "digest": "71ac6dd11c7b881961d163b5801a041577eaff9cf3cbfa22df948ec32a6479b2",
+  "ms": 538.72
+ },
+ "B05": {
+  "coverage": [
+   "topics/trade/model.md",
+   "topics/choices/audience_fit.md",
+   "topics/practice/story_structure.md",
+   "topics/revisit/generator_audit.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/playtest/model.md",
+   "topics/discovery/case.md",
+   "topics/space/README.md",
+   "topics/discovery/model.md",
+   "topics/relationships/patterns.md",
+   "topics/discovery/patterns.md",
+   "topics/loops/model.md"
+  ],
+  "scores": [
+   -3.74717,
+   -4.46876,
+   -5.42558,
+   -3.93712,
+   -2.9535,
+   -1.54086,
+   -4.92071,
+   -5.54001,
+   -2.74769,
+   -3.97939,
+   -3.28625,
+   -4.9633
+  ],
+  "top": [
+   "topics/playtest/model.md",
+   "topics/discovery/model.md",
+   "topics/revisit/puzzle_solvability.md"
+  ],
+  "keep": [
+   "topics/trade/model.md",
+   "topics/playtest/model.md",
+   "topics/discovery/model.md"
+  ],
+  "heads": [
+   "topics/revisit/puzzle_solvability.md",
+   "topics/discovery/case.md",
+   "topics/space/README.md"
+  ],
+  "semantic": [
+   "topics/revisit/generator_audit.md",
+   "topics/revisit/puzzle_solvability.md",
+   "topics/playtest/model.md"
+  ],
+  "digest": "f351db3145d378c6bae4bce41f5db721645e60faf4c9cf98ab99329f2a37d8df",
+  "ms": 642.54
+ },
+ "B06": {
+  "coverage": [
+   "topics/revisit/first_passage.md",
+   "topics/production/patterns.md",
+   "topics/revisit/region_variation.md",
+   "topics/expertise/model.md",
+   "topics/playtest/case.md",
+   "topics/choices/pitch.md",
+   "topics/practice/prototype_sequence.md",
+   "quick.md",
+   "topics/relationships/case.md",
+   "topics/coop/patterns.md",
+   "principles/variation.md",
+   "topics/expertise/patterns.md"
+  ],
+  "scores": [
+   -4.19326,
+   -5.57474,
+   -4.67531,
+   -5.257,
+   -8.76122,
+   -5.73699,
+   -3.86847,
+   -5.86779,
+   -2.92767,
+   -1.31337,
+   -4.9174,
+   -7.52024
+  ],
+  "top": [
+   "topics/coop/patterns.md",
+   "topics/relationships/case.md",
+   "topics/practice/prototype_sequence.md"
+  ],
+  "keep": [
+   "topics/revisit/first_passage.md",
+   "topics/coop/patterns.md",
+   "topics/relationships/case.md"
+  ],
+  "heads": [
+   "topics/revisit/region_variation.md",
+   "topics/practice/prototype_sequence.md",
+   "quick.md"
+  ],
+  "semantic": [
+   "topics/expertise/model.md",
+   "topics/playtest/case.md",
+   "topics/choices/pitch.md"
+  ],
+  "digest": "07b7f5b968515df8f9fcdbf91d9072af02f658cde81720477d80eab9da9b4e11",
+  "ms": 613.97
+ },
+ "B07": {
+  "coverage": [
+   "topics/agency/patterns.md",
+   "topics/expertise/model.md",
+   "topics/production/model.md",
+   "topics/revisit/rule_generation.md",
+   "topics/practice/pvp_growth.md",
+   "topics/expertise/README.md",
+   "topics/choices/balance_target.md",
+   "principles/attention.md",
+   "topics/space/README.md",
+   "topics/strategy/model.md",
+   "topics/relationships/README.md",
+   "topics/choices/audience_fit.md"
+  ],
+  "scores": [
+   -0.39745,
+   -2.91971,
+   0.47337,
+   -2.22729,
+   -1.46626,
+   -1.33667,
+   -0.68901,
+   -1.57227,
+   -1.70158,
+   0.06371,
+   -4.09641,
+   -3.7612
+  ],
+  "top": [
+   "topics/production/model.md",
+   "topics/strategy/model.md",
+   "topics/agency/patterns.md"
+  ],
+  "keep": [
+   "topics/agency/patterns.md",
+   "topics/production/model.md",
+   "topics/strategy/model.md"
+  ],
+  "heads": [
+   "topics/practice/pvp_growth.md",
+   "topics/choices/balance_target.md",
+   "principles/attention.md"
+  ],
+  "semantic": [
+   "topics/revisit/rule_generation.md",
+   "topics/practice/pvp_growth.md",
+   "topics/expertise/README.md"
+  ],
+  "digest": "d1de5c4710348d9dd4d78dafd93e57c5d236e78d1fc302c7ea56b5fd47f6d79c",
+  "ms": 544.02
+ },
+ "B08": {
+  "coverage": [
+   "topics/choices/audience_fit.md",
+   "topics/discovery/patterns.md",
+   "topics/coop/patterns.md",
+   "quick.md",
+   "topics/discovery/model.md",
+   "topics/choices/pitch.md",
+   "topics/venue/model.md",
+   "topics/choices/generation_model.md",
+   "topics/loops/README.md",
+   "topics/practice/iteration_plan.md",
+   "topics/revisit/return_window.md",
+   "topics/prototyping/README.md"
+  ],
+  "scores": [
+   -3.98682,
+   1.29516,
+   -3.46219,
+   -3.81858,
+   -3.11588,
+   -2.70544,
+   -3.56947,
+   -3.15131,
+   -2.74292,
+   -0.41861,
+   1.25777,
+   -3.41645
+  ],
+  "top": [
+   "topics/discovery/patterns.md",
+   "topics/revisit/return_window.md",
+   "topics/practice/iteration_plan.md"
+  ],
+  "keep": [
+   "topics/choices/audience_fit.md",
+   "topics/discovery/patterns.md",
+   "topics/revisit/return_window.md"
+  ],
+  "heads": [
+   "topics/venue/model.md",
+   "topics/choices/generation_model.md",
+   "topics/loops/README.md"
+  ],
+  "semantic": [
+   "quick.md",
+   "topics/discovery/model.md",
+   "topics/choices/pitch.md"
+  ],
+  "digest": "75c83ca5e549fcaca3abce76247cb9e632cc11d3866e21efccb14dde02127ab4",
+  "ms": 619.06
+ },
+ "B09": {
+  "coverage": [
+   "topics/revisit/design_sheet.md",
+   "topics/production/patterns.md",
+   "topics/revisit/generated_speech.md",
+   "topics/practice/iteration_plan.md",
+   "topics/coop/model.md",
+   "topics/choices/authority.md",
+   "topics/choices/autotuning.md",
+   "topics/revisit/absolute_reference.md",
+   "topics/coop/case.md",
+   "topics/expertise/case.md",
+   "topics/combat/README.md",
+   "topics/relationships/model.md"
+  ],
+  "scores": [
+   3.48725,
+   0.2928,
+   -7.35357,
+   -2.87149,
+   -2.46911,
+   -1.91784,
+   -1.17403,
+   -6.69051,
+   -4.8786,
+   -8.34977,
+   -8.99039,
+   -3.01569
+  ],
+  "top": [
+   "topics/revisit/design_sheet.md",
+   "topics/production/patterns.md",
+   "topics/choices/autotuning.md"
+  ],
+  "keep": [
+   "topics/revisit/design_sheet.md",
+   "topics/production/patterns.md",
+   "topics/choices/autotuning.md"
+  ],
+  "heads": [
+   "topics/revisit/design_sheet.md",
+   "topics/production/patterns.md",
+   "topics/choices/authority.md"
+  ],
+  "semantic": [
+   "topics/revisit/design_sheet.md",
+   "topics/practice/iteration_plan.md",
+   "topics/coop/model.md"
+  ],
+  "digest": "f4790cecc525ed21f97dca7424db73f98560e7f2f9e14592f5d7ba1ec16ad7a9",
+  "ms": 562.14
+ },
+ "B10": {
+  "coverage": [
+   "topics/combat/case.md",
+   "topics/playtest/model.md",
+   "topics/production/patterns.md",
+   "topics/revisit/generator_audit.md",
+   "topics/revisit/rule_generation.md",
+   "topics/order/case.md",
+   "topics/resources/case.md",
+   "topics/discovery/case.md",
+   "topics/resources/model.md",
+   "topics/space/model.md",
+   "topics/discovery/patterns.md",
+   "topics/damage/model.md"
+  ],
+  "scores": [
+   -3.81364,
+   -3.93858,
+   -3.03723,
+   -2.17411,
+   -4.11586,
+   -4.48619,
+   -1.74625,
+   -4.04821,
+   -2.66914,
+   -2.85408,
+   -5.35716,
+   -7.98304
+  ],
+  "top": [
+   "topics/resources/case.md",
+   "topics/revisit/generator_audit.md",
+   "topics/resources/model.md"
+  ],
+  "keep": [
+   "topics/combat/case.md",
+   "topics/resources/case.md",
+   "topics/revisit/generator_audit.md"
+  ],
+  "heads": [
+   "topics/resources/case.md",
+   "topics/order/case.md",
+   "topics/discovery/case.md"
+  ],
+  "semantic": [
+   "topics/revisit/generator_audit.md",
+   "topics/revisit/rule_generation.md",
+   "topics/order/case.md"
+  ],
+  "digest": "570d5145f2ec19070bbbb21d4c060d930e74102b9f855ffbb35b67c7f6007571",
+  "ms": 668.99
+ },
+ "B11": {
+  "coverage": [
+   "topics/practice/portfolio.md",
+   "topics/discovery/model.md",
+   "topics/relationships/README.md",
+   "topics/experience/README.md",
+   "topics/revisit/design_sheet.md",
+   "topics/playtest/patterns.md",
+   "topics/choices/playable_writing.md",
+   "topics/loops/case.md",
+   "topics/choices/pitch.md",
+   "topics/loops/failure.md",
+   "topics/choices/audience_fit.md",
+   "topics/experience/patterns.md"
+  ],
+  "scores": [
+   1.75717,
+   -4.4127,
+   -2.6086,
+   -3.01091,
+   -1.01563,
+   -4.46909,
+   -3.18525,
+   -5.20652,
+   -1.96316,
+   -0.58545,
+   -4.30926,
+   -1.20791
+  ],
+  "top": [
+   "topics/practice/portfolio.md",
+   "topics/loops/failure.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "keep": [
+   "topics/practice/portfolio.md",
+   "topics/loops/failure.md",
+   "topics/revisit/design_sheet.md"
+  ],
+  "heads": [
+   "topics/practice/portfolio.md",
+   "topics/playtest/patterns.md",
+   "topics/choices/playable_writing.md"
+  ],
+  "semantic": [
+   "topics/experience/README.md",
+   "topics/revisit/design_sheet.md",
+   "topics/practice/portfolio.md"
+  ],
+  "digest": "b36b00103ed6c3a284450d8fc17e39d304f54d42e13f5284520f70a777a3b6b8",
+  "ms": 497.45
+ },
+ "B12": {
+  "coverage": [
+   "topics/practice/generator_responsibility.md",
+   "topics/discovery/case.md",
+   "topics/atmosphere/case.md",
+   "topics/revisit/actor_affordance.md",
+   "topics/practice/story_structure.md",
+   "threads.md",
+   "topics/strategy/case.md",
+   "topics/choices/authorship.md",
+   "topics/revisit/procedural_audio.md",
+   "topics/order/case.md",
+   "topics/revisit/generative_art.md",
+   "topics/practice/pvp_growth.md"
+  ],
+  "scores": [
+   0.84745,
+   -2.00924,
+   0.33611,
+   -0.69148,
+   1.70927,
+   -1.81324,
+   -1.16655,
+   -2.74009,
+   -0.71729,
+   -1.56221,
+   -4.75833,
+   -6.91563
+  ],
+  "top": [
+   "topics/practice/story_structure.md",
+   "topics/practice/generator_responsibility.md",
+   "topics/atmosphere/case.md"
+  ],
+  "keep": [
+   "topics/practice/generator_responsibility.md",
+   "topics/practice/story_structure.md",
+   "topics/atmosphere/case.md"
+  ],
+  "heads": [
+   "topics/revisit/actor_affordance.md",
+   "topics/practice/story_structure.md",
+   "topics/strategy/case.md"
+  ],
+  "semantic": [
+   "topics/revisit/actor_affordance.md",
+   "topics/practice/story_structure.md",
+   "threads.md"
+  ],
+  "digest": "ac4905f88c7650c0bf3424d880b8ccf3fc0f546d1726fa9d808ae5b4d7c0b78b",
+  "ms": 682.96
+ },
+ "Y13": {
+  "coverage": [
+   "topics/choices/audience_fit.md",
+   "topics/expertise/patterns.md",
+   "topics/loops/model.md",
+   "topics/production/model.md",
+   "topics/resources/model.md",
+   "topics/trade/case.md",
+   "topics/production/patterns.md",
+   "topics/agency/patterns.md",
+   "topics/revisit/return_window.md",
+   "topics/combat/model.md",
+   "topics/revisit/content_tools.md",
+   "topics/damage/case.md"
+  ],
+  "scores": [
+   -2.87571,
+   -6.76711,
+   -7.18927,
+   -1.94081,
+   -3.04982,
+   -4.97727,
+   -4.19648,
+   -5.58426,
+   -7.75823,
+   -7.033,
+   -5.52909,
+   -3.74085
+  ],
+  "top": [
+   "topics/production/model.md",
+   "topics/choices/audience_fit.md",
+   "topics/resources/model.md"
+  ],
+  "keep": [
+   "topics/choices/audience_fit.md",
+   "topics/production/model.md",
+   "topics/resources/model.md"
+  ],
+  "heads": [
+   "topics/production/patterns.md",
+   "topics/choices/audience_fit.md",
+   "topics/agency/patterns.md"
+  ],
+  "semantic": [
+   "topics/production/model.md",
+   "topics/resources/model.md",
+   "topics/trade/case.md"
+  ],
+  "digest": "eae5d88fb0fb8fabbdabeded10951e28efd597e878766ba5f2387ad6727f9f08",
+  "ms": 659.68
+ },
+ "Y14": {
+  "coverage": [
+   "topics/venue/model.md",
+   "topics/atmosphere/patterns.md",
+   "topics/space/patterns.md",
+   "topics/expertise/improvement.md",
+   "topics/revisit/turn_simulation.md",
+   "topics/playtest/model.md",
+   "topics/discovery/case.md",
+   "topics/space/case.md",
+   "topics/interface/model.md",
+   "topics/experience/case.md",
+   "topics/choices/audience_fit.md",
+   "topics/expertise/patterns.md"
+  ],
+  "scores": [
+   -4.69573,
+   -6.93492,
+   -4.32388,
+   -6.69343,
+   -9.5762,
+   -6.77621,
+   -6.43227,
+   -5.90129,
+   -5.24974,
+   -8.65849,
+   -6.02288,
+   -7.57688
+  ],
+  "top": [
+   "topics/space/patterns.md",
+   "topics/venue/model.md",
+   "topics/interface/model.md"
+  ],
+  "keep": [
+   "topics/venue/model.md",
+   "topics/space/patterns.md",
+   "topics/interface/model.md"
+  ],
+  "heads": [
+   "topics/discovery/case.md",
+   "topics/space/case.md",
+   "topics/interface/model.md"
+  ],
+  "semantic": [
+   "topics/expertise/improvement.md",
+   "topics/revisit/turn_simulation.md",
+   "topics/playtest/model.md"
+  ],
+  "digest": "6fe206a706f30e6487d83d22672c9f99dcd850e4828d0ba578214f8e4c8f2c2e",
+  "ms": 534.47
+ },
+ "Y15": {
+  "coverage": [
+   "topics/resources/patterns.md",
+   "topics/loops/model.md",
+   "topics/revisit/region_variation.md",
+   "topics/loops/failure.md",
+   "principles/attention.md",
+   "topics/revisit/generator_audit.md",
+   "topics/loops/README.md",
+   "topics/prototyping/patterns.md",
+   "topics/relationships/model.md",
+   "topics/order/patterns.md",
+   "topics/space/model.md",
+   "topics/resources/model.md"
+  ],
+  "scores": [
+   -0.12422,
+   -6.58108,
+   -7.21348,
+   -10.13589,
+   -7.91934,
+   -5.48251,
+   -2.04463,
+   -6.21946,
+   -1.84995,
+   -3.15287,
+   -10.18157,
+   -2.01879
+  ],
+  "top": [
+   "topics/resources/patterns.md",
+   "topics/relationships/model.md",
+   "topics/resources/model.md"
+  ],
+  "keep": [
+   "topics/resources/patterns.md",
+   "topics/relationships/model.md",
+   "topics/resources/model.md"
+  ],
+  "heads": [
+   "topics/revisit/generator_audit.md",
+   "topics/loops/README.md",
+   "topics/prototyping/patterns.md"
+  ],
+  "semantic": [
+   "topics/resources/patterns.md",
+   "topics/loops/failure.md",
+   "principles/attention.md"
+  ],
+  "digest": "f4cba17026a17f8a1afa1b39d0bcfa33b1e8350c236bdc17edc68a134d97385e",
+  "ms": 533.56
+ },
+ "Y16": {
+  "coverage": [
+   "topics/relationships/patterns.md",
+   "topics/loops/case.md",
+   "topics/interface/patterns.md",
+   "topics/trade/README.md",
+   "topics/discovery/model.md",
+   "topics/trade/case.md",
+   "topics/revisit/generator_audit.md",
+   "topics/trade/model.md",
+   "topics/choices/authorship.md",
+   "topics/resources/patterns.md",
+   "topics/choices/audience_fit.md",
+   "topics/trade/patterns.md"
+  ],
+  "scores": [
+   -3.65379,
+   -0.2443,
+   -4.82758,
+   -4.00592,
+   -4.15289,
+   -5.69162,
+   -7.28796,
+   -4.94259,
+   -4.45638,
+   -4.17618,
+   -5.44052,
+   -3.80813
+  ],
+  "top": [
+   "topics/loops/case.md",
+   "topics/relationships/patterns.md",
+   "topics/trade/patterns.md"
+  ],
+  "keep": [
+   "topics/relationships/patterns.md",
+   "topics/loops/case.md",
+   "topics/trade/patterns.md"
+  ],
+  "heads": [
+   "topics/trade/README.md",
+   "topics/revisit/generator_audit.md",
+   "topics/trade/model.md"
+  ],
+  "semantic": [
+   "topics/trade/README.md",
+   "topics/discovery/model.md",
+   "topics/trade/case.md"
+  ],
+  "digest": "dc67515f68cb6390808d35198f094685694d11d9ec67b5874c6c16b24b87c378",
+  "ms": 638.78
+ }
+}

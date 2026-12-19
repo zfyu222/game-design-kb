@@ -1,0 +1,20 @@
+{
+  "code": 0,
+  "seconds": 47.2,
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "usage": {
+    "input_tokens": 12787,
+    "output_tokens": 7846,
+    "cache_read_tokens": 0,
+    "total_tokens": 20633
+  },
+  "tools": [],
+  "prompt_hash": "57f93fbeea6f0b081f87c216e38806b7fff865bfbddfcdd99a42c1248debdc53",
+  "response_hash": "55e84d47d674874ffdf5109a9723f234924bbf2647407a78ca28fba968820946",
+  "chars": {
+    "小岛": 250,
+    "石桥": 223,
+    "镖局": 265
+  }
+}

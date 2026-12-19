@@ -1,0 +1,46 @@
+{
+  "prompt": "93c3923287c6d8ce34925ebb02a4bee61165f92d905d26bbb558901560b36c65",
+  "response": "307eab655d4aee48cc2e7b00f6265e97d46060bbf8bf905731430b6aa91a3597",
+  "reads": [
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/core.md",
+      "sha256": "8b79bfbb5f1e342025db1b55f3452b54bb15a62a9f5f0ab27d78c132e2b5267d",
+      "example": false,
+      "added": false
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/topics/agency/patterns.md",
+      "sha256": "d4bc4b41527d887f9b0c8a710ecf0906591ea3be6fc1257ab3fc283f61985ead",
+      "example": true,
+      "added": false
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/principles/consequences.md",
+      "sha256": "b1e82bcc996db7d88e4a1b4c0d650633816f4d37fbea5e8c7764c2d22c0cbfb9",
+      "example": false,
+      "added": false
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/principles/agency.md",
+      "sha256": "e9af2789bd34088773a3371dc192b5583b25ec7bacdcb10c07ac106e04df9703",
+      "example": false,
+      "added": false
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/topics/agency/radio.md",
+      "sha256": "724f309aa0c26f213933d2046d41dc78f964afa6401c90db5e8ec3a7878598ed",
+      "example": false,
+      "added": false
+    }
+  ]
+}

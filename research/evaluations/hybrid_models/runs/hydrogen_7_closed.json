@@ -1,0 +1,26 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 7,
+  "task_name": "香铺",
+  "task_type": "研究",
+  "method": "closed",
+  "steps": [
+    {
+      "step": "draft",
+      "seconds": 13.3,
+      "usage": {
+        "input_tokens": 11875,
+        "output_tokens": 1492,
+        "cache_read_tokens": 0,
+        "total_tokens": 13367
+      },
+      "errors": []
+    }
+  ],
+  "draft": "**今日结论**\n暂时不能给招牌记功。表面看乙版次日买香率更高（30% vs 20%），但同时混入了三个干扰项：渠道不同、次日送券刺激回头、以及换了招牌；且乙版仅60人，样本偏小，无法把功劳算在招牌上。\n\n**低成本复测**\n1. **同渠道分流**：从同一渠道取新玩家，随机均分A、B两组（每组约100人）。\n2. **单变量对照**：两组均取消次日送券（或给完全一样的券），唯一区别是A组用旧招牌、B组用新招牌。\n3. **拍板标准**：统计首日到店玩家“隔天回来买香”的比例。B组明显高于A组才确认招牌有效并推广；若持平或更低，说明之前起作用的是送券或渠道，无需换招牌。",
+  "draft_chars": 277,
+  "draft_sha256": "ec37c6b8241ad9acd9314b2cb844e13a0b673c8881d5216a2fea3f7d02857482",
+  "total_seconds": 13.3
+}

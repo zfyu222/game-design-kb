@@ -1,0 +1,10 @@
+{
+ "model": "gemini-4-hydrogen",
+ "effort": "medium",
+ "prompt": "016a7c0744a456eda5f49811f3e38df5effcffd0e96e5a6243b507d199bc3429",
+ "chars": 2782,
+ "errors": [],
+ "picks": [],
+ "reply": "[]\n",
+ "seconds": 10.4
+}

@@ -1,0 +1,4 @@
+{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
+{"args": ["read", "knowledge_base/design/README.md", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 7605, "sha": "6227d592ee1785ada80ffe04162493f5ce00e68371bd4cd46125e887ee29ff87"}
+{"args": ["read", "knowledge_base/design/common/threads.md", "knowledge_base/design/common/invention.md"], "length": 3805, "sha": "67124835d2d245a4a4f4b17014c40e1be67ed2bf5654eb803ab3cc74ce63af84"}
+{"args": ["read", "knowledge_base/design/project/experience.md", "knowledge_base/design/common/quick.md"], "length": 4103, "sha": "f35cda7c3bba6f574ccfdf6c2adfe027e00e825a05169aa435fe4379b560b09f"}

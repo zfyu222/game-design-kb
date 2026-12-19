@@ -1,0 +1,30 @@
+// 生成可单独离线打开的初见页。不带主持说明、对照排演页和任何试玩记录。
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const {createHash} = require('node:crypto');
+const assert = require('node:assert/strict');
+const source = path.resolve(__dirname,'../../project/whistle');
+const out = path.resolve(__dirname,'../../../../exports');
+const read = file => fs.readFileSync(path.join(source,file),'utf8').replaceAll('\r\n','\n');
+const digest = (s,as='base64') => createHash('sha256').update(s).digest(as);
+const css=[], js=[];
+const html=read('trial.html')
+  .replace(/<link rel="stylesheet" href="([\w.-]+\.css)">/g,(_,f)=>{css.push(f);return '';})
+  .replace(/<script src="([\w.-]+\.js)" defer><\/script>/g,(_,f)=>{js.push(f);return '';});
+assert.deepEqual(css,['style.css','trial.css']);
+assert.deepEqual(js,['rules.js','trial-model.js','trial.js']);
+const styles=css.map(read).join('\n');
+const scripts=js.map(read).join('\n');
+assert(!/<\/style/i.test(styles) && !/<\/script/i.test(scripts));
+const single=html
+  .replace("style-src 'self'", "style-src 'sha256-"+digest(styles)+"'")
+  .replace("script-src 'self'", "script-src 'sha256-"+digest(scripts)+"'")
+  .replace('</head>',()=>'<style>'+styles+'</style>\n</head>')
+  .replace('</body>',()=>'<script>'+scripts+'</script>\n</body>');
+assert(single.includes("connect-src 'none'") && !/<(?:script|link)\b[^>]+(?:src|href)=/i.test(single));
+fs.mkdirSync(out,{recursive:true});
+const file=path.join(out,'换岗之前-'+digest(single,'hex').slice(0,8)+'.html');
+if (fs.existsSync(file)) assert.equal(fs.readFileSync(file,'utf8'),single,'已有同名文件，未覆盖');
+else fs.writeFileSync(file,single,{flag:'wx'});
+console.log(file);

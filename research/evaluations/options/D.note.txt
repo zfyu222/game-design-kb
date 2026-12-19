@@ -1,0 +1,2 @@
+common/invention.md 让昨晚的决定留下早晨能用的东西，站台上兜里装着整包面包或一袋碎渣。
+common/topics/relationships/patterns.md 让桃子两次摊开手，玩家能照老规矩分面包，也能把手放上去。

@@ -1,0 +1,34 @@
+{
+  "G": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "mode": "structured",
+    "taskId": "task_896467734828",
+    "dispatchId": "ctx_061d62315422",
+    "state": "ready"
+  },
+  "A": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "mode": "structured",
+    "taskId": "task_184753c8f900",
+    "dispatchId": "ctx_a98536e5530f",
+    "state": "ready"
+  },
+  "C": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "mode": "structured",
+    "taskId": "task_8c78a2597da8",
+    "dispatchId": "ctx_41cd0fa03947",
+    "state": "ready"
+  },
+  "H": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "mode": "structured",
+    "taskId": "task_7d6241b938e5",
+    "dispatchId": "ctx_c44fd775d026",
+    "state": "ready"
+  }
+}

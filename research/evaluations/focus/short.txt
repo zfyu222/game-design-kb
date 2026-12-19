@@ -1,0 +1,15 @@
+# 按手头的决定找一页
+
+先挑最影响决定的一页，够用就停。有疑问再看[完整导读](guide.md)或[术语表](glossary.md)。
+
+| 想判断什么 | 从哪里读起 |
+| --- | --- |
+| 核心体验和动机 | [取舍](topics/experience/model.md) · [回访](topics/revisit/return_reasons.md) |
+| 规则和系统 | [新增操作](topics/agency/options.md) · [反馈回路](principles/feedback.md) |
+| 策略和数值 | [对手应变](topics/strategy/model.md) · [伤害分布](topics/damage/model.md) |
+| 经济和成长 | [交易与定价](topics/trade/patterns.md) · [如何学会](topics/expertise/improvement.md) |
+| 战斗和关卡 | [出招时机](topics/combat/model.md) · [去路与回程](topics/space/model.md) |
+| 任务和角色 | [任务联系](threads.md) · [先后顺序](topics/order/patterns.md) · [人物知情](topics/agency/patterns.md) |
+| 界面和多人 | [操作反馈](topics/interface/model.md) · [分工](topics/coop/patterns.md) |
+| 原型和制作 | [先试什么](topics/prototyping/patterns.md) · [删减范围](topics/production/model.md) |
+| 试玩和研究 | [比较版本](topics/playtest/model.md) · [怎样观察](topics/playtest/patterns.md) · [换题验证](topics/loops/patterns.md) |

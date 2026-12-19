@@ -1,0 +1,35 @@
+{
+ "B": {
+  "model": "deepseek-v4.1-flash",
+  "timeout_seconds": 1200,
+  "result": false,
+  "reads": [
+   "AGENTS.md",
+   "knowledge_base/design/README.md",
+   "knowledge_base/design/common/core.md",
+   "knowledge_base/design/research/wiki/index.md",
+   "knowledge_base/design/common/README.md",
+   "knowledge_base/design/research/wiki/cases/message.md",
+   "knowledge_base/design/research/wiki/cases/jobs.md",
+   "knowledge_base/design/common/topics/order/patterns.md",
+   "knowledge_base/design/common/topics/agency/model.md",
+   "knowledge_base/design/common/topics/agency/patterns.md",
+   "knowledge_base/design/common/principles/consequences.md"
+  ],
+  "prompt": "4ebd46398ca8d3cce5ced8fdbd3167ad43d793c4ee0fd875577fe19b9d3b96ed"
+ },
+ "F": {
+  "model": "deepseek-v4.1-flash",
+  "timeout_seconds": 1200,
+  "result": false,
+  "reads": [
+   "AGENTS.md",
+   "knowledge_base/design/README.md",
+   "knowledge_base/design/common/core.md",
+   "knowledge_base/design/common/README.md",
+   "knowledge_base/design/common/principles/consequences.md",
+   "knowledge_base/design/common/principles/agency.md"
+  ],
+  "prompt": "cfe2e9ef5adbb738653598fef8d244fb2767cbd3a28ef05891e9c6ad62404c6d"
+ }
+}

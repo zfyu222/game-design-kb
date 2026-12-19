@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>押镖过山 · 决策与策略</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#1a3736;--jade:#126356;--red:#a03927;--line:#dedbca}
+body{margin:0;background:#f4f0e4;color:var(--ink);font:16px/1.6 "Microsoft YaHei",sans-serif}
+main{max-width:1040px;margin:26px auto;padding:0 16px}
+header{position:relative;background:#153e3c;border-radius:18px;overflow:hidden;padding:24px 28px;color:#fff8e2}
+header div{position:relative;max-width:71%}
+svg{position:absolute;right:0;bottom:0;width:47%;height:auto}
+small{color:#ffdb91;letter-spacing:.12em}
+h1,h2,p{margin:0}h1{font:700 clamp(28px,3.6vw,40px)/1.5 SimSun,serif;letter-spacing:.06em}h2{font-size:18px}
+.bar,article{background:#fffef8;border-radius:16px;border:1px solid var(--line);padding:20px}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;margin:16px 0;padding:14px 18px}
+.group,.pair{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.group span{font-size:14px;font-weight:bold;margin-right:4px}
+button{font:inherit;font-size:15px;border:1px solid #d9d9ca;background:#f8f7ee;padding:7px 12px;border-radius:9px;color:var(--ink);cursor:pointer}
+button:hover{border-color:#167464}button[aria-pressed=true],#solve{background:var(--jade);color:white;border-color:var(--jade)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ce611b;outline-offset:3px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+table{width:100%;text-align:center;margin:10px 0;border-collapse:separate;border-spacing:4px;table-layout:fixed}
+th{font-weight:500;font-size:15px}td{background:#f1efdf;border-radius:8px;padding:6px 0}
+td b{font-size:23px}td span{display:block;font-size:13px}
+td.win{color:#fff;background:#176456}
+label{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-weight:bold}
+output{font-size:21px;font-variant-numeric:tabular-nums}
+input{width:100%;margin:3px 0;accent-color:var(--jade);height:23px;cursor:pointer}
+#q{accent-color:var(--red)}#qVal{color:var(--red)}
+.explain{font-size:14px;color:#475b50}
+#controls{margin-top:16px}
+#summary{background:#f8edcc;border-radius:12px;padding:12px 16px;margin-top:12px}
+#total{font-size:25px;font-weight:bold;color:#8a351c}
+#result{font-size:15px}
+#sequence p{margin:14px 0}
+#sequence p:first-child{border-left:4px solid #b74328;padding:10px 14px;background:#faf1dd}
+details{margin-top:14px;font-size:15px}summary{cursor:pointer;font-weight:bold}
+details p{margin:8px 0}footer{margin:12px 2px;color:#4d6155;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:820px){.grid{grid-template-columns:1fr}header div{max-width:84%}.bar{justify-content:start}header{padding:18px}svg{opacity:.42}}
+@media(max-width:510px){main{padding:0 10px;margin:12px auto}header div{max-width:100%}svg{opacity:.23}.grid{gap:10px}.bar,article{padding:13px}.bar{margin:10px 0;gap:10px}.group span{width:100%}button{font-size:14px;padding:7px 9px}th{font-size:14px}td b{font-size:20px}.group{gap:5px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 480 158" aria-hidden="true">
+<circle cx="354" cy="58" r="37" fill="#edb866"/>
+<path fill="#4a7361" d="M0 158 162 98 218 47 253 67 282 26 337 92 411 60 480 6V158"/>
+<path fill="#325c51" d="M67 158 200 92 247 107 305 71 338 102 414 76 480 104V158"/>
+<path fill="#224e48" d="M0 158 253 117 286 132 395 83 480 124V158"/>
+<path d="M315 158Q410 127 339 121T391 92" fill="none" stroke="#efd499" stroke-width="5"/>
+<path fill="#102e2c" d="M249 117h75l-14-6-19-15-4-9-4 9-19 15zm13 1v13h5v-11h40v11h5v-13zm157 20h8V86l19 35-12-3 20 18zm-23-8 13-31 14 30z"/>
+</svg>
+<div><small>决策与策略　/　双人推演</small>
+<h1>押镖过山</h1>
+<p>镖师想多送几箱，山贼想让他少送几箱。每趟各选一条路，一旦选定就不能改。谁先亮出自己的决定？</p></div>
+</header>
+<div class="bar">
+<div class="group" role="group" aria-label="亮牌顺序"><span>亮牌顺序</span>
+<button id="together" aria-pressed="true">同时亮牌</button><button id="courier" aria-pressed="false">镖师先亮</button><button id="guard" aria-pressed="false">山贼先亮</button></div>
+<div class="group" role="group" aria-label="大道畅通时送达箱数"><span>大道畅通</span>
+<button id="eight" aria-pressed="true">8 箱</button><button id="six" aria-pressed="false">6 箱</button></div>
+</div>
+<div class="grid">
+<article>
+<h2>每趟能送到几箱？</h2>
+<table aria-label="镖师送到的箱数">
+<thead><tr><th>镖师 ↓</th><th>守大道</th><th>守小路</th></tr></thead>
+<tbody>
+<tr><th>走大道</th><td><b>2</b> 箱<span id="f0"></span></td><td><b id="payload">8</b> 箱<span id="f1"></span></td></tr>
+<tr><th>走小路</th><td><b>4</b> 箱<span id="f2"></span></td><td><b>0</b> 箱<span id="f3"></span></td></tr>
+</tbody>
+</table>
+<p id="note" class="explain"></p>
+<div id="summary" aria-live="polite"><div id="total"></div><p id="result"></p></div>
+</article>
+<article>
+<h2 id="title">换个打法，能更划算吗？</h2>
+<div id="sim">
+<label for="p">镖师走大道的概率 <output for="p" id="pVal"></output></label>
+<input id="p" type="range" min="0" max="100" step="5" value="80">
+<p class="explain" id="guardReply"></p>
+<label for="q">山贼守大道的概率 <output for="q" id="qVal"></output></label>
+<input id="q" type="range" min="0" max="100" step="5" value="80">
+<p class="explain" id="courierReply"></p>
+<div class="pair" id="controls"><button id="solve">试试均衡比例</button><button id="reset">两边都选 80%</button></div>
+</div>
+<div id="sequence" hidden><p id="first"></p><p id="second"></p><p id="last"></p></div>
+</article>
+</div>
+<details><summary>练一遍　削弱大道后，镖师会走得更少吗？</summary>
+<p>选「同时亮牌」和「8 箱」，点「试试均衡比例」。记下两个百分比。只改成「6 箱」，先看山贼照旧埋伏时镖师想走哪边。再点一次「试试均衡比例」。</p>
+<p>原来是镖师 40%、山贼 80%。削弱后，面对原来的守法，镖师更想走小路。两边重新达到均衡时，镖师却有 50% 的概率走大道，山贼有 75% 的概率守大道。试试让镖师先亮牌，改箱数还有用吗？</p>
+</details>
+<footer>虚构算例。每趟重新备货。按概率分别独立选路，或让后选者看清再选。这里计算规则下的结果，未采集玩家数据。</footer>
+</main>
+<script id="rules">
+function duel(c,p,q){
+ // 概率用百分数整数表示，先用整数比较，显示时再换算成箱数。
+ const main=2*q+c*(100-q), side=4*q;
+ const blockMain=2*p+4*(100-p), blockSide=c*p;
+ const moves=main===side?'平':main>side?'大道':'小路';
+ const guards=blockMain===blockSide?'平':blockMain<blockSide?'大道':'小路';
+ return {main:main/100,side:side/100,blockMain:blockMain/100,blockSide:blockSide/100,
+  moves,guards,avg:(p*main+(100-p)*side)/10000,
+  cells:[p*q,p*(100-q),(100-p)*q,(100-p)*(100-q)].map(n=>n/100)};
+}
+function mix(c){return [400/(c+2),100*c/(c+2)]}
+function reveal(c,who){
+ const grid=[2,c,4,0];
+ const first=who==='courier';
+ const pairs=first?[[0,1],[2,3]]:[[0,2],[1,3]];
+ const replies=pairs.map(([a,b])=>(first?grid[a]<=grid[b]:grid[a]>=grid[b])?a:b);
+ const [a,b]=replies;
+ const best=first?(grid[a]>=grid[b]?a:b):(grid[a]<=grid[b]?a:b);
+ return {replies,best,score:grid[best]};
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const modes=['together','courier','guard'];
+let mode='together',cargo=8;
+function render(){
+ const sim=mode==='together',p=+$('p').value,q=+$('q').value;
+ for(const id of modes)$(id).setAttribute('aria-pressed',String(id===mode));
+ $('eight').setAttribute('aria-pressed',String(cargo===8));
+ $('six').setAttribute('aria-pressed',String(cargo===6));
+ $('payload').textContent=cargo;
+ $('sim').hidden=!sim;$('sequence').hidden=sim;
+ const d=duel(cargo,p,q),s=sim?null:reveal(cargo,mode);
+ for(let i=0;i<4;i++){
+  const cell=$('f'+i);
+  cell.parentElement.classList.toggle('win',!sim&&s.best===i);
+  cell.textContent=sim?d.cells[i]+'%':i===s.best?'最终选择':s.replies.includes(i)?'另一种开局':'';
+ }
+ if(sim){
+  $('title').textContent='换个打法，能更划算吗？';
+  $('note').textContent='每格下方是两人这样搭配的概率。各自选定再亮牌，剩下的概率都给小路。';
+  $('pVal').textContent=p+'%';$('qVal').textContent=q+'%';
+  $('guardReply').textContent='按这个走法，山贼守大道平均漏 '+d.blockMain+' 箱，守小路漏 '+d.blockSide+' 箱。';
+  $('courierReply').textContent='按这个守法，镖师走大道平均送 '+d.main+' 箱，走小路送 '+d.side+' 箱。';
+  $('total').textContent='平均送达 '+d.avg+' 箱';
+  $('result').textContent=d.moves==='平'&&d.guards==='平'?'达到均衡。只要对方不改，谁单独换打法都占不到更多便宜。':
+   '假如对方不变，'+(d.moves==='平'?'镖师走哪边都一样':'镖师走'+d.moves+'送得多')+'，'+(d.guards==='平'?'山贼守哪边都一样':'山贼守'+d.guards+'漏得少')+'。';
+ }else{
+  const lead=mode==='courier';
+  $('note').textContent='先选的人不能再改。表中标出的两格是后选者看到每种开局时的最佳回应。';
+  $('total').textContent='送达 '+s.score+' 箱';
+  $('result').textContent=lead?'镖师走大道，山贼守大道。调整大道畅通时的货量影响不到这一格。':'山贼守大道，镖师走小路。早知道对方守哪边，镖师就能绕开。';
+  $('title').textContent=lead?'镖师先亮出路线':'山贼先亮出埋伏点';
+  $('first').textContent=lead?'镖师走大道，山贼就守大道，还能送到 2 箱。':'山贼守大道，镖师就走小路，送到 4 箱。';
+  $('second').textContent=lead?'镖师走小路，山贼就守小路，一箱也送不到。':'山贼守小路，镖师就走大道，送到 '+cargo+' 箱。';
+  $('last').textContent=lead?'两条路都躲不开，镖师会选保得住两箱的大道。':'两条路都堵不住，山贼会守大道，让镖师只能送四箱。';
+ }
+}
+for(const id of modes)$(id).onclick=()=>{mode=id;render()};
+$('six').onclick=()=>{cargo=6;render()};$('eight').onclick=()=>{cargo=8;render()};
+$('p').oninput=$('q').oninput=render;
+$('solve').onclick=()=>{[$('p').value,$('q').value]=mix(cargo);render()};
+$('reset').onclick=()=>{$('p').value=$('q').value=80;render()};
+render();
+</script>
+</body>
+</html>

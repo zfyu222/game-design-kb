@@ -1,0 +1,3 @@
+{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
+{"args": ["read", "AGENTS.md", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 3275, "sha": "966575da088d4238d7078132f06fb4aa62610fcd0629a9e546536ce5ac02d29c"}
+{"args": ["read", "knowledge_base/design/common/topics/relationships/patterns.md#一个相处的小动作"], "length": 683, "sha": "8cb9529a0e34436795618d13e553d1435bb07da5d3354ff91b5abdcccbdff6cb"}

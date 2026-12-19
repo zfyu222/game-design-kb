@@ -1,0 +1,78 @@
+{
+  "code": 0,
+  "seconds": 825.8,
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "reverse": true,
+  "condition": "o",
+  "tools": [
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/core.md",
+      "sha256": "1a775548858cfab82dceb90dc6bc023d1690ecafd08b2ae99ec46ced305e6ac8",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/consequences.md",
+      "sha256": "b1e82bcc996db7d88e4a1b4c0d650633816f4d37fbea5e8c7764c2d22c0cbfb9",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/expectation.md",
+      "sha256": "91a11603d1e30c7af8979693f275c779f8cd46f465061873ed4251259b9b901e",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/agency.md",
+      "sha256": "e9af2789bd34088773a3371dc192b5583b25ec7bacdcb10c07ac106e04df9703",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/order/model.md",
+      "sha256": "14ee01ae037cbe72328f14a616a7801157108e6115204882783344b6b238ef19",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/order/patterns.md",
+      "sha256": "7ff3b6d27ced5ba7cf930ecd52e73452356661894989c7ff194c7d2eecd04ee8",
+      "example": false
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/agency/patterns.md",
+      "sha256": "bbdafc61f62897a7b37d3663fbf488afeaa67d5410fd445291f7ee302cea2e89",
+      "offset": 55,
+      "limit": 40,
+      "example": false
+    }
+  ],
+  "prompt": "d3775c53ea5a50bd51c87871cdba76992225f55ab73621ced8c0ab090698002f",
+  "lengths": {
+    "渡船": 235,
+    "修琴": 221,
+    "镖局": 320
+  },
+  "response": "29c37cd04518d2801844da50a4b703ce3a6cb8b6d36c9fe6fdf7ed37dd9d9637"
+}

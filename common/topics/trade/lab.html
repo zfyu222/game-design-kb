@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收工前的生意 · 交易与定价</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#163c32;--teal:#116952;--blue:#294e81;--line:#d9ded4;--soft:#596961}
+body{margin:0;color:var(--ink);background:#f4f3eb;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1050px,93%);margin:30px auto 50px}
+header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 32px;color:#fff9e5;background:#143f35;border-radius:18px}
+header span{letter-spacing:.16em;color:#efcf88;font-size:13px}
+h1{font-size:clamp(27px,4vw,38px);margin:5px 0 0;letter-spacing:.04em;font-family:serif}
+h2{font-size:19px;margin:0 0 9px}
+p{margin:5px 0}svg{width:238px;max-width:30%}
+button,select{color:var(--ink);background:white;font:inherit;border:1px solid #b1c1b7;border-radius:8px;cursor:pointer;padding:6px 13px}
+button:hover{background:#e4eee3}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b85b24;outline-offset:3px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:18px 0}
+nav b{margin-right:6px}nav button:last-child{margin-left:auto}
+.grid{display:grid;grid-template-columns:260px 1fr;gap:16px}
+section,aside{padding:22px 24px;border:1px solid var(--line);border-radius:15px;background:#fffefa;min-width:0}
+label{display:block;margin:15px 0 4px}output{float:right;color:var(--teal);font-weight:bold}
+input,select{width:100%;accent-color:var(--teal);margin:0}
+input{display:block;cursor:pointer}
+small,footer,.sub{font-size:14px;color:var(--soft)}
+small{display:block;margin-top:14px}
+.result{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.result h2{margin:0;font-size:24px}.amount{font-size:24px;color:var(--teal);white-space:nowrap}
+.plan{margin-top:16px}.label{display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.track{display:flex;gap:3px;background:#f0f0e9;border-radius:7px;overflow:hidden;margin-top:6px}
+.track div{min-width:0;padding:6px 0;text-align:center;font-size:14px;line-height:1.45;color:white}
+.track b{display:block;font-weight:500;font-size:13px}.tea{background:var(--teal)}.mail{background:var(--blue)}.track .idle{color:var(--soft);margin:auto}
+.line{padding-top:16px;border-top:1px solid var(--line);margin-top:19px}
+#detail{background:#f3f1e3;border-radius:9px;padding:12px 15px;margin-top:14px}
+footer{padding:17px 0}
+@media(max-width:820px){.grid{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px}aside h2,aside small{grid-column:1/-1}aside small,label{margin-top:5px}nav button:last-child{margin:0}}
+@media(max-width:520px){header,aside,section{padding:16px}main{margin-top:12px}header svg,nav b{display:none}button{font-size:14px;padding:6px 8px}nav{gap:5px}.track div,.track b{font-size:12px}.label,.result h2,.amount{font-size:16px}aside{gap:9px 12px}select{padding:5px 3px}body{font-size:15px}}
+</style></head>
+<body><main><header><div><span>经济设计　/　动手算一算</span><h1>收工前的生意</h1><p>你有一辆车。先运茶，还是先送信？</p></div>
+<svg viewBox="0 0 250 110" aria-hidden="true"><circle cx="193" cy="34" r="27" fill="#efcb82"/><path d="M4 89 Q38 6 114 65 Q155 91 194 59 Q220 37 250 63V99H4" fill="#377864"/><path d="M0 93Q65 52 123 77T250 69V99H0" fill="#60957a"/><g fill="#db9f5b" stroke="#ffe1a6" stroke-width="2"><path d="M58 69V44H94V69ZM94 69V44H130V69ZM76 44V19H112V44Z"/><path d="M58 44L94 69M94 44L58 69M94 44L130 69M130 44L94 69M76 44L112 19M76 19L112 44"/><path d="M45 71H142L176 58" stroke-width="5"/></g><circle cx="93" cy="83" r="15" stroke="#efd79e" fill="#143f35" stroke-width="4"/><circle cx="93" cy="83" r="4" fill="#efd79e"/></svg></header>
+<nav aria-label="试试这些条件"><b>试一试</b><button id="short">只剩 4 小时</button><button id="less">少 1 块本金</button><button id="limit">整晚收 4 箱</button><button id="reset">恢复初始值</button></nav>
+<div class="grid"><aside><h2>开工时的条件</h2>
+<div><label for="hours">剩余时间 <output id="vh"></output></label><input type="range" id="hours" min="2" max="9" value="6"></div>
+<div><label for="cash">本钱 <output id="vc"></output></label><input type="range" id="cash" min="0" max="65" value="46"></div>
+<div><label for="cap">车上货位 <output id="vk"></output></label><input type="range" id="cap" min="1" max="5" value="4"></div>
+<div><label for="price">每箱卖价 <output id="vp"></output></label><input type="range" id="price" min="9" max="21" value="16"></div>
+<div><label for="fee">每趟运费 <output id="vf"></output></label><input type="range" id="fee" min="0" max="12" value="6"></div>
+<div><label for="quota">买家整晚收货</label><select id="quota"><option value="99">不限量</option><option value="0">不收</option><option value="4">最多 4 箱</option><option value="7">最多 7 箱</option></select></div>
+<small>运茶每箱进价 10 块，先付货款和运费，3 小时后收钱。送信不用垫钱，2 小时后拿 11 块。两种活都含回程，不能同时接。可提前收工，准点回来也算。</small></aside>
+<section aria-live="polite"><div class="result"><h2 id="winner"></h2><strong class="amount" id="total"></strong></div>
+<p class="sub" id="summary"></p><div id="bars"></div>
+<div class="line"><h2>钱是怎么变的</h2><p id="ledger"></p></div>
+<div id="detail"></div></section></div>
+<footer>宽度表示耗时。茶叶现货充足，只运肯定能卖掉的整箱。所有安排都允许停工。只比较收工时的现金，同额时展示其中一条。按钮从初始条件出发，滑块可以叠加调整。</footer>
+</main>
+<script id="math">
+function solve({hours,cash,cap,price,fee,quota},mode='all'){
+  // 每个节点都可以收工。只保留现金更多的路径。
+  function search(h,money,left){
+    let best={end:money,steps:[]};
+    function attempt(q){
+      const dt=q?3:2, paid=q?10*q+fee:0, income=q?price*q:11;
+      if(h<dt||paid>money)return;
+      const after=money-paid+income;
+      const tail=search(h-dt,after,left-q);
+      if(tail.end>best.end)best={end:tail.end,steps:[{q,dt,paid,income,after},...tail.steps]};
+    }
+    if(mode!=='mail'&&h>=3)for(let q=Math.min(left,cap);q>=1;q--)attempt(q);
+    if(mode!=='tea')attempt(0);
+    return best;
+  }
+  return search(hours,cash,quota);
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const fields=['hours','cash','cap','price','fee','quota'];
+function render(){
+  const s=Object.fromEntries(fields.map(k=>[k,Number($(k).value)]));
+  const {hours,cash,cap,price,fee,quota}=s;
+  for(const [id,v] of Object.entries({vh:hours+' 小时',vc:cash+' 块',vk:cap+' 箱',vp:price+' 块',vf:fee+' 块'}))$(id).textContent=v;
+  const best=solve(s),tea=solve(s,'tea'),mail=solve(s,'mail');
+  $('winner').textContent=best.end>Math.max(tea.end,mail.end)?'两种活搭着做':tea.end===mail.end?'只运茶或只送信平手':tea.end>mail.end?'只运茶能赚最多':'只送信能赚最多';
+  $('total').textContent='收工有 '+best.end+' 块';
+  const fmt=a=>a.q?'茶 '+a.q+' 箱':'送信';
+  $('summary').textContent='一种最赚的安排　'+best.steps.map(fmt).join(' → ');
+  function row(title,plan){
+    let rest=hours,html='';
+    for(const a of plan.steps){
+      rest-=a.dt;
+      html+='<div class="'+(a.q?'tea':'mail')+'" style="flex:'+a.dt+'">'+fmt(a)+'<b>'+a.dt+' 小时</b></div>';
+    }
+    if(rest)html+='<div class="idle" style="flex:'+rest+'">空<b>'+rest+' 时</b></div>';
+    return '<div class="plan"><div class="label"><b>'+title+'</b>净赚 '+(plan.end-cash)+' 块</div><div class="track">'+html+'</div></div>';
+  }
+  $('bars').innerHTML=row('自由安排',best)+row('只运茶',tea)+row('只送信',mail);
+  let money=cash;
+  $('ledger').innerHTML=best.steps.map(a=>{
+    const line=fmt(a)+'　'+money+(a.q?' − '+a.paid:'')+' + '+a.income+' = '+a.after;
+    money=a.after;return line;
+  }).join('<br>');
+  const q=Math.max(0,Math.min(cap,quota,Math.floor((cash-fee)/10)));
+  $('detail').textContent=hours<3?'时间不够跑一趟茶，看看送信能不能赶上。':
+    !quota?'买家不收茶，价签再高也没有收入。':
+    !q?'第一箱连运费要 '+(10+fee)+' 块。先送信可以攒本钱，回来还要留足 3 小时。':
+    '现在出发最多能运 '+q+' 箱，垫付 '+(q*10+fee)+' 块，回来收 '+q*price+' 块，净收益 '+(q*(price-10)-fee)+' 块。'+
+    (quota===99?'下一趟要按新的余额算。':'运完后买家还收 '+(quota-q)+' 箱。')+
+    (tea.end===cash?' 只运茶赚不到钱，可以停工。':'');
+}
+function preset(changes){
+  const defaults={hours:6,cash:46,cap:4,price:16,fee:6,quota:99,...changes};
+  for(const k of fields)$(k).value=defaults[k];
+  render();
+}
+for(const k of fields)$(k).addEventListener('input',render);
+$('short').onclick=()=>preset({hours:4});
+$('less').onclick=()=>preset({cash:45});
+$('limit').onclick=()=>preset({quota:4});
+$('reset').onclick=()=>preset({});
+render();
+</script></body></html>

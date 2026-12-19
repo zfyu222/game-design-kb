@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老松树下 · 体验目标与取舍</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#243b38;--pine:#185849;--gold:#f5d591;--paper:#fffdf7;--rule:#dadccd}
+body{margin:0;background:#f4f1e7;color:var(--ink);font:16px/1.7 "Microsoft YaHei",sans-serif}
+main{width:min(1030px,94%);margin:26px auto}
+header{position:relative;background:#183e39;color:#fff9e7;border-radius:18px;overflow:hidden}
+header div{position:relative;width:60%;padding:24px 28px}
+header svg{position:absolute;bottom:0;right:0;height:100%;width:50%}
+header small{color:var(--gold);letter-spacing:.12em}
+h1,h2,h3,p{margin:0}h1{font:700 clamp(28px,4vw,40px)/1.5 SimSun,serif;letter-spacing:.06em}
+h2{font-size:19px}h3{font-size:16px;color:#155548}
+blockquote{margin:8px 0 0;color:#ffdc91;font-size:20px}
+.grid{display:grid;grid-template-columns:.86fr 1.14fr;align-items:start;gap:16px;margin-top:16px}
+article{background:var(--paper);padding:21px;border:1px solid var(--rule);border-radius:15px;min-width:0}
+.small,footer,details{font-size:14px;color:#4f5f53}
+.choices,.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.choices{display:grid;grid-template-columns:1fr 1fr}
+button{border:1px solid #ccd3c3;background:#f6f6ed;padding:9px 12px;border-radius:9px;font:inherit;font-size:15px;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--pine);background:#e4efe4}
+button[aria-pressed=true],.primary{background:var(--pine);color:white;border-color:var(--pine)}
+.primary:hover{background:#144b3f}button:disabled{opacity:.55;cursor:default}
+button:focus-visible,summary:focus-visible{outline:3px solid #bd540c;outline-offset:3px}
+.choices button{text-align:left;font-weight:600}.tabs button{flex:1}.primary{width:100%}
+#feedback,#intro{padding:15px 16px;border-radius:10px;margin-top:12px;background:#faeed0}
+#feedback p+p{margin-top:8px}
+#context{border-left:3px solid #b7793d;padding-left:13px;margin:10px 0 16px}
+#previous{padding:9px 0 12px;font-size:14px}
+#reset{font-size:14px;padding:4px 12px}
+footer{margin:14px 2px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+summary{cursor:pointer;font-weight:600}details{margin-top:12px}
+[hidden]{display:none!important}
+@media(max-width:810px){.grid{grid-template-columns:1fr}header div{width:72%;padding:18px}header svg{opacity:.6}main{max-width:640px}}
+@media(max-width:520px){main{margin:12px auto}header div{width:100%}header svg{opacity:.21;width:90%}article{padding:14px}.grid{gap:10px;margin-top:10px}button{font-size:14px;padding:8px}footer{flex-wrap:wrap}.tabs{gap:5px}.choices{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 475 220" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<circle cx="338" cy="75" r="51" fill="#ebbb73"/>
+<path fill="#3b6456" d="M0 220 64 152 143 117 204 74 249 120 321 56 375 112 423 74 475 42V220Z"/>
+<path fill="#719079" d="M20 220 87 178 200 126 272 144 391 94 475 116V220Z"/>
+<path fill="#406953" d="M20 220 90 189 190 176 275 153 336 118 402 148 475 109V220Z"/>
+<path fill="#d7cda2" d="M224 220Q240 192 312 188T328 154L398 133 350 155Q395 185 320 196T284 220"/>
+<path fill="#244839" d="M0 220 75 174 166 138 233 168 270 207 302 220ZM318 220 395 188 475 172V220Z"/>
+<path d="M143 203Q176 184 174 158T205 119L193 99 158 91 132 76 182 85 195 83 184 69 190 51 199 68 218 91 264 73 262 81 222 104 228 128 203 146 254 133 267 115 280 114 263 143 197 163 191 188 216 207 176 199Z" fill="#142f2e"/>
+<g fill="#102e2b">
+<ellipse cx="201" cy="44" rx="70" ry="17"/><ellipse cx="184" cy="34" rx="36" ry="14"/>
+<ellipse cx="116" cy="74" rx="62" ry="14"/><ellipse cx="131" cy="64" rx="32" ry="15"/>
+<ellipse cx="268" cy="70" rx="57" ry="14"/><ellipse cx="280" cy="60" rx="34" ry="10"/>
+<ellipse cx="273" cy="114" rx="52" ry="12"/><ellipse cx="292" cy="107" rx="26" ry="10"/>
+</g><path d="M177 154 192 147 200 150 185 160 190 182 177 172Z" fill="#c55a3a"/>
+<path d="M101 219Q141 192 179 194T241 220Z" fill="#122f2c"/>
+</svg>
+<div><small>体验目标与取舍　/　策划练习</small><h1>老松树下</h1>
+<p>玩家上后山找师父，在松树下往左进了竹林。过了一会儿，他又走回树下。</p>
+<blockquote>「怎么又回来了？」</blockquote></div>
+</header>
+<div class="grid">
+<article>
+<h2>先凭这一幕做决定</h2>
+<p class="small">你知道右边的石阶通向山顶亭，师父就在那儿。现在要帮到哪一步？</p>
+<div id="initial" class="choices" role="group" aria-label="第一次判断"></div>
+<button id="open" class="primary" disabled>选好后，看看当时的情况</button>
+<p id="previous" hidden></p>
+<details><summary>这句话能说明什么？</summary><p>只能确定他又回到树下。想想他为什么进竹林，是否认得路，下一步会不会错过什么。把这三件事和你的猜测分开。</p></details>
+</article>
+<article>
+<div id="start"><h2>同一段经过，三份不同的委托</h2>
+<p id="intro">先留下你的第一反应。然后每次只读一份委托，看看哪条新消息会让你换个做法。</p></div>
+<div id="round" hidden>
+<h2 id="progress"></h2>
+<div class="tabs" role="group" aria-label="切换委托">
+<button id="scene0">甲</button><button id="scene1">乙</button><button id="scene2">丙</button>
+</div>
+<h3 id="title"></h3><p id="context"></p>
+<p>知道这些后，你打算怎么做？</p>
+<div id="next" class="choices" role="group" aria-label="看完委托后的决定"></div>
+<div id="feedback" aria-live="polite" hidden></div>
+<button id="advance" class="primary" style="margin-top:12px" hidden>看下一份</button>
+</div>
+</article>
+</div>
+<footer><span>虚构情境。练习比较取舍，选择只保留在当前页面。</span><button id="reset">重新开始</button></footer>
+</main>
+<script id="rules">
+const choices=['先不插话','留个求助入口','直接标出石阶','提醒时间代价'];
+const scenarios=[
+ {title:'甲 · 头一回找师父',context:'今天要练的是看地势猜地点。师兄说过，师父练剑时喜欢看着山门。玩家刚才抬头看了看亭子，说「我想上去看看」。这趟不限时。',
+ effects:['他有个想验证的猜测，先让他试一试。留意他能不能看清上山的路。','把是否要听提示交给他。入口可以写「问师兄」，别直接写「问上亭子的路」。','如果他还在猜，这条线就替他确认了目的地。即使收起，也回不到第一次猜的时刻。','这次并没有期限。多一句催促，反而可能让他以为有事要错过。'],
+ change:'如果他已经选中亭子并点了「带我去」，就指路。路线能帮他上山，不必透露师父在不在。'},
+ {title:'乙 · 赶去跟师父比剑',context:'师父约他到山顶亭比剑。今天要练的是拆招。玩家说「我知道亭子在哪儿，可石阶从哪儿上啊？」',
+ effects:['他已经问了具体入口。继续沉默会耽误比剑，却没有留下新的推理。','他已经在求助。若再让他从头翻几层线索，等于要他再问一遍。','指到石阶即可。这样省下了找入口的时间，到了亭子照样得自己拆招。','他缺的是石阶的位置。只说要快一点，仍然不知道往哪里走。'],
+ change:'如果他早站在石阶前，按前进却被一块石头挡住，就先检查路能不能走。'},
+ {title:'丙 · 还想替师妹找剑穗',context:'他认得路，绕进竹林是想帮师妹。比武报名还剩两刻，上山要两刻，再逛一圈又要一刻。游戏希望他知道代价后自己选，眼下这些时间还没告诉他。',
+ effects:['他可能愿意放弃比武，也可能根本没料到会错过。沉默会把两种结果混在一起。','他未必知道该问什么。把截止时间藏在求助里，可能等到想问时已经晚了。','他认得路。只指上山，容易让人以为比武才是正确选项，也没说再逛一圈会怎样。','可以说「上山要两刻，现在走刚好赶上报名。再进竹林就来不及了」。两边仍然都能走。'],
+ change:'如果报名会一直等他，找剑穗就不耽误比武。撤掉催促，再想这次到底有什么要取舍的。'}
+];
+function reply(first,index,choice){
+ const s=scenarios[index];
+ const lead=first===choice?'你保留了原先的做法。':first===4?'你补看了情况再决定。':'你换了做法。';
+ return [lead+s.effects[choice],s.change];
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+let first=null,scene=0,answers=[];
+function addOptions(id,items,action){
+ items.forEach((name,i)=>{
+  const b=document.createElement('button');
+  b.id=id+i;b.textContent=name;b.onclick=()=>action(i);$(id).appendChild(b);
+ });
+}
+function highlight(id,i){
+ Array.from($(id).children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+}
+addOptions('initial',[...choices,'还缺信息'],i=>{
+ first=i;highlight('initial',i);$('open').disabled=false;
+});
+addOptions('next',choices,i=>{answers[scene]=i;display()});
+function display(){
+ const done=answers.filter(x=>x!==undefined).length;
+ $('progress').textContent='三份委托 · 已作答 '+done+' / 3';
+ scenarios.forEach((s,i)=>{
+  const b=$('scene'+i);
+  b.setAttribute('aria-pressed',String(scene===i));
+  b.textContent='甲乙丙'[i]+(answers[i]===undefined?'':' ✓');
+ });
+ const item=scenarios[scene],value=answers[scene];
+ $('title').textContent=item.title;$('context').textContent=item.context;
+ highlight('next',value);
+ $('feedback').hidden=value===undefined;
+ $('advance').hidden=value===undefined||done===3;
+ if(value!==undefined){
+  const [effect,change]=reply(first,scene,value);
+  $('feedback').innerHTML='<p>'+effect+'</p><p><b>换个条件</b>　'+change+'</p>'+
+    (done===3?'<p><b>再想一步</b>　若三份委托只能共用一套路标，哪些信息可以一直标着，哪些要等玩家作决定再给？</p>':'');
+ }
+}
+function go(i){scene=i;display();$('scene'+i).focus()}
+$('open').onclick=()=>{
+ $('open').hidden=true;$('initial').hidden=true;
+ $('previous').hidden=false;$('previous').textContent='最初的判断　'+(choices[first]||'还缺信息');
+ $('start').hidden=true;$('round').hidden=false;go(0);
+};
+scenarios.forEach((s,i)=>$('scene'+i).onclick=()=>go(i));
+$('advance').onclick=()=>go(scenarios.findIndex((s,i)=>answers[i]===undefined));
+function reset(){
+ first=null;scene=0;answers=[];highlight('initial',null);
+ $('open').disabled=true;$('open').hidden=false;$('initial').hidden=false;
+ $('previous').hidden=true;$('round').hidden=true;$('start').hidden=false;
+ document.querySelector('details').open=false;
+ $('initial0').focus();
+}
+$('reset').onclick=reset;reset();
+</script>
+</body>
+</html>

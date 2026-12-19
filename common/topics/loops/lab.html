@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>街角面包店 · 游戏循环与学习</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#35291e;--warm:#a5451e;--green:#146859;--light:#f7f2e7;--line:#ddcfb9}
+body{margin:0;color:var(--ink);background:#f4efe5;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(960px,93%);margin:26px auto 40px}
+header{background:#422c21;color:#fff9ec;border-radius:18px;padding:28px 34px;display:flex;align-items:center;justify-content:space-between;overflow:hidden;gap:20px;position:relative}
+header:before{content:"";position:absolute;top:0;left:0;width:100%;height:8px;background:repeating-linear-gradient(90deg,#c75b31 0 25px,#ffdfac 25px 50px)}
+header span{color:#ffcb8d;font-size:14px;letter-spacing:.14em}header svg{width:202px;flex-shrink:0}
+h1,h2,h3,p{margin:0}
+h1{font: bold clamp(28px,4vw,40px)/1.5 serif;letter-spacing:.06em}
+h2{font-size:23px}h3{font-size:18px}
+nav,.buttons,.top,.switch,.bottom{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+nav,.top,.bottom{justify-content:space-between}
+nav{margin:17px 0}
+button,select{font:inherit;color:inherit;background:#fffdf6;border:1px solid #ccbaa4;border-radius:9px;padding:8px 13px;cursor:pointer}
+button:hover,select:hover{border-color:var(--warm)}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #b46513;outline-offset:3px}
+button:disabled{opacity:.5;cursor:default}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+.switch{gap:5px}
+section{border:1px solid var(--line);background:#fffdf8;border-radius:15px;padding:23px 26px}
+#phase{font-weight:700;color:var(--warm)}
+#hint{margin:5px 0 15px}
+#tickets{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:15px}
+article{border-radius:12px;background:var(--light);padding:16px 20px;min-width:0;border:1px solid #eadcc9}
+article:only-child{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center}
+.loaves{display:flex;gap:5px;margin:12px 0 6px}
+.loaves svg{width:30px;max-width:9%}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:center}
+th,td{font-weight:400;padding:5px 1px;border-bottom:1px dashed #d0bea5}
+th{font-size:14px;color:#685443}
+td:last-child{font-weight:700}
+.note{color:#80502d;font-size:15px;margin:8px 0}
+.pick{padding-top:9px}
+.pick button{flex:1;background:#fffdf8}
+.pick button[aria-pressed=true]{background:var(--green);color:white}
+.pick .buttons{margin:9px 0}
+.bottom{margin-top:17px}
+#next{color:white;background:var(--green);font-weight:600;padding:10px 28px;border:none}
+#reason{color:#705840;font-size:14px}
+footer{color:#5e5144;font-size:15px;padding:14px 5px}
+summary{font-weight:bold;cursor:pointer}
+details{padding-top:8px}details p{margin-top:6px}
+#review{background:#f1e6cf;border-radius:10px;padding:13px 18px;margin-top:16px}
+#review:empty{display:none}
+.score{font-weight:bold;color:var(--green);font-size:20px}
+@media(max-width:780px){article:only-child{display:block}header svg{width:136px}header{padding:22px}section{padding:16px}nav{gap:12px}}
+@media(max-width:570px){body{font-size:15px}header svg{display:none}button,select{padding:7px 10px}.switch{width:100%;justify-content:space-between}article{padding:14px}h2{font-size:20px}.bottom{gap:12px}#next{width:100%}main{margin-top:12px}}
+</style></head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol viewBox="0 0 60 51" id="bun">
+<path d="M4 34C1 17 15 4 30 4s29 13 26 30c-3 18-49 18-52 0" fill="#d58136" stroke="#823e23" stroke-width="2.5"/>
+<path d="M6 29C7 14 19 6 30 6s23 8 24 23c0 11-48 11-48 0" fill="#f4b653"/>
+<path d="M22 9q-6 5-7 13m18-14q-6 5-7 13m17-10q-6 5-7 13" fill="none" stroke="#fff0bc" stroke-width="5" stroke-linecap="round"/>
+</symbol></svg>
+<main>
+<header><div><span>游戏循环　/　交互练习</span><h1>街角面包店</h1><p>每天来 6 人或 9 人，一旦开店就固定不变。<br>两种客流各开一次店，加起来能赚多少？</p></div>
+<svg viewBox="0 0 210 110" aria-hidden="true"><ellipse cx="105" cy="90" rx="99" ry="16" fill="#261b15"/><g transform="rotate(-19 120 60)"><use href="#bun" x="33" y="12" width="87" height="74"/><use href="#bun" x="106" y="10" width="87" height="74"/></g><use href="#bun" x="54" y="10" width="101" height="86"/><path d="M10 67H200L182 97H28Z" fill="#a35231" stroke="#fbd597" stroke-width="4"/><path d="M36 70l9 24m17-24 5 24m19-24 2 24m86-24-9 24m-17-24-5 24m-19-24-2 24" stroke="#dd8f52" stroke-width="6"/></svg></header>
+<nav aria-label="开店条件">
+<div class="switch"><label for="mode">店员怎么报</label><select id="mode">
+<option value="sales">只报销量</option><option value="late">订货后再报没买到的人数</option><option value="early">订货前就报没买到的人数</option></select></div>
+<div class="switch" role="group" aria-label="营业天数"><button id="three" aria-pressed="true">开 3 天</button><button id="four" aria-pressed="false">开 4 天</button><button id="reset">重新开始</button></div>
+</nav>
+<section aria-labelledby="title">
+<div aria-live="polite"><div class="top"><h2 id="title"></h2><span id="phase"></span></div><p id="hint"></p></div>
+<div id="tickets"></div><div id="review"></div>
+<div class="bottom"><button id="back">上一步</button><span id="reason" role="status"></span><button id="next">订好，过一天</button></div>
+</section>
+<footer>每人买一个，做一个花 2 块，卖一个收 3 块，没卖掉的当天扔掉。本钱够用。第一天固定做 6 个，往后每晚订好第二天的量。改报表或天数会重新开店。
+<details><summary>为什么有时只能下一份订单？</summary><p>这是同一个人面对两种可能的客流。只要之前收到的消息完全一样，就不能凭空知道自己在哪种情况下。等销量或店员的消息有了区别，才可以分别决定做多少。两次开店互不借钱，也不共享情报。</p></details></footer>
+</main>
+<script id="math">
+function history(orders,demand,mode){
+  return orders.map((made,i)=>{
+    const sold=Math.min(made,demand);
+    const visible=mode==='early'||(mode==='late'&&i<orders.length-1);
+    return {made,sold,profit:3*sold-2*made,missed:visible?demand-sold:null};
+  });
+}
+function joined(books,mode){
+  return JSON.stringify(history(books[0],6,mode))===JSON.stringify(history(books[1],9,mode));
+}
+function choices(books,mode){
+  return joined(books,mode)?[[6,6],[9,9]]:[[6,6],[6,9],[9,6],[9,9]];
+}
+function advance(books,pair){
+  return books.map((orders,i)=>[...orders,pair[i]]);
+}
+function profit(orders,demand){
+  return history(orders,demand,'sales').reduce((sum,d)=>sum+d.profit,0);
+}
+function best(books,mode,days){
+  if(books[0].length===days)return profit(books[0],6)+profit(books[1],9);
+  return Math.max(...choices(books,mode).map(pair=>best(advance(books,pair),mode,days)));
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+const empty=()=>[[6],[6]];
+let books=empty(),days=3,selected=[];
+function restart(n=days){
+  days=n;books=empty();
+  $('three').setAttribute('aria-pressed',days===3);
+  $('four').setAttribute('aria-pressed',days===4);
+  render();
+}
+function pick(i,q){
+  selected[i]=q;
+  for(const k of [6,9])$('p'+i+'_'+k).setAttribute('aria-pressed',q===k);
+  $('reason').textContent=selected.filter(Boolean).length===selected.length?'订单已选，可以过一天':'请给另一种情况也选一份';
+}
+function ticket(i,together,end){
+  const orders=books[i],demand=i?9:6;
+  const rows=history(orders,demand,$('mode').value);
+  const head=together?'两种客流，看到的记录相同':'每天来 '+demand+' 人';
+  const last=rows.at(-1);
+  const art='<div class="loaves" aria-hidden="true">'+Array.from({length:last.made},(_,j)=>
+    '<svg viewBox="0 0 60 51"'+(j>=last.sold?' style="opacity:.28"':'')+'><use href="#bun"/></svg>').join('')+'</div>';
+  const note=last.sold<last.made?'今天剩下 '+(last.made-last.sold)+' 个，不能留到明天。':'今天全部卖光了。';
+  const lines=rows.map((r,d)=>'<tr><td>'+(d+1)+'</td><td>'+r.made+'</td><td>'+r.sold+'</td><td>'+(r.missed===null?'—':r.missed+' 人')+'</td><td>'+r.profit+' 块</td></tr>').join('');
+  const pickers=[6,9].map(q=>'<button id="p'+i+'_'+q+'" aria-pressed="false" onclick="pick('+i+','+q+')">做 '+q+' 个</button>').join('');
+  return '<article><div><h3>'+head+'</h3>'+art+'<table aria-label="'+head+'"><thead><tr><th>天</th><th>做了</th><th>卖出</th><th>没买到</th><th>净赚</th></tr></thead><tbody>'+lines+'</tbody></table></div>'+
+    '<div><p class="note">'+note+'</p>'+(end?'<p class="score">共赚 '+profit(orders,demand)+' 块</p>':
+    '<div class="pick" role="group" aria-label="'+head+'，明天做多少"><b>明天做多少？</b><div class="buttons">'+pickers+'</div></div>')+'</div></article>';
+}
+function render(){
+  const day=books[0].length,mode=$('mode').value,end=day===days,shared=joined(books,mode),one=shared&&!end;
+  selected=one?[0]:[0,0];
+  $('title').textContent=end?'收工，看看两笔账':'第 '+day+' 天打烊';
+  $('phase').textContent=end?'已营业 '+days+' 天':'还剩 '+(days-day)+' 天';
+  $('hint').textContent=(end?'现在揭晓两种客流。':one?'现在还分不清是哪种客流。两种情况共用一份订单。':
+    '已有记录能区分两种客流。可以分别订货了。')+'表中横线表示当时还没收到这条消息。';
+  $('tickets').innerHTML=ticket(0,one,end)+(one?'':ticket(1,false,end));
+  $('reason').textContent=!end&&mode==='late'?'今天没买到的人数，订完货才知道。':'';
+  $('back').disabled=day===1;
+  $('next').textContent=end?'再试一次':'订好，过一天';
+  $('review').innerHTML='';
+  if(end){
+    const score=profit(books[0],6)+profit(books[1],9),top=best(empty(),mode,days);
+    const tips={
+      sales:days===3?'第二天多做一次，客少时损失 6 块，客多时两天多赚 6 块。一直做 6 个也能拿同样的总分。':'第二天试做 9 个，客少时损失 6 块，客多时三天多赚 9 块。多开一天改变了试错的价值。',
+      late:'第一天的消息赶不上第二天的订单。第二天先做 6 个，第三天起就能照着人数做。',
+      early:'第一次订货前就知道有没有人空手离开。不用冒着剩货的风险去试客流。'
+    };
+    $('review').innerHTML='<h3>合计 '+score+' 块　·　当前条件最高 '+top+' 块</h3><p>'+tips[mode]+'</p>';
+  }
+}
+$('mode').onchange=()=>restart();
+$('three').onclick=()=>restart(3);
+$('four').onclick=()=>restart(4);
+$('reset').onclick=()=>restart();
+$('back').onclick=()=>{books=books.map(rows=>rows.slice(0,-1));render()};
+$('next').onclick=()=>{
+  if(books[0].length===days){restart();return}
+  if(!selected.every(Boolean)){$('reason').textContent='请先选好每份订单';return}
+  books=advance(books,selected.length===1?[selected[0],selected[0]]:selected);
+  render();
+};
+render();
+</script></body></html>

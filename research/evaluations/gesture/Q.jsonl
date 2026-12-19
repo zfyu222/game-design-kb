@@ -1,0 +1,5 @@
+{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
+{"args": ["read", "AGENTS.md", "README.md#游戏设计目标", "common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 3159, "sha": "28dd8e72f0a088b80e8d93f1a680aad3de56e2d3d1fd7eb7b60e6f0daba1ae0b"}
+{"args": ["read", "common/invention.md", "project/README.md"], "length": 4140, "sha": "f3167128938560bbd5f896185460134104143be1f3116bcc38be5094e3f83c64"}
+{"args": ["read", "common/topics/agency/patterns.md#筹划与承诺"], "length": 12, "sha": "3bf6b784e5a9e9fac74c967bff2a4d84e033f7e0c2f8d745410ed720cb83b4f4"}
+{"args": ["read", "common/topics/agency/patterns.md"], "length": 2519, "sha": "12229d86a59c0ae5d4f7c13f05765f779e4de093efe0d7d0bea672d3326dbaf2"}

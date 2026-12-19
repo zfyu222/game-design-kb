@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>散伙饭 · 暮松营地</title>
+<style>
+:root{color-scheme:dark;--ink:#fbf0d4;--warm:#f1ba75;--edge:#3d504c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 22% 5%,#213833,#0c191c 75%);color:var(--ink);font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif;min-height:100vh}
+main{max-width:980px;margin:auto;padding:24px 24px 56px}header,footer{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header{margin-bottom:18px;color:#e7d3ac;letter-spacing:.12em;font-size:14px}
+button{color:var(--ink);cursor:pointer;background:#223833;font:inherit;padding:10px 16px;border:1px solid #556860;border-radius:6px;text-align:left}
+button:hover{background:#345049;border-color:var(--warm)}button:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+header button,footer button{font-size:14px;background:transparent;padding:6px 12px}
+button[disabled]{opacity:.55;cursor:default}
+article{box-shadow:0 24px 60px #03100f66;border:1px solid var(--edge);border-radius:14px;background:#142728;overflow:hidden}
+svg{display:block;width:100%;height:auto}#sky1{stop-color:#354857}#sky2{stop-color:#e89659}.day #sky1{stop-color:#789fa6}.day #sky2{stop-color:#f4d599}
+.day #flames,.day #stars{display:none}#sun{fill:#ffe5a9}.day #sun{fill:#fff3ce}#scene{background:#132728}
+#inside{padding:22px clamp(20px,5vw,54px) 30px;display:grid;grid-template-columns:1.15fr 1fr;gap:36px}
+h1{line-height:1.4;margin:6px 0 12px;font:700 clamp(25px,4vw,34px)/1.35 Georgia,"Songti SC",serif}
+p{margin:.5em 0}#lines{white-space:pre-line}#time{color:var(--warm);font-size:14px;letter-spacing:.1em}
+#actions{display:grid;gap:10px;align-content:center}
+#actions button{display:flex;gap:14px;align-items:baseline;line-height:1.5;padding:13px 16px}
+#actions span{font:15px Georgia;color:var(--warm)}
+footer,details{margin-top:18px;font-size:14px;color:#bacbc1}summary{cursor:pointer}ol{padding-left:22px}
+@media(max-width:720px){main{padding:14px 12px 32px}#inside{display:block;padding:18px}#actions{margin-top:20px}header{letter-spacing:0;margin-bottom:12px}header button,footer button{font-size:13px;padding:6px 9px}svg{width:135%;margin-left:-14%}}
+</style>
+<main>
+<header><b>暮松营地　/　散伙饭</b><button id="reset">从头开始</button></header>
+<article>
+<div id="scene">
+<svg viewBox="0 0 920 212" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop id="sky1"/><stop id="sky2" offset=".82"/></linearGradient>
+<radialGradient id="fire"><stop stop-color="#ffa939" stop-opacity=".62"/><stop offset="1" stop-color="#fa9f42" stop-opacity="0"/></radialGradient>
+<g id="pine"><path d="M0 0l-14 34 9-3-17 26 11-3-19 29 26-6v17h8V77l25 6-19-27 10 1L5 30l9 4Z"/></g>
+<g id="tent"><path d="M0 0l-35 66h130L46 6Z" fill="#8c583a"/><path d="M0 0l-36 66h72Z" fill="#d39453"/><path d="M1 12l-12 54h27Z" fill="#412e26"/><path d="M0 0l-63 66M46 6l67 57" stroke="#eeb977" stroke-width="1.6"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h920v212H0z"/><circle id="sun" cx="610" cy="74" r="34"/>
+<path id="stars" stroke="#ffeac7" stroke-dasharray="2 53" d="M45 36l490-15M149 59l305-19M658 17l175 28"/>
+<path fill="#495455" d="M0 38l147 45 109-37 108 44 138-26 108 43 131-67 179 52v120H0z"/>
+<path fill="#324545" d="M0 36l220 84 154-47 178 55 228-59 140 9v134H0z"/>
+<g id="treeLine" fill="#203636"></g>
+<path fill="#172c2b" d="M0 115q380 60 920 2v95H0Z"/>
+<path fill="#65513a" d="M535 146q-170 19-241 66h293q-193-36 5-66Z"/>
+<use href="#tent" transform="translate(286 92) scale(.94)"/><use href="#tent" transform="translate(680 106) scale(.78)"/>
+<g fill="#102524"><use href="#pine" transform="translate(78 -60) scale(3)"/><use href="#pine" transform="translate(850 -49) scale(2.9)"/><use href="#pine" transform="translate(167 19) scale(1.85)"/></g>
+<ellipse cx="467" cy="179" rx="87" ry="10" fill="#0d1e1c" opacity=".6"/>
+<g id="flames"><circle cx="468" cy="149" r="95" fill="url(#fire)"/><path fill="#fa873f" d="M455 176q-19-16-7-34l11 13q-2-15 10-35 1 24 15 33l4-12q11 26-12 35Z"/><path fill="#ffdf81" d="M462 176q-12-9 4-26 0 10 8 9l3-7q10 21-6 24Z"/></g>
+<path stroke="#683f30" stroke-linecap="round" stroke-width="7" d="M443 174l50 6m-48 2 44-9"/>
+<path fill="#142728" d="M0 154q290 59 495 46t425-36v48H0z"/>
+</svg></div>
+<div id="inside"><section><div id="time"></div><h1 tabindex="-1"></h1><div id="lines"></div></section><div id="actions"></div></div>
+</article>
+<footer><button id="back">退回上一步</button><span id="foot">可以随时换个主意</span></footer>
+<details><summary>看看这一路做了什么</summary><ol></ol></details>
+</main>
+<script>
+const stories={"start": [0, "留一口", "明早营地就散了。最后一顿饭，锅里才烧上水。\n\n老葛说：“劳驾，帮我把小满叫来。教会她发面，明早我就能坐车回家歇歇了。”", ["去柴堆后找小满", "hide"], ["“教我也行。”", "pot"], ["眼睛都睁不开了，直接睡", "untrained"]], "hide": [0, "她早就听见了", "小满躲在柴堆后面吃黄瓜。\n\n“他教我一回，往后谁饿了都得来找我。我想跟林岚去探路。你就说没找着我。”", ["回去说没找到她", "cover"], ["告诉老葛她在哪儿", "call"], ["别让他俩为难，我去学", "pot"]], "call": [0, "坐下吃一回吧", "老葛冲着柴堆喊了一声。小满叹了口气，跑去接过蒸笼。\n\n“爹，你也坐下吃一回吧。今晚我帮你蒸，学发面的事明早再说。”", ["吃完就寝", "untrained"]], "cover": [0, "一人一个", "老葛自己做完晚饭。你悄悄揣了两个馍到柴堆后面。小满掰给你半根黄瓜。", ["吃完就寝", "untrained"]], "pot": [0, "先别急着上锅", "老葛掀开布，发好的面鼓了满满一盆。\n\n“明早大伙儿还得吃。先揪一口放罐里，下一盆面才发得起来。来，自己动手试试。”", ["揪下一团面，塞进罐里", "learn"], ["“还是您来吧，我去端菜。”", "give"]], "learn": [0, "头一回", "老葛把你的手往回拽了拽。“够了够了，你这是打算喂多少人？”\n\n他递给你一块布，让你亲手把罐口扎紧。", ["睡到明早", "trained"]], "give": [0, "还是老葛掌勺", "老葛卷起袖子，把明天要用的那一口面留好了。你忙着把热馍分给大家。", ["睡到明早", "untrained"]], "untrained": [1, "谁来管饭？", "林岚在营门口招人。“你跟小满都想去探路？那谁给大伙儿做饭？”\n\n小满说：“我想去。可爹也想回家。你陪我去，他就得多走一程。要不趁车还没开，我跟他学。”", ["请老葛再走一程，我陪小满探路", "pair"], ["让小满跟爹学，我跟林岚走", "daughter"]], "trained": [1, "谁来管饭？", "林岚招呼你们去探路。老葛抱着罐子站在车边。总得有个人跟大伙儿走，管一路的饭。\n\n小满说：“爹想回家，我可以现学。你昨晚也学会了。咱俩要是都想去探路，就只能让爹再走一程。”", ["接过老面，我来做饭。你俩都去吧", "me"], ["请老葛再走一程，我陪小满探路", "pair"], ["让小满跟爹学，我跟林岚走", "daughter"]], "pair": [2, "两个人的脚印", "小满抢先跑到前面，回头催你快点。老葛把罐子裹进自己的铺盖。回家的车先走了。"], "daughter": [2, "赶上了车", "小满当着爹的面，把留好的老面揉进新面里。老葛这才上车。你和林岚先走，小满留在锅边。"], "me": [2, "今天你掌勺", "老葛坐上了回家的车。小满追上林岚，跑出老远还在喊：“给我留一个！”\n\n你把罐子放在案板上，开始数人头。"]};
+const $=s=>document.querySelector(s);
+for(let i=0;i<52;i++){
+ let e=document.createElementNS('http://www.w3.org/2000/svg','use');
+ let h=.36+((i*23)%11)/22;
+ e.setAttribute('href','#pine');e.setAttribute('transform','translate('+i*18+' '+(155-90*h)+') scale('+h+')');$('#treeLine').append(e);
+}
+let steps=[];
+function show(focus=true){
+ const id=steps.length?steps[steps.length-1][1]:'start';
+ const [day,title,text,...choices]=stories[id];
+ $('#scene').classList.toggle('day',day>0);
+ $('#time').textContent=['傍晚　·　最后一顿饭','清早　·　营地要散了','离营　·　故事结束'][day];
+ $('h1').textContent=title;$('#lines').textContent=text;
+ $('#actions').replaceChildren();
+ choices.forEach(([label,next],i)=>{
+ const b=document.createElement('button'),num=document.createElement('span');
+ num.textContent='0'+(i+1);b.append(num,label);b.onclick=()=>{steps.push([label,next]);show()};$('#actions').append(b)});
+ $('#back').disabled=!steps.length;
+ $('#foot').textContent=day===2?'回到分岔处，换个做法试试':'每次只选一项，可以退回重选';
+ $('ol').replaceChildren(...steps.map(([label])=>{let item=document.createElement('li');item.textContent=label;return item}));
+ if(!choices.length){
+ const b=document.createElement('button');b.textContent='再玩一次';b.onclick=reset;$('#actions').append(b);
+ }
+ if(focus){$('h1').focus({preventScroll:true});window.scrollTo(0,0)}
+}
+function reset(){steps=[];show()}
+$('#reset').onclick=reset;$('#back').onclick=()=>{steps.pop();show()};show(false);
+</script>
+</html>

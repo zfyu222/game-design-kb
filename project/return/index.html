@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>再留一盏灯 · 暮松营地</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="../whistle/rules.js" defer></script>
+  <script src="../ferry/ledger.js" defer></script>
+  <script src="story.js" defer></script>
+  <script src="play.js" defer></script>
+</head>
+<body>
+  <header class="sky">
+    <svg viewBox="0 0 1280 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="sunset" x2="0.94" y2="0.42">
+          <stop stop-color="#12353a"/><stop offset=".47" stop-color="#345964"/>
+          <stop offset=".74" stop-color="#f2c68c"/><stop offset="1" stop-color="#d58958"/>
+        </linearGradient>
+        <linearGradient id="river" x2="0" y2="1"><stop stop-color="#869b8b"/><stop offset="1" stop-color="#255157"/></linearGradient>
+        <linearGradient id="fade"><stop stop-color="#0c282f" stop-opacity=".83"/><stop offset=".53" stop-color="#142e38" stop-opacity="0"/></linearGradient>
+        <radialGradient id="lantern"><stop stop-color="#ffbe54" stop-opacity=".83"/><stop offset="1" stop-color="#f79b3e" stop-opacity="0"/></radialGradient>
+        <g id="pine" fill="#14363c">
+          <path d="M0 0l-2 -57 2 -49 2 52L2 0z"/>
+          <path d="M0 -113l-10 30 5-2-11 17 9-1-14 17 11-3-16 16 18-4-20 21 27-7 24 7-17-19 16 3-13-17 10 3-12-17 9 2-10-18 4 2z"/>
+        </g>
+        <g id="trees">
+          <use href="#pine" transform="translate(0 0) scale(.48)"/>
+          <use href="#pine" transform="translate(15 0) scale(.82)"/>
+          <use href="#pine" transform="translate(34 0) scale(.5)"/>
+          <use href="#pine" transform="translate(48 0) scale(.63)"/>
+          <use href="#pine" transform="translate(62 0) scale(.32)"/>
+        </g>
+      </defs>
+      <path fill="url(#sunset)" d="M0 0h1280v200H0z"/>
+      <circle cx="844" cy="68" r="32" fill="#fff0c5"/>
+      <g fill="none" stroke="#fff2cb" stroke-linecap="round" opacity=".53">
+        <path d="M672 29h117m-133 4h47m135 40h121m-55-4h80m-187 12h58"/>
+      </g>
+      <path d="M330 130L580 25 661 74 713 56 804 99 896 66 917 74 969 54 1040 81 1210 4 1280 14V170H0Z" fill="#6d8685" opacity=".72"/>
+      <path d="M0 47L320 65 444 25 617 80 693 82 821 120 908 92 951 93 1076 65 1244 82 1280 77V150H0Z" fill="#44686a"/>
+      <path d="M0 35L312 30 540 41 600 85 711 117 771 125 657 138 890 123 970 116 1060 81 1280 64V162H0Z" fill="#244c54"/>
+      <path d="M0 127H1280V200H0z" fill="url(#river)"/>
+      <path fill="#f1cc8d" opacity=".72" d="M780 130h123l-76 4 38 1-66 3 37-4zm-9 18l51-4 62 2-51 1 26 4-41-4zm51 12l55-2-74-2zm-38 8l79 2-43 2-27-2zm16 17h48l-33 2z"/>
+      <path d="M561 134h148m-10 16h90m96-15h83m-254 36h61m137 7h78m-42-22h-65m-275 7h47" stroke="#d6d5b6" stroke-width="1.2" opacity=".56"/>
+      <g fill="none" stroke="#2d4b4b" stroke-linecap="round" stroke-width="1.7"><path d="M744 54q7 0 9 4 3-5 9-6m10-12q6 0 8 3 4-5 9-5m-16 23q4 0 6 3 1-3 6-4"/></g>
+      <g transform="translate(602 127) scale(.34)"><use href="#trees"/><use href="#trees" x="64" y="6"/><use href="#trees" x="134" y="10"/></g>
+      <path fill="#12323a" d="M0 52L334 112 467 79 533 124 634 130 701 139 726 155 599 161 731 194 811 200H0Z"/>
+      <g transform="translate(371 122) scale(1.3)"><use href="#trees"/><use href="#trees" x="54" y="9"/></g>
+      <use href="#trees" transform="translate(561 134) scale(.93)"/>
+      <use href="#trees" transform="translate(622 139) scale(.5)"/>
+      <path d="M674 162q37 9 73 0l-9 10h-54zM694 162q0-21 17-20 17 0 18 22h-5q-1-18-14-18t-12 16z" fill="#122e34"/>
+      <path d="M677 161l12-16m-8 4l-5 11 9-4m-4-9 24 30" stroke="#1c3437" stroke-width="2.5"/>
+      <path d="M960 140l67-14 132-18 121-44v136H959l-71-5 99-7-57-8 52-7z" fill="#14353a"/>
+      <use href="#trees" transform="translate(1160 138) scale(1.65)"/>
+      <use href="#trees" transform="translate(1109 129) scale(.9)"/>
+      <g fill="#0e2930">
+        <path d="M920 140h249v9H920zm14 6h7v36h-7zm59-2h8v56h-8zm-32-96h7v99h-7zm-32 6l63-9 2 6-63 9zm15-10h2v33h-2z"/>
+        <path d="M1001 98l43-34 12-1 65 11 41 30-22 1v42h-124v-45zm41-33 10-12 10 13z"/>
+      </g>
+      <path d="M946 61v11m-5-1h10m-10 24h10m-5-1v8" stroke="#12252b" stroke-width="3"/>
+      <circle cx="946" cy="83" r="46" fill="url(#lantern)"/>
+      <rect x="937" y="73" width="18" height="21" rx="6" fill="#ffbf52"/><path d="M941 76h10v14h-10z" fill="#ffedaf"/>
+      <path d="M1031 109h30v17h-30zM1087 110h16v31h-16z" fill="#ebb26b"/>
+      <path d="M1046 109v18m-16-11h32m34-6v31" fill="none" stroke="#543e33" stroke-width="2"/>
+      <path d="M0 0h1280v200H0z" fill="url(#fade)"/>
+    </svg>
+    <div class="mast wrap">
+      <div><div class="overline">暮松营地　·　渡口后记</div>
+        <h1>再留一盏灯</h1><p>点灯前，我回来换你。</p></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav class="bar" aria-label="排演">
+      <div class="modes">
+        <button type="button" id="act" aria-pressed="true">走一遍</button>
+        <button type="button" id="compare" aria-pressed="false">策划对照</button>
+      </div>
+      <div class="tools">
+        <button type="button" id="undo" disabled>退一步</button>
+        <button type="button" id="reset" disabled>重走今日</button>
+        <button type="button" id="past">换前情</button>
+      </div>
+    </nav>
+    <noscript>本页需在可以运行 JavaScript 的浏览器里打开。</noscript>
+    <div id="run" class="run">
+      <article id="story" aria-label="渡口故事"></article>
+      <aside id="notes" aria-label="前情与经过"></aside>
+    </div>
+    <section id="review" hidden aria-label="两路对照"></section>
+    <dialog id="composer" aria-labelledby="dialog-title">
+      <div class="dialogHead">
+        <h2 id="dialog-title">换一段前情</h2>
+        <button type="button" id="cancel">取消</button>
+      </div>
+      <details id="fromNote">
+        <summary>从交接稿接着走</summary>
+        <label for="itinerary">粘贴交接稿末尾以 CGL1 开头的一行</label>
+        <input id="itinerary" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="restoreHint restoreError">
+        <p id="restoreHint">确认后会替换当前一局，舍弃这次未采用的前情。取消可原样回去。</p>
+        <p id="restoreError" role="alert"></p>
+        <button id="resume" class="apply" type="button">按行程接着走</button>
+      </details>
+      <div id="draft"></div>
+    </dialog>
+    <div class="sr" id="notice" role="status"></div>
+  </main>
+  <footer class="wrap">CGame　／　策划提案　·　刷新后重来。可自行下载交接稿。没有接入游戏或上传记录。</footer>
+</body>
+</html>

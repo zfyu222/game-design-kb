@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两稿之间 · 暮松营地</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.72 "Microsoft YaHei",system-ui,sans-serif;color:#263832;background:#f4efe3}
+main,header>div{max-width:1200px;margin:auto;padding:24px clamp(15px,4vw,44px)}
+header{background:#1e403b;color:#fff9e6;border-bottom:5px solid #d2995d}
+header p{color:#e8e7d7;margin:6px 0 0}h1,h2{font-family:"Songti SC",Georgia,serif;margin:0;line-height:1.4}
+h1{font-size:clamp(26px,3.7vw,34px)}h2{font-size:24px}
+button{font:inherit;font-weight:600;cursor:pointer;padding:8px 14px;color:#1e403b;background:#fffcf2;border:1px solid #9ba898;border-radius:6px}
+button:hover{border-color:#0f4237}button:focus-visible,summary:focus-visible{outline:3px solid #b65a20;outline-offset:3px}
+[aria-pressed=true],.main{color:white;background:#205548;border-color:#205548}
+nav,.controls,.line{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.line{justify-content:space-between;margin-bottom:16px}.count{font-size:14px;font-weight:600}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+article{background:#fffcf3;padding:clamp(16px,2vw,30px);border:1px solid #d6cfb8;border-radius:8px;box-shadow:0 6px 14px #382a1807}
+article p{margin:11px 0 0}
+article b{display:block;font-size:14px;color:#94512a;margin-bottom:6px}
+article.picked{border-color:#1a6450;box-shadow:inset 0 4px #1a6450}
+aside{margin:18px 0;padding:18px;background:#e3eadc;border-radius:8px}
+#result{margin:10px 0 0}#result:empty{display:none}
+details{margin-top:16px}summary{cursor:pointer;font-weight:bold}
+small{display:block;font-size:14px;color:#4e5f55;margin-top:12px}
+#more{margin-top:14px}#more button{font-size:14px;padding:4px 12px}
+@media(max-width:800px){section{grid-template-columns:1fr}button{font-size:14px;padding:8px 12px}.line{gap:12px}aside{padding:14px}.controls{gap:7px}}
+</style>
+<header><div><h1>两份稿子，你更想先玩哪份？</h1><p>同一个任务，两个版本。想想哪一步让你想亲自试，再看作者写作时拿到了什么提醒。</p></div></header>
+<main>
+<div class="line"><nav aria-label="题目"><button id="desk">理发与合影</button><button id="bell">雾里的钟</button></nav><div class="count" id="progress"></div></div>
+<section aria-label="两份稿子"><article id="a"></article><article id="b"></article></section>
+<aside>
+<div class="controls" id="choice" aria-label="这次的偏好" role="group">
+<button>想玩甲</button><button>想玩乙</button><button>分不出</button><button>都不选</button>
+</div>
+<div id="result" aria-live="polite"></div>
+</aside>
+<div class="controls"><button id="prev">上一对</button><button class="main" id="next">下一对</button><button id="show" aria-pressed="false">揭晓两稿来源</button></div>
+<details><summary>对照记录与用法</summary><div id="more"></div><small>每题六稿，按七种关系两两比较。同一稿会多次出现。两位 AI 评审先分别排过整组，揭晓后可见他们对这一对的相对偏好。甲乙顺序在打开页面时随机决定。记录只留在本页，刷新清空，不会上传。</small></details>
+</main>
+<script>
+const data=/*BUNDLE*/;
+const $=q=>document.querySelector(q);
+const labels=['甲','乙','分不出','都不选'];
+let topic='desk',n=0,show=false;
+for(const [key,group] of Object.entries(data)){
+ group.pairs=group.pairs.map(pair=>({tags:Math.random()<.5?pair:pair[1]+pair[0],pick:-1}));
+}
+function put(parent,name,text){
+ const el=document.createElement(name);el.textContent=text;parent.append(el);return el
+}
+function go(i){n=(i+7)%7;show=false;draw();window.scrollTo(0,0)}
+function draw(){
+ const {pairs,texts,judges}=data[topic],{tags,pick}=pairs[n];
+ $('#progress').textContent='第 '+(n+1)+' 对 / 共 7 对　·　已选 '+pairs.filter(p=>p.pick>=0).length+' 对';
+ for(const name of ['bell','desk'])$('#'+name).setAttribute('aria-pressed',topic===name);
+ ['#a','#b'].forEach((id,i)=>{
+  const el=$(id),[title,body,stage]=texts[tags[i]];
+  el.replaceChildren();el.classList.toggle('picked',pick===i);
+  put(el,'b',labels[i]+(show?'　/　'+tags[i]+' 稿 · '+stage:'　/　匿名稿'));
+  put(el,'h2',title);for(const p of body.split(/\n+/))put(el,'p',p);
+ });
+ Array.from($('#choice').children).forEach((b,i)=>{b.setAttribute('aria-pressed',pick===i);b.onclick=()=>{pairs[n].pick=i;draw()}});
+ const result=$('#result');result.replaceChildren();
+ if(pick>=0)put(result,'div','你的选择　'+labels[pick]);
+ if(show){
+  const preference=judges.map(order=>{
+   const [l,r]=Array.from(tags,t=>order.findIndex(g=>g.includes(t)));
+   return l===r?'并列':l<r?'甲':'乙';
+  });
+  put(result,'div','甲　'+texts[tags[0]][2]+'　 /　乙　'+texts[tags[1]][2]);
+  put(result,'div','AI 评审一偏好　'+preference[0]+'　·　评审二偏好　'+preference[1]);
+  put(result,'small','自由原稿没有附加提醒。前置原稿写前拿到策划提醒。单纯重写、普通复读和后置提醒都改同一份自由原稿，依次不加提醒、加普通提醒、加策划提醒。前置提醒指接手前置原稿再写一遍，不再加提醒。');
+ }
+ $('#show').textContent=show?'隐藏来源':'揭晓两稿来源';$('#show').setAttribute('aria-pressed',show);
+ $('#more').replaceChildren();pairs.forEach((p,i)=>{
+  const line=put($('#more'),'div','');const b=put(line,'button','读第 '+(i+1)+' 对');b.onclick=()=>go(i);
+  line.append('　'+(p.pick===-1?'还没选':p.pick<2?texts[p.tags[p.pick]][0]+' · '+labels[p.pick]:labels[p.pick]));
+ });
+}
+for(const name of ['bell','desk'])$('#'+name).onclick=()=>{topic=name;go(0)};
+$('#show').onclick=()=>{show=!show;draw()};$('#next').onclick=()=>go(n+1);$('#prev').onclick=()=>go(n-1);draw();
+</script></html>

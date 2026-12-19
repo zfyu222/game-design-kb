@@ -1,0 +1,26 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 5,
+  "task_name": "竹签",
+  "task_type": "评审",
+  "method": "closed",
+  "steps": [
+    {
+      "step": "draft",
+      "seconds": 18.96,
+      "usage": {
+        "input_tokens": 6343,
+        "output_tokens": 1595,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    }
+  ],
+  "draft": "原承诺“每次20%、五次必得”不成立：五次全不中为0.8^5=32.768%。保留前四次各20%，第五次改为76%（下限75.586%，即1-0.1/0.8^4），未中率为0.8^4×0.24=9.8304%≤10%。对外改为“前四次各20%，第五次提升至76%，五次内至少中一次的概率为90.17%”，不再写“每次20%”。验收：配置仅第五次为0.76，其余为0.20；最多5抽、中即停；按上述公式复算通过；抽测100万次，未中率≤10%，并确认无人能花第6枚钱。",
+  "draft_chars": 233,
+  "draft_sha256": "8ca2ff09e8c755b9e13ffd45edc436352edb6d4ad06f3ecbb27ad87d838828d7",
+  "total_seconds": 18.96
+}

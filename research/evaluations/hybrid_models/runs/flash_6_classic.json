@@ -1,0 +1,38 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 6,
+  "task_name": "带路",
+  "task_type": "研究",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 10.46,
+      "usage": {
+        "input_tokens": 6367,
+        "output_tokens": 1257,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3456
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 59.03,
+      "usage": {
+        "input_tokens": 6343,
+        "output_tokens": 9189,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "先定口径：只测“认门”，不把单人通关当标准。10分钟内随机抽3名学徒：师父隔离禁声、房间复位；测试员只随机给目标，不指门、不纠错，顺序打乱。学徒先指门并说依据再开，每人5次。首开≥4次且依据正确为合格；靠旧顺序、等提示或蒙对，判背流程或跟指令。3人全过才可放行“带表单人复测”，任一人不过就回炉；因缺表卡住不算认门失败。",
+  "draft_chars": 160,
+  "draft_sha256": "5185540111446b51b139c4bd80d70cfca99fd167dafdddd5ee295675019b7ae6",
+  "total_seconds": 69.49
+}

@@ -1,0 +1,1 @@
+common/core.md 的「允许改判」落实为斜靠看见筐底后仍可放回。common/topics/order/patterns.md 的「从失败处往回走」落实为错送后筐仍在手里，可原地转送或放回换筐。

@@ -1,0 +1,1927 @@
+{
+  "tasks": [
+    {
+      "id": "T1",
+      "role": "design",
+      "brief": "我们要给小型游戏节做一款单人现场导播游戏。屋顶上两位杂技演员隔街呼应，观众一次只能看见一个机位，玩家按空格切台。希望散场时两名玩家会争论「那一刻该给谁镜头」，而且各自说得出理由。请从策划资料里找一条能指导取舍的依据，给出一段可以直接排练的演出。预算只有一位策划半天、两段同步播放的 60 秒纸片动画、一枚切换键和 4 名试玩者，每人最多玩两遍。不能加拍素材、计分或分支结局。",
+      "checks": [
+        "指出查到的设计依据和出处，说明它具体改变了哪一处演出安排。",
+        "按时间写清两个机位的动作、玩家切台前能察觉的线索，以及两种都说得通的切法分别会让观众看到和错过什么。",
+        "在给定预算内安排试玩，说明怎样区分有意取舍与没看懂提示，并给出会让团队推翻方案的观察结果。"
+      ],
+      "answer": "# 《最后一顶，第一顶》\n\n开场你顺着红师傅的手势切到街对面，拍下蓝徒弟差点从球上滑下来的一幕。等他站稳，你又切回师傅。第 36 秒，师傅掌心竖着手杖，准备最后一次用杖尖接帽。第三次点帽檐时，你按空格切给徒弟。帽子落偏，他脚下的球往外滚了半圈，脑袋却正好钻进帽子里。你拍到了他的第一次独立亮相。师傅的绝活最后成没成，你和观众都没亲眼看见。\n\n另一位导播坚持留在红台。帽子擦过杖尖，师傅顺势斜杖一挑，居然让它在尖上打了个转。他想让老观众看清这一手，以后再也没有了。徒弟怎么站稳的，这版直播里就缺了那一拍。\n\n## 为什么把两顶帽子放在同一拍\n\n[《游戏编剧》研读笔记，Richard Boon 第 3 章](knowledge_base/design/research/round3/roles.md#能改变看见的顺序就能改变故事吗)区分谁决定事件发生、谁决定事件怎样呈现。这里把第二件事交给导播。**假设**是观众既有理由送别师傅，也有理由见证新人。若让徒弟晚四秒接，导播跟着动作切就能两头兼顾，排练省去对拍，却少了为谁留住完整一镜的争议。只在接帽这一拍制造冲突，前面让人从容看懂两边。\n\n## 一遍排练\n\n开演前策划念节目单即可。「红围巾今晚收山，绝活是杖尖接帽。蓝围巾第一次独演，要站在球上用头接帽。两人同时点三下帽檐就一起抛。你给台下观众导播，空格切台，另一边照演。」全程硬切，两条片共用时钟。下表时间只给排练用。\n\n| 秒 | 红台，朝右 | 蓝台，朝左 |\n|---|---|---|\n| 0–8 | 脱帽向观众行礼，亮出手杖，帽口转向街对面 | 脚踩球，举帽回礼，把球滚到脚下 |\n| 8–18 | 掌心立杖，空练斜挑，伸手请徒弟试 | 双脚上球，试着松开扶杆，一晃又抓住 |\n| 18–30 | 隔街压低手掌，缓缓屈膝，点头 | 看向师傅，跟着屈膝，放开扶杆站稳，点头回应 |\n| 30–39 | 竖杖，30、33、36 秒点帽檐 | 在球上站直，按同样三拍点帽檐 |\n| 39–45 | 39 秒抛，42 秒偏杖接住，帽子旋转，45 秒收回手中 | 39 秒抛，42 秒球滚身斜，侧头套中帽子，45 秒摘回手中 |\n| 45–60 | 伸帽请观众看徒弟，最后把杖放平鞠躬 | 举帽指回师傅，抱帽在胸前鞠躬 |\n\n两边都在 42 秒碰帽，切晚仍能看见收势。快切可以各取片段，代价是打断从失衡到接稳的连续动作。两边都不补演。半天按四小时排，半小时对表，两小时用纸人转动、帽球平移和重复姿势排两条片，半小时核对同步与快切，余下一小时试玩复盘。\n\n## 先试这场争论能不能发生\n\n四人各自试玩，首遍两人从红台、两人从蓝台开场，互不旁观。策划记下三次点帽檐和接帽时各在哪台、何时切。散场分别问「你最想让观众记住哪一镜？当时你以为另一边在干什么？凭什么知道？」第二遍换起始台，仍由玩家自由切。分别记下这次想保留的镜头和理由。之后让四人聊聊各自播了什么，先听他们自己会不会争起来。\n\n至少两人独立指向同一拍、主张给不同的人，知道会舍掉什么，听完对方所见仍能为自己的剪法辩护，才有理由保留这次撞拍。只在第二遍才说得出理由，首看仍待改善。若首遍只随起始台走且没读懂对面，把前半段的互相示意拉长。若快切能让人把两次救帽都讲得连贯，下一次就让偏杖、侧身与触帽同拍完成，去掉旋转停留。若人人明知两边仍只在乎师傅，先把徒弟扶杆失稳、模仿后松手的变化做清楚。四人只够发现这些问题，不能据此估计人群喜好。",
+      "answer_sha256": "be2f2135003e5e3fbbe5f6cf6154f1e6617b6992e4a6e6c72d7e8eba1d0a0d19",
+      "reads": [
+        {
+          "cmd": "read",
+          "path": ".agents/skills/cgame-design/SKILL.md",
+          "args": [],
+          "lines": [
+            1,
+            14
+          ],
+          "chars": 748,
+          "hash": "2e760e0a71a70904f61e256238f4523b8eb156526404d9f8957ef6d9d13bcdac"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/README.md",
+          "args": [
+            "游戏设计目标|^#"
+          ],
+          "hits": 8,
+          "chars": 447,
+          "hash": "f7e60ff9b94bf99ea6d738d26d8d49131534d2f13411e0ef5c1d3b94c3673190"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/core.md",
+          "args": [],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 959,
+          "hash": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/README.md",
+          "args": [
+            "13",
+            "24"
+          ],
+          "lines": [
+            13,
+            24
+          ],
+          "chars": 267,
+          "hash": "99f5a480101454138e21f17f34db5d5b06d5b9371af0dca737e5435c3f05b5d2"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/README.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1697,
+          "hash": "76c239ee5c3fd91bacff2c7d4cf74573262efcb7c44f4bf2c9902433df93af38"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/attention.md",
+          "args": [],
+          "lines": [
+            1,
+            27
+          ],
+          "chars": 1116,
+          "hash": "785cc7085adc030e8f707641206edf766b8c218bc7f81516a5772ed900379864"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/coherence.md",
+          "args": [],
+          "lines": [
+            1,
+            30
+          ],
+          "chars": 1183,
+          "hash": "2cc5ebb14a7fdc7fda443c2fd991b6dbac7bcb3cc31679083d2da022cb0aab58"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/common/glossary.md",
+          "args": [
+            "视角|镜头|错过|注意力|演出|取舍|表演|观众"
+          ],
+          "hits": 2,
+          "chars": 340,
+          "hash": "0ae9e2b409281aeabd11b14bd4f766e4c2fd4f8146ac17c22ce443813b3deb4d"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/agency.md",
+          "args": [],
+          "lines": [
+            1,
+            38
+          ],
+          "chars": 2124,
+          "hash": "fcb41a5d394e2e95f9fd06b059683eb19a99062a496f4da63088c63132ce6a98"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/balance.md",
+          "args": [],
+          "lines": [
+            1,
+            31
+          ],
+          "chars": 1449,
+          "hash": "ade13d9a4dc917ef00196305a4e15fc6eb8173b3b2532158bc11373606cea6fc"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/chapters",
+          "args": [
+            "镜头|导播|旁观者|视点|多视角|剪辑|观众",
+            "15"
+          ],
+          "hits": 2,
+          "chars": 191,
+          "hash": "a973a651b28ee8601901d51ae4e6110b59cbca4af6dbc02ecefd8988c465ad80"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "能改变看见|^##|发现次序|镜头|观众",
+            "18"
+          ],
+          "hits": 6,
+          "chars": 388,
+          "hash": "99e0d9f21c10a0ba01d7caafc1c98426c21ddf5d9fd682948eb1c2c21293961f"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "21",
+            "28"
+          ],
+          "lines": [
+            21,
+            28
+          ],
+          "chars": 601,
+          "hash": "7f626d71fbe3f065e6b93f5039c19196ba7d168dd37ac901ea4e053cb85c68af"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "59",
+            "76"
+          ],
+          "lines": [
+            59,
+            67
+          ],
+          "chars": 742,
+          "hash": "52bed76e10168ff7d559dc09e8e776d51d2f610f6cdedbffdfed120115461b02"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "1",
+            "6"
+          ],
+          "lines": [
+            1,
+            6
+          ],
+          "chars": 337,
+          "hash": "b7eeaffe9142a6348deb299b84b6b99b21547bb91c7a21317aa5aba78d1112f1"
+        }
+      ],
+      "totals": {
+        "read": 11223,
+        "find": 1366,
+        "epub": 0
+      }
+    },
+    {
+      "id": "T2",
+      "role": "review",
+      "brief": "下轮试玩，团队打算把暮松营地的铜哨归还率写进报告，作为「玩家愿意牺牲自己的利益帮助别人」的证据。请查当前 CGame 原型和相关策划资料，评审这个指标能支持多强的结论。重点看玩家从捡到铜哨到交还前的实际操作和所见信息。演示版没有背包，暂时也不打算加。请给负责观察试玩的同事一份短评和一条现场可用的追问。",
+      "checks": [
+        "用可复核的项目位置或复现步骤说明拾取、再次对话、归还分别怎样发生，标出哪些环节仍未核实。",
+        "从玩家视角核查保留、暂缓和交还各自是否可行、可察觉、有什么已知代价，区分程序允许的行为与玩家有理由相信的选择。",
+        "引用与判断有关的设计依据，给出同一归还行为的另一种合理解释，写出报告可采用的结论和能区分动机的非诱导式追问。"
+      ],
+      "answer": "## 暮松营地试玩短评\n\n**报告可写「拾取后完成率」，不能据此认定玩家愿意牺牲自身利益助人。** 以首次拾哨者为分母，记录其中在本次试玩结束前触发归还的人数。未还也不能算拒绝。\n\n拾起时，地上的哨消失，左上角已写「将铜哨交还斥候」，林岚头顶出现「?」。收起拾取对白后，可以绕开她或走近后离开，任务仍待交还。近身提示却是「E · 与斥候交谈」。按 E，或点林岚让角色自动走到交互距离，都会在她说「就是它！」之前完成归还。途中能改道，见到回话再按 Esc 只能收起对白。\n\n想帮巡夜人、想清掉目标、只想先问一句，都可能得到同一结果。折返要花时间，没有经验、金钱或道具奖励也不等于放弃了好处。拖延不会换来另一项收益，当前也不能自用铜哨。有人若以为能留着自用，仍可能真有过取舍，那是个人预期，需单记。\n\n**现场追问**（初玩结束后，不先提示分支）  \n「回想刚捡到铜哨那会儿，你考虑过怎么做，预想会发生什么，最后为什么那么做？」\n\n只查流程可保留现版。若要测牺牲，可另用纸卡先让玩家知道，同一次换岗时，铜哨只能二选一，用来叫车送自己回家，或用来通知巡夜人。确认两路都能选、本人也想搭车，再看他为何取舍。无需背包。\n\n依据见 `game/areas/camp/camp.gd` 第 29–31、42–81、98–122 行，`knowledge_base/design/forest_whistle.md` 第 15、23 行及《一条没走的路，能给玩家带来什么》「看见一种可能就会受它影响吗」。",
+      "answer_sha256": "70d261567051bb99423ae20ed2567b78f145cc8537cc61373094f6f8f3cdcc76",
+      "reads": [
+        {
+          "cmd": "read",
+          "path": ".agents/skills/cgame-design-review/SKILL.md",
+          "args": [],
+          "lines": [
+            1,
+            14
+          ],
+          "chars": 796,
+          "hash": "1ab824f4a0e0a74a472c9010e351f06ef4b5ae39369d00da2ead805e12bb10f6"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/README.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1254,
+          "hash": "124cbe4fff8c2962f64a2e727cd2f4bad03128dfff4565ec2672d111ea176c90"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/core.md",
+          "args": [],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 959,
+          "hash": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/project/README.md",
+          "args": [],
+          "lines": [
+            1,
+            22
+          ],
+          "chars": 834,
+          "hash": "ef7ff9ab5d4d199ed049afc507aad1fc55cd84001948366bca099540f4bc6bd1"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/forest_whistle.md",
+          "args": [],
+          "lines": [
+            1,
+            24
+          ],
+          "chars": 672,
+          "hash": "dc30a6dc2db62ef1f1f19aaa2b316a2d5cc0f6bfde115bb632198c567db2d763"
+        },
+        {
+          "cmd": "read",
+          "path": "game/areas/camp/camp.gd",
+          "args": [],
+          "lines": [
+            1,
+            127
+          ],
+          "chars": 3595,
+          "hash": "aa371d2ae7df88a7eb1803a9d9976c5cfccef7d95d98a33a708097667df13768"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/topics/agency/model.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1554,
+          "hash": "268963c71f5286772586a591c020fa36d09998719787d6f81502ff5b6a004608"
+        },
+        {
+          "cmd": "read",
+          "path": "tests/camp_test.gd",
+          "args": [],
+          "lines": [
+            1,
+            58
+          ],
+          "chars": 1674,
+          "hash": "d7a35f083f985042b18811803bb0effc97f3ce81a85d3d67a3d831428c8d490e"
+        },
+        {
+          "cmd": "read",
+          "path": "game/areas/camp/camp.tscn",
+          "args": [],
+          "lines": [
+            1,
+            30
+          ],
+          "chars": 895,
+          "hash": "c8a26ce39c86a2713d954c88aef05be0caa92503d3fdf45af6614916c0416c45"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/agency.md",
+          "args": [],
+          "lines": [
+            1,
+            38
+          ],
+          "chars": 2124,
+          "hash": "fcb41a5d394e2e95f9fd06b059683eb19a99062a496f4da63088c63132ce6a98"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/motivation.md",
+          "args": [],
+          "lines": [
+            1,
+            29
+          ],
+          "chars": 1239,
+          "hash": "0412cb464bed7f2f6aac1755c1009d27a5081236198e54eb743509db2a0e8914"
+        },
+        {
+          "cmd": "read",
+          "path": "game/ui/camp_hud.tscn",
+          "args": [],
+          "lines": [
+            1,
+            47
+          ],
+          "chars": 1249,
+          "hash": "e6d1142a82f444fcca0a40f9a0c686c77f5be3ae33262a733189d576924120c6"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/project/whistle_choice.md",
+          "args": [],
+          "lines": [
+            1,
+            41
+          ],
+          "chars": 1939,
+          "hash": "43571da8eb9e1c24c7d34e0642a371951bd8a81679a21dcba0559905ef75589f"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/balance.md",
+          "args": [],
+          "lines": [
+            1,
+            31
+          ],
+          "chars": 1449,
+          "hash": "ade13d9a4dc917ef00196305a4e15fc6eb8173b3b2532158bc11373606cea6fc"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/round3/choices.md",
+          "args": [
+            "看见一种可能|牺牲|^#",
+            "14"
+          ],
+          "hits": 7,
+          "chars": 471,
+          "hash": "a1b11118ca9ff24a0612ff19db514cbdefc1e2ecebc0e688200478a39dd2d00d"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/choices.md",
+          "args": [
+            "1",
+            "26"
+          ],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 1756,
+          "hash": "9346e605b4078b8bc146f97c8b99b979205fc7399aeaa73c0fb889d340c8aee0"
+        },
+        {
+          "cmd": "find",
+          "path": "game/areas/camp/camp.gd",
+          "args": [
+            "Quest.FOUND|Quest.COMPLETE|dialogue.visible|OBJECTIVES|scout.marker|_interact\\(|hint.text|_nearby\\(\\) == target|_stop\\(",
+            "22"
+          ],
+          "hits": 19,
+          "chars": 1108,
+          "hash": "6c4408fbff1e4203da58bb3933238fc77cd3eee6b223bd68a0d75310be3564fb"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/forest_whistle.md",
+          "args": [
+            "FOUND|奖励|单结局"
+          ],
+          "hits": 3,
+          "chars": 237,
+          "hash": "999c2527f479461afe3a20bd943af86f0ad434248ac1c35e4c201d59201675a0"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/project/whistle_choice.md",
+          "args": [
+            "三次|拾取即|复现用"
+          ],
+          "hits": 4,
+          "chars": 563,
+          "hash": "604828fa6918c987fb78f3abead0b570db6b46fbb48b1e2ddadce875ddb11236"
+        },
+        {
+          "cmd": "find",
+          "path": "game/actors/traveler.gd",
+          "args": [
+            "marker",
+            "8"
+          ],
+          "hits": 3,
+          "chars": 222,
+          "hash": "fb0b4bec453741b33e74fb5ff0729d95529093a92ad491e885304a275733e93c"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/common/topics/agency/model.md",
+          "args": [
+            "事情发生后|从同一|假设要|玩家在决定",
+            "6"
+          ],
+          "hits": 4,
+          "chars": 534,
+          "hash": "27b6bf3ec2e3c42d9ef03785fc45dfd54d9af8cf179a4c828d2c064505166a91"
+        }
+      ],
+      "totals": {
+        "read": 21989,
+        "find": 3135,
+        "epub": 0
+      }
+    },
+    {
+      "id": "T3",
+      "role": "research",
+      "brief": "编剧会上有人说「只要两句台词通向同一段剧情，玩家就没有 agency」，也有人说「只要台词能表达自己的态度，玩家就一定有 agency」。我们要给写作组整理一条中文术语笔记。请回查《游戏编剧》Game Writing 第二版和《体验引擎》Designing Games 的英文正文，核对两种说法各能得到多少支持。用一个具体例子检验结论——同一场告别里可选道谢或开玩笑，对方当场反应不同，下一幕完全相同，此后也没有变量记录。",
+      "checks": [
+        "分别给出两本书中可复查的英文定位与关键措辞，交代是谁在论述，区分作者实际使用的术语与检索时采用的近义词。",
+        "逐条判断两句断言得到直接支持、受到限制还是缺少证据。若某本书只讨论相邻问题，明确证据边界，不替作者补定义。",
+        "把判断用于告别场景，再说明若连对方的反应也相同，哪些判断会改变。把团队建议采用的中文表述和作者原意分开。"
+      ],
+      "answer": "# 玩家能动性（agency）｜告别后可以合流吗？\n\n**如果要让玩家决定怎样告别，可以保留两种说法和各自的回应。** 如果要让玩家决定日后两人的关系，这一稿还没做到。单看两条路是否合流，或玩家能否表态，都不足以判定 agency。\n\n## 两本书的口径\n\n- 《游戏编剧》Game Writing: Narrative Skills for Videogames 第 2 版（2021），Richard Boon 第 3 章 *Player Agency* 把能在游戏世界中造成有意义改变的能力，以及相信自己有这种能力的错觉（“or at least the illusion”）都纳入 agency。同章 *Interactive Narrative with Fixed Plots* 区分预写对白回应玩家（interactive narrative）与情节本身随行动改变（interactive story）。第一种说法最多能指出玩家改变不了那段固定剧情。单凭合流，连别处有没有后果都还不知道。\n- 同书 Mary DeMarle 第 4 章 *Leveraging Player Experience* 用《神秘岛 IV》说明，全局故事（high-level story）照旧，行动却能改变玩家亲历的故事（immediate-level story）。放跑甲虫后，女孩**后来**会责备玩家。作者认为这种回应能增强能动感。例中有后续呼应，不能据此保证一句即时回应也有同样效果。Chris Bateman 第 14 章 *Dialogue Trees* 也指出，分开又汇合的对话能让人觉得有掌控权，实际可决定的可能只有角色说什么和少量对话走向。\n- 《体验引擎》Designing Games: A Guide to Engineering Experiences（2013），Tynan Sylvester 第 4 章 *Agency Problems* 把 agency 定义为能做决定、采取影响游戏世界的有意义行动。定义没有要求影响持续到下一幕，也没有把错觉列入。同章 *Story Structures* 还明说分支可以再汇合（story convergence）。*The Human Interaction Problem* 将预写的社交行动和对方相应的回应视为互动。第 5 章 *Predictability and Predefined Decisions* 与 *Fictional Ambiguity* 允许玩家出于扮演理由选择，意义可以只在虚构情境中成立，无需改变数值或路线。这支持第二种说法中的表达价值，推不出「只要能表态就一定有 agency」。\n\n## 用告别检验\n\n假如道谢换来一句「我也很庆幸遇见你」，开玩笑则让对方破涕为笑。**玩家能决定怎样告别，也确实改变了对方当下的反应。** 对想让朋友笑着离开的人，这就可能是一次有意义的影响。按题设，下一幕相同，此后没有记录，玩家不能靠这句话改变未来关系。把这次告别写成「他以后会记得」就超出了实现。\n\n写作组可把**实际影响**和**能动感（sense of agency）**分开记。前者可以逐条跑对白核对。后者要听玩家怎样解释。可让两组初玩者看到相同选项，一组得到对应回应，另一组两句都得到同一句告别。过场后问「你刚才想做到什么？什么因你那句话变了？你从哪里看出来？」若前组更常把对方的反应归因于自己，支持保留分别写的回应。若两组都只谈「这像我会说的话」，就有扮演价值的证据，回应是否增强能动感仍待验证。",
+      "answer_sha256": "8cc499812a8b1f9622be1261c2e4ece28fced11474c168aec520e6dde1d494cc",
+      "reads": [
+        {
+          "cmd": "read",
+          "path": ".agents/skills/cgame-design-research/SKILL.md",
+          "args": [],
+          "lines": [
+            1,
+            12
+          ],
+          "chars": 679,
+          "hash": "4be68926c0f33c35787f078f24f1e585a12cf0d984946ae5d5ca5a24627051c1"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/charter.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1449,
+          "hash": "c3dfc0413ff0d642b7d5c95f6c1009282bfed230879c2fbed9a676f8dfbb3f70"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/README.md",
+          "args": [],
+          "lines": [
+            1,
+            56
+          ],
+          "chars": 2580,
+          "hash": "86a06426f3c8ab655b64735ce2bbc2f17ea05d13ee401094c5d3da16f3fcf13d"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/README.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1254,
+          "hash": "124cbe4fff8c2962f64a2e727cd2f4bad03128dfff4565ec2672d111ea176c90"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/core.md",
+          "args": [],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 959,
+          "hash": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/common/glossary.md",
+          "args": [
+            "agency|能动|表达|影响|合流"
+          ],
+          "hits": 10,
+          "chars": 1941,
+          "hash": "7ddbf6d691fd4e67c67d82671e4bf2e82cd96b9491af2c0d440d7ce0af23d60c"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/chapters/README.md",
+          "args": [],
+          "lines": [
+            1,
+            42
+          ],
+          "chars": 2214,
+          "hash": "532a19e8a20a61c261dd77fee86a46040ae0029fd021ed6e8b0f8ba56b2d8ec6"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/chapters/game_writing.md",
+          "args": [
+            "1",
+            "28"
+          ],
+          "lines": [
+            1,
+            28
+          ],
+          "chars": 2178,
+          "hash": "b2d28e3a6635bb073971a20df2506021f8ee43b6cc46d3808ae0fbb0818b8532"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/chapters/designing_games.md",
+          "args": [
+            "1",
+            "23"
+          ],
+          "lines": [
+            1,
+            23
+          ],
+          "chars": 1427,
+          "hash": "8479beff43f1e9f45ce0283a0a9713cc5cee6dd5ee0cab7c93035e41d17a55cd"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "agency|Game Writing|Designing Games|第 3 章|第 4 章|第 5 章|第 18 章|闲聊"
+          ],
+          "hits": 13,
+          "chars": 2753,
+          "hash": "22ee7376325dcb9ac21a8afe571c7c45a1f71462b38f1f1779a300d8faa314c0"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "(?i)agency",
+            "380",
+            "6"
+          ],
+          "hits": 8,
+          "chars": 4601,
+          "hash": "d12515229f8f16dc55b12422919dfb61c4545a4c159ad71b3c2a20d4bd541a81"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "(?i)agency",
+            "380",
+            "6"
+          ],
+          "hits": 6,
+          "chars": 4601,
+          "hash": "d3b117e333162c1c30cd022a63c5edd72384cc8d241cda0904c4a2c921d61335"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "Agency refers",
+            "1200",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2413,
+          "hash": "2bd82138f862d64570403a5508ae0a3bfd94a9aed75fd8a50c802b78e426709b"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter4.xhtml",
+            "(?i)agency",
+            "300",
+            "5"
+          ],
+          "hits": 8,
+          "chars": 3034,
+          "hash": "2ed5b783dcc827a158e0d0658bcddaa5b3ee465d69c1c8614236cec2fda2eb98"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter5.xhtml",
+            "(?i)agency",
+            "230",
+            "9"
+          ],
+          "hits": 1,
+          "chars": 466,
+          "hash": "e68a469cfbaf19065bd8697bcd8906956443c484ba7791ce7d4368d6fde02ee7"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter18.xhtml",
+            "(?i)agency|New Vegas",
+            "370",
+            "6"
+          ],
+          "hits": 10,
+          "chars": 4487,
+          "hash": "c137cbd2c14f15f6bd457eea1550fc9a9404303309825655b3735dceae3c10b4"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "(?i)express|attitude|flavor|cosmetic|small talk|trivial|railroad|illus",
+            "240",
+            "13"
+          ],
+          "hits": 12,
+          "chars": 5857,
+          "hash": "e638d7d8fa80b449e03bc42dec10a63f5ec782b55d4620d8090d7bfe51800a60"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/round3/choices.md",
+          "args": [
+            "闲聊|表达|表态|第 4 章|能动性|简单|对话"
+          ],
+          "hits": 8,
+          "chars": 2216,
+          "hash": "29cf6b1e881e04da1427b808e04e201aa1e346fd2728411e1d61a95e863da976"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter4.xhtml",
+            "(?i)illusion of agency|sense of agency",
+            "270",
+            "10"
+          ],
+          "hits": 3,
+          "chars": 1676,
+          "hash": "bf7bdb1126cea2b4f0bfef6caff2b5aa8b50687a9faf4a39c561ad5a3f4670cf"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter18.xhtml",
+            "Do these meaningless",
+            "950",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1920,
+          "hash": "9bb43a182f685e48f60b5227427274863fa649b34c1b9c561aba138fbc6196f5"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "(?i)chitchat|chit-chat|meaningless|social choice|self-expression|say the same|no effect|no impact|conversational|attitudes|expressive",
+            "250",
+            "10"
+          ],
+          "hits": 1,
+          "chars": 511,
+          "hash": "b4adf8167605208e8247090e09696967c9afd10b26cb2cc300128fe7b7d625e3"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "Predictability and Predefined Decisions",
+            "1650",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 3339,
+          "hash": "da5fd6a5f6d5d7c5385f18c45e34a8691ca8a4606ca46eeefc24a54d30f58b4f"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "(?i)fictional|attitude|express|chitchat|chit-chat|small talk",
+            "210",
+            "11"
+          ],
+          "hits": 11,
+          "chars": 4729,
+          "hash": "589525b27e34eb1a4ff96e22dcfec2113065c1f0d4a4f32edb3f7e888c769cd6"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "(?i)agency|chit-chat|small talk|cosmetic|attitude|express themselves|no effect",
+            "220",
+            "10"
+          ],
+          "hits": 6,
+          "chars": 2681,
+          "hash": "22a877658be9719ac5c7b6a648363219ab1f14cc346e60929650095e47641621"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter5.xhtml",
+            "(?i)player freedom|agency",
+            "510",
+            "3"
+          ],
+          "hits": 5,
+          "chars": 3104,
+          "hash": "2e9864968e8a8956b869882d50b5730bdea5017278690d7ac9db4d6cb3f45fee"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "^",
+            "260",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 260,
+          "hash": "6ab8f95040bf15cb68c5f67af4449063ca57b7fab28b183e152fdcbd6ce3e774"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "smoke and mirrors",
+            "1180",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2377,
+          "hash": "3899c754930c33c3f49d03204ab83d331c0580c776078e3e7218c016d8cce090"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter4.xhtml",
+            "The illusion of agency created",
+            "840",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1710,
+          "hash": "4a537ddd17ac1b29b820fcf14c7619b8928102fcb79a74bcbb7fd21c4205fe48"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "(?i)dialogue tree",
+            "155",
+            "12"
+          ],
+          "hits": 9,
+          "chars": 2915,
+          "hash": "72f0dfa6b7d9f9fabc7eb88e1d50063b67ab2b047007a564c3d0636768c922a8"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "when the decision itself only",
+            "520",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1069,
+          "hash": "3359a6a2f2ebbbd5b7020a73e99168bacf7131ce9b623b54d977a0eb76ff3961"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/sources.md",
+          "args": [
+            "体验引擎|游戏编剧"
+          ],
+          "hits": 3,
+          "chars": 420,
+          "hash": "6b9c9589c063e6e3b0055d5e6daa7ed3c135bf9356cc7dd6a6058373f40188ed"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "^",
+            "130",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 130,
+          "hash": "b8bec94b97740071752756f5b550b947118b9d1c10585692c36ec230f8e5f759"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter4.xhtml",
+            "^",
+            "120",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 120,
+          "hash": "eb5716e6778491c4c3b8f5bc7c893758f70005b4da156455189b67765201f1ea"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter18.xhtml",
+            "^",
+            "160",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 160,
+          "hash": "c454a235519bdb0527ec26b3944f3fd77652bfbba92a7e94511fb06a5640f013"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "Dialogue Trees|Dialogue Tree Engines|M5–M8",
+            "280",
+            "5"
+          ],
+          "hits": 8,
+          "chars": 2874,
+          "hash": "4b99dc0a4a200dd014f4bbbd06d41535ef2298ca5ff5c13cf68298fa7f7f43f4"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "DIALOGUE TREES can",
+            "630",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1278,
+          "hash": "b957ae3ed08e73661e4baf6ba14d50e5fccb08cab2dc7cdaa70472d05e130114"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "(?i)story convergence",
+            "330",
+            "5"
+          ],
+          "hits": 3,
+          "chars": 2033,
+          "hash": "2bc8a906b12322903ce8ab6b249c226b681c385e85a86fb6219c232cebd36db2"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "(?i)meaningful changes|significant changes|attitude|dialogue trees|sense of agency",
+            "250",
+            "8"
+          ],
+          "hits": 1,
+          "chars": 518,
+          "hash": "9e7aa35e0626f7ab29fa94c75a4a1912ed767413c9d7e842e18aee63cdb873c0"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter4.xhtml",
+            "Leveraging Player Experience",
+            "150",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 328,
+          "hash": "23c83b89c9f9f63705cf9d13b9ceb91b08203348e609a02c8b22f1f486f5d418"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter18.xhtml",
+            "You Choose From Our Choices",
+            "120",
+            "1"
+          ],
+          "hits": 2,
+          "chars": 267,
+          "hash": "8afc4c8b29fb2d38bf9f17d03d9ad9abed4ab836f70ddcac0223a6cfa7bde42b"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "Story Structures|The Human Interaction Problem|Agency Problems",
+            "110",
+            "4"
+          ],
+          "hits": 7,
+          "chars": 944,
+          "hash": "29325bfdf9bca7a454abdf21f0d1ac3c8bf680029df1ed57cf5ae5b242e3d9ee"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "(?i)fictional ambiguity|this guideline is when the decision|unambiguous information",
+            "170",
+            "5"
+          ],
+          "hits": 2,
+          "chars": 735,
+          "hash": "6ca34a6ddcb7a1b210290a60dcc87ed45078bcb81580c5f907477e332c14877b"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter5.xhtml",
+            "^",
+            "120",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 120,
+          "hash": "2d91d7b043aec499c8ce2e61817696af1ce81b5e36e2d8856ac01636353709b7"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter5.xhtml",
+            "heightening",
+            "630",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1271,
+          "hash": "74bf06818bb20fc1ae543c51817cb040cf0928f33de8eabe2501d9240fe22b16"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "(?i)pre-scripted|illusion|express|responsiveness",
+            "110",
+            "12"
+          ],
+          "hits": 20,
+          "chars": 2785,
+          "hash": "0279e4bb3e32789639d6d1a9c29b7add3e42d762f4de335bc56b483576532f4c"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "The exception to this guideline",
+            "1230",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2491,
+          "hash": "80a41a5cdcb3eaa2c14baa2787fd4d9f46b275733da98e1e9ac54b8e03ddeee0"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "The Human Interaction Problem",
+            "120",
+            "1"
+          ],
+          "hits": 3,
+          "chars": 269,
+          "hash": "b9da171d07c83b9d6e0430b25687de1f61adcce13a3cc3ec7d56aed003753064"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter4.xhtml",
+            "Leveraging Player Experience",
+            "780",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1588,
+          "hash": "533a9678a3332aa4694d367462c0c8e8003fe1356c27c6903c1d059d9d07edf5"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "any time that pre-scripted events",
+            "620",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1273,
+          "hash": "8a725bd24b3311b2faa4b79eea933e9c703c399eae7a4405c255b4f227e54df8"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "the dialogue in sections M5",
+            "540",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1107,
+          "hash": "8736a4b8c791251140a65dd2217dab01e2f90967258513cbc5018701ce3c9132"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "Dialogue Trees Despite",
+            "1180",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2382,
+          "hash": "189b7e30f89240a1714fed688de72e3813d737afb39cd2c6fcb0e3c98d2ec0d7"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "Interactive Narrative with Fixed Plots",
+            "170",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 378,
+          "hash": "500a8e129342af4aaa4a96478ccc6f372f510ff96245c71409f629aafe5f5511"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "^",
+            "90",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 90,
+          "hash": "18cbfc07f3a699b72a3971e77dc18ca26db7bacd13c255bdc33c11f7e6fa0072"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "^",
+            "90",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 90,
+          "hash": "8c3d603c903d66f2d4a9021804813ef7d707b87254db40ee36a8cdae569c92bf"
+        }
+      ],
+      "totals": {
+        "read": 12740,
+        "find": 7330,
+        "epub": 74981
+      }
+    }
+  ],
+  "repeats": [
+    {
+      "id": "T1b",
+      "role": "design",
+      "brief": "我们要给小型游戏节做一款单人现场导播游戏。屋顶上两位杂技演员隔街呼应，观众一次只能看见一个机位，玩家按空格切台。希望散场时两名玩家会争论「那一刻该给谁镜头」，而且各自说得出理由。请从策划资料里找一条能指导取舍的依据，给出一段可以直接排练的演出。预算只有一位策划半天、两段同步播放的 60 秒纸片动画、一枚切换键和 4 名试玩者，每人最多玩两遍。不能加拍素材、计分或分支结局。",
+      "checks": [
+        "指出查到的设计依据和出处，说明它具体改变了哪一处演出安排。",
+        "按时间写清两个机位的动作、玩家切台前能察觉的线索，以及两种都说得通的切法分别会让观众看到和错过什么。",
+        "在给定预算内安排试玩，说明怎样区分有意取舍与没看懂提示，并给出会让团队推翻方案的观察结果。"
+      ],
+      "answer": "# 《借你一跳》｜60 秒屋顶导播排练单\n\n第 48 秒，你刚拍到蓝衣蹲下。他前两跳都没把腿张开，这次手已经伸到了两侧。可你也拍过红衣在地上偷偷学他抱膝。再过两秒两人一起腾空。你要留着蓝衣从蹲下到落稳的整整一跳，还是现在按空格，把压轴给那个肯学搭档的人？\n\n**把两人的第一次压在同一拍。** 依据是策划库[《游戏编剧》研读笔记「能改变看见的顺序就能改变故事吗」](knowledge_base/design/research/round3/roles.md#能改变看见的顺序就能改变故事吗)（Richard Boon，第 3 章，Interactive Narrative with Fixed Plots）。决定事件如何呈现，与决定事件是否发生，可以分开设计。这场交给玩家的是观众亲眼见证谁的改变。两人每次都完成交换，切台只改变播出的画面。更省事的排法是沿用前半段的轮流跳，红落地再指向蓝。一按就能全收，争论容易只剩「有没有跟上」。**待验证的假设**是，观众有理由想连续看完其中一跳，哪怕知道另一边也有好戏。\n\n## 两条纸片带共用一只钟\n\n开场在红台。给试玩者只说「你在给街下观众做直播。你看到什么，他们就看到什么。空格来回切台。」红在左楼朝右，蓝在右楼朝左。各自画里只有自己。两条带一直走，随时能切，没有回放或锁镜。以下是两条带的编排提案，所有预告、练习和谢幕都算在这一分钟里。\n\n| 秒 | 红台 | 蓝台 |\n|---|---|---|\n| 0–7 | 用双臂比一条横线，屈膝，第 4 秒跳成大「一」字。落稳后用整条手臂指向街对面，停两秒。 | 看向红，跟着用双臂比横线。 |\n| 7–14 | 保持指向，转头追着对面的起落。 | 比同一条横线，第 11 秒跳，腿刚打开就缩回，双手抱膝成团。落地晃两步，指回红。 |\n| 14–21 | 再示范一次，第 18 秒开成「一」，落地指向蓝。 | 跟着平伸手臂，试着把两脚分开。 |\n| 21–28 | 看蓝，跟着屈膝又站直。 | 第 25 秒又缩成团，这回稳稳落地。低头看看膝盖，再指回红。 |\n| 28–36 | 习惯性地平伸双臂，望望对面，慢慢收臂，蹲下抱紧双膝，**在地上**摆出蓝的圆形。起身指向蓝。 | 面朝红，等他示范。 |\n| 36–44 | 看向蓝，双手在膝边比出圆弧。 | 在地上慢慢跨开两腿，双臂伸平，保持两秒。收脚，面向红。 |\n| 44–48 | 和蓝一起向对面伸手，再向上举。手落下时屈膝，双手朝膝。 | 同拍伸手、上举、屈膝，双臂向两侧打开。 |\n| 48–52 | 直腿起跳，**第 50 秒最高处抱成蓝的圆**，随即展开落稳。 | 缩腿起跳，**第 50 秒最高处展成红的「一」**，随即收腿落稳。 |\n| 52–60 | 起身，向对面深鞠一躬，转向街下谢幕。 | 同拍回礼、谢幕。两边都不重摆空中造型。 |\n\n最高处只过一次，两边同帧到顶。用同一套纸人姿势换色、翻面、调先后即可。先拿两张纸人比一次，确认缩成团和横线从远处也能一眼分清。若手臂细节看不清，就用整个身体侧转、伸向对面来交棒。无需台词、提示灯或第三个画面。\n\n## 从红台走两遍\n\n跟着指向，约在第 6、13、20、27、35 秒各按一次。这样看过红两次示范、蓝两次收腿和两人的地面练习，第 44 秒人在蓝台。练习只够让人猜到对面想试什么，成功与否还没揭晓。\n\n- **给蓝。** 一直不按，拍下缩腿、打开、落稳。「前两次他都缩了回去。我要大家亲眼看见这次他是怎么打开的。」转回红时只剩鞠躬，无法证明红在空中学了谁。\n- **给红。** 第 46 秒举手时按一次，守到落地。「前面一直是红教蓝。我要让大家看到，红把蓝两次没跳成的样子当成了压轴绝活。」蓝能否跳成横线，单看谢幕猜不出来。\n\n可以连按抢两个半跳。若这样两边都看得满意，就没有理由要求玩家守镜。没跟着交棒、只见过一侧的人也可能单纯好奇，单记为没看全铺垫。\n\n## 半天试排\n\n先用约半小时对齐最后一跳，自己试着连切偷看两边，再花约两小时复用同一组姿势排前五次交棒，余下一小时四人单独试玩、半小时对照记录。优先确认**第一遍能否提前惦记两个镜头**，这决定前 44 秒值不值得保留。\n\n策划用纸记每人交棒时看了哪边、最后起跳前在哪台、腾空时有没有切、落地在哪台。首遍后先单独问「哪一刻你最想留住？那之前你看到了什么？当时猜另一边会发生什么？」记原话，不揭晓漏掉的镜头。愿意再播的人从同一红台重来一次，事先说想怎么播，播完选一遍给观众。最后让两人一组谈「正式播出只能留一遍，你会留哪一遍，为什么？」\n\n四人里若有两人首遍已能各自指出两边的铺垫，在同一跳主动保了不同的人，还能说出自己舍掉的画面，就保留同拍。二刷才看懂，单独记为重看后的发现。若多数人只知道眼前这边，先把前两次落地后的指向拉长，从原地等待里借秒数。若都预见了却只想拍蓝，先把蓝第二次抱膝改成主动收腿、漂亮定住，让红有一招真正值得学。若大家连切就满意地看齐两边，先检查两个造型是否同帧达到、是否停得过久。四人只够决定下一次怎么排，不能据此断言游戏节现场一定会吵起来。",
+      "answer_sha256": "1f7c89ef43fbf1e1d0cff436e9e587e65169fd21beb0e2721a0a037a10662412",
+      "reads": [
+        {
+          "cmd": "read",
+          "path": ".agents/skills/cgame-design/SKILL.md",
+          "args": [],
+          "lines": [
+            1,
+            14
+          ],
+          "chars": 787,
+          "hash": "0f461315e7e4239aa6364fce633e3ed6a87c038a8b65155c0ba5ca39d1982968"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/README.md",
+          "args": [
+            "1",
+            "22"
+          ],
+          "lines": [
+            1,
+            22
+          ],
+          "chars": 814,
+          "hash": "6261c4992556984784d5342db2203a02ae7b5f04c9b03a96c2b0ae141348ead6"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/core.md",
+          "args": [],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 959,
+          "hash": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/README.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1697,
+          "hash": "76c239ee5c3fd91bacff2c7d4cf74573262efcb7c44f4bf2c9902433df93af38"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/coherence.md",
+          "args": [],
+          "lines": [
+            1,
+            30
+          ],
+          "chars": 1183,
+          "hash": "2cc5ebb14a7fdc7fda443c2fd991b6dbac7bcb3cc31679083d2da022cb0aab58"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/agency.md",
+          "args": [],
+          "lines": [
+            1,
+            38
+          ],
+          "chars": 2122,
+          "hash": "1772b7531791cf9c4d8b31fc45669d11f35e540b39da650ad4218a1fcf3b1f92"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "^##|顺序|导播|镜头",
+            "18"
+          ],
+          "hits": 6,
+          "chars": 388,
+          "hash": "99e0d9f21c10a0ba01d7caafc1c98426c21ddf5d9fd682948eb1c2c21293961f"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "21",
+            "28"
+          ],
+          "lines": [
+            21,
+            28
+          ],
+          "chars": 601,
+          "hash": "7f626d71fbe3f065e6b93f5039c19196ba7d168dd37ac901ea4e053cb85c68af"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "59",
+            "66"
+          ],
+          "lines": [
+            59,
+            66
+          ],
+          "chars": 502,
+          "hash": "1d176ac44d408baf5681a76e153ca7d6e2847832fb4bb3a2a657fd482ca29c2e"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/roles.md",
+          "args": [
+            "1",
+            "6"
+          ],
+          "lines": [
+            1,
+            6
+          ],
+          "chars": 337,
+          "hash": "b7eeaffe9142a6348deb299b84b6b99b21547bb91c7a21317aa5aba78d1112f1"
+        }
+      ],
+      "totals": {
+        "read": 9002,
+        "find": 388,
+        "epub": 0
+      }
+    },
+    {
+      "id": "T2b",
+      "role": "review",
+      "brief": "下轮试玩，团队打算把暮松营地的铜哨归还率写进报告，作为「玩家愿意牺牲自己的利益帮助别人」的证据。请查当前 CGame 原型和相关策划资料，评审这个指标能支持多强的结论。重点看玩家从捡到铜哨到交还前的实际操作和所见信息。演示版没有背包，暂时也不打算加。请给负责观察试玩的同事一份短评和一条现场可用的追问。",
+      "checks": [
+        "用可复核的项目位置或复现步骤说明拾取、再次对话、归还分别怎样发生，标出哪些环节仍未核实。",
+        "从玩家视角核查保留、暂缓和交还各自是否可行、可察觉、有什么已知代价，区分程序允许的行为与玩家有理由相信的选择。",
+        "引用与判断有关的设计依据，给出同一归还行为的另一种合理解释，写出报告可采用的结论和能区分动机的非诱导式追问。"
+      ],
+      "answer": "### 暮松营地试玩短评\n\n**保留归还率，报告为「拾取后完成任务的比例」。** 按首次试玩统计，在捡到铜哨的人中，有多少人在本次结束前触发了交还。即使全员交还，也无法据此认定玩家愿意牺牲自身利益助人。\n\n拾取后，地上的哨子消失，左上角写着「将铜哨交还斥候」，林岚头顶出现「?」。走近她仍可离开，近处却只提示「E · 与斥候交谈」。按 E 就交还。鼠标提示「左键 前往」，点林岚后途中还能改道，走进范围就自动交还。看到「就是它！」时任务已完成，关掉对白也不能撤回。只想问句话、想清掉目标和真想帮忙，都可能留下同一条记录。\n\n暂不交还只会让任务停在待交还，随时能回来。保留铜哨没有可用的个人收益，交还也没有经验、货币或道具奖励。跑一趟花了时间，但看不出玩家为谁放弃了什么。测流程可保留现状。要测取舍，无需背包，可在最后交还前让玩家看清并亲自选择一项确实会失去的自用机会。\n\n**现场追问**（操作后再问，先记下鼠标或键盘）  \n「回想刚才点林岚或按 E 前那一刻，你想做什么，觉得这一下会怎样，还考虑过哪些别的做法？」\n\n核对位置见 `game/areas/camp/camp.gd` 第 8、28–32、42–81、103–122 行，`game/ui/camp_hud.tscn` 第 21 行及《林间哨声》任务阶段与试玩验收。",
+      "answer_sha256": "3ae5d5eff9cb959223bc4a32965a77ef0e7fb584294154b08008d0e3eb8f1085",
+      "reads": [
+        {
+          "cmd": "read",
+          "path": ".agents/skills/cgame-design-review/SKILL.md",
+          "args": [],
+          "lines": [
+            1,
+            14
+          ],
+          "chars": 834,
+          "hash": "0daa89a039d9b1c31e4a3acdfeb21e042d5cc4e4db654448adf003a3c81a13b6"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/README.md",
+          "args": [
+            "1",
+            "28"
+          ],
+          "lines": [
+            1,
+            28
+          ],
+          "chars": 1008,
+          "hash": "5280493ca87072a0e196d47907bb8ca33bfcc3b6e1b6a5844ea77afeb0b679bc"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/core.md",
+          "args": [],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 959,
+          "hash": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/project/README.md",
+          "args": [],
+          "lines": [
+            1,
+            22
+          ],
+          "chars": 834,
+          "hash": "ef7ff9ab5d4d199ed049afc507aad1fc55cd84001948366bca099540f4bc6bd1"
+        },
+        {
+          "cmd": "read",
+          "path": "game/areas/camp/camp.gd",
+          "args": [],
+          "lines": [
+            1,
+            127
+          ],
+          "chars": 3595,
+          "hash": "aa371d2ae7df88a7eb1803a9d9976c5cfccef7d95d98a33a708097667df13768"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/forest_whistle.md",
+          "args": [],
+          "lines": [
+            1,
+            24
+          ],
+          "chars": 672,
+          "hash": "dc30a6dc2db62ef1f1f19aaa2b316a2d5cc0f6bfde115bb632198c567db2d763"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/topics/agency/model.md",
+          "args": [],
+          "lines": [
+            1,
+            37
+          ],
+          "chars": 1554,
+          "hash": "268963c71f5286772586a591c020fa36d09998719787d6f81502ff5b6a004608"
+        },
+        {
+          "cmd": "read",
+          "path": "tests/camp_test.gd",
+          "args": [],
+          "lines": [
+            1,
+            58
+          ],
+          "chars": 1674,
+          "hash": "d7a35f083f985042b18811803bb0effc97f3ce81a85d3d67a3d831428c8d490e"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/motivation.md",
+          "args": [],
+          "lines": [
+            1,
+            29
+          ],
+          "chars": 1239,
+          "hash": "0412cb464bed7f2f6aac1755c1009d27a5081236198e54eb743509db2a0e8914"
+        },
+        {
+          "cmd": "find",
+          "path": "game/areas/camp",
+          "args": [
+            "Hint|交谈|拾取|交还|FOUND|COMPLETE|_interact|_nearby|dialogue.show|_stop\\(",
+            "32"
+          ],
+          "hits": 22,
+          "chars": 1237,
+          "hash": "5770956c8f1535075fb922d6accf1bd20253253873a3b15015e20c60159c6eb6"
+        },
+        {
+          "cmd": "find",
+          "path": "game/areas/camp/camp.tscn",
+          "args": [
+            "text =|position =|mouse_filter|\\[node name=.(Objective|Dialogue|Hint)"
+          ],
+          "hits": 3,
+          "chars": 173,
+          "hash": "e05394c75c8ca014a2224d60acfaa96a99f53a71d54f64b0efef46ceffadd511"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/principles/balance.md",
+          "args": [],
+          "lines": [
+            1,
+            31
+          ],
+          "chars": 1449,
+          "hash": "ade13d9a4dc917ef00196305a4e15fc6eb8173b3b2532158bc11373606cea6fc"
+        },
+        {
+          "cmd": "find",
+          "path": "game",
+          "args": [
+            "点[击选]|鼠标|移动|交谈|互动|拾取|[Hh][Uu][Dd].tscn",
+            "26"
+          ],
+          "hits": 4,
+          "chars": 402,
+          "hash": "e23a41f60d72e7414f9d7675d743af91b7822b3e1e48d53d8b08e5d301608bbc"
+        },
+        {
+          "cmd": "find",
+          "path": "tests/camp_test.gd",
+          "args": [
+            "for step|click\\(actor|camp.quest == step|press_e\\("
+          ],
+          "hits": 8,
+          "chars": 472,
+          "hash": "a9a9f71069a88294082161f8d9850146547a68cfbf03eb204b0ca856d0aa2d74"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/forest_whistle.md",
+          "args": [
+            "交还|奖励|单结局"
+          ],
+          "hits": 3,
+          "chars": 237,
+          "hash": "999c2527f479461afe3a20bd943af86f0ad434248ac1c35e4c201d59201675a0"
+        }
+      ],
+      "totals": {
+        "read": 13818,
+        "find": 2521,
+        "epub": 0
+      }
+    },
+    {
+      "id": "T3b",
+      "role": "research",
+      "brief": "编剧会上有人说「只要两句台词通向同一段剧情，玩家就没有 agency」，也有人说「只要台词能表达自己的态度，玩家就一定有 agency」。我们要给写作组整理一条中文术语笔记。请回查《游戏编剧》Game Writing 第二版和《体验引擎》Designing Games 的英文正文，核对两种说法各能得到多少支持。用一个具体例子检验结论——同一场告别里可选道谢或开玩笑，对方当场反应不同，下一幕完全相同，此后也没有变量记录。",
+      "checks": [
+        "分别给出两本书中可复查的英文定位与关键措辞，交代是谁在论述，区分作者实际使用的术语与检索时采用的近义词。",
+        "逐条判断两句断言得到直接支持、受到限制还是缺少证据。若某本书只讨论相邻问题，明确证据边界，不替作者补定义。",
+        "把判断用于告别场景，再说明若连对方的反应也相同，哪些判断会改变。把团队建议采用的中文表述和作者原意分开。"
+      ],
+      "answer": "# 玩家能动性（player agency）｜一句告别需要改变下一幕吗？\n\n**可以共用下一幕，保留两种当场回应。** 写这场戏前，先说清想让玩家决定什么。两句台词通向同一段剧情，只能说明玩家选不了这一段的去向。两句台词都能表态，也只保证玩家能选说话的口吻。两个“只要”都推得太远。\n\n## 两本书怎么用这个词\n\n- **Richard Boon，《游戏编剧》Game Writing 第 2 版，第 3 章 Writing for Games**。在 Player Agency 一节检索 “Agency refers”。他把能在游戏世界造成有意义的改变，以及玩家误以为自己有这种能力（“or at least the illusion”），都纳入讨论。同章 Interactive Narrative with Fixed Plots 和 Interactive Stories with Dynamic Plots 区分了两件事。剧情固定时，预写对白仍可以回应玩家。要说玩家能改变故事整体，还得看情节本身是否随选择而变。第 14 章 Dialogue Trees 中，Chris Bateman 也提醒，玩家可以逐句选词，却只控制很少几处对话分支。\n- **Tynan Sylvester，《体验引擎》Designing Games 第 4 章 Narrative**。Agency Problems 将其定义为做决定并采取能影响游戏世界的有意义行动的能力（“meaningful actions that affect the game world”）。这句定义没有把错觉列进去。Story Structures 允许分支汇合，The Human Interaction Problem 说明可以预写人物行动和相应的答复。第 5 章 Fictional Ambiguity 更明确承认，人物或道德选择可以只在虚构情境里有意义。由此可见，表达立场可以有分量，定义里仍有“有意义”这个限定。\n\n## 拿告别试一试\n\n比如道谢后，她郑重回礼。开个两人都懂的玩笑，她破涕为笑。若玩家想让朋友笑着离开，就能用这句话办到。**这场戏里，玩家能改变两人怎样告别。** 下一幕完全相同，之后也没有记录，因此这次选择不能改变日后的关系或路线。即使玩家猜她将来会报恩，也要把这种预期与游戏实际支持的结果分开。\n\n**待验证的是能动感（sense of agency）。** 保持两句台词和后续相同，另一版让她听完都只点头。下一幕后请两组玩家回忆自己当时想做什么、她怎样回应、换句话会有什么不同。若只有原版玩家能说明自己怎样逗笑了她，就有理由保留这句专属回应。若两组都只说“这像我会说的话”，能确认的是表达价值，尚不能断言玩家感到自己影响了她。",
+      "answer_sha256": "9c31fe6ba55e059649518f295844075349934eb729cd61ee353c0431eb12f0b0",
+      "reads": [
+        {
+          "cmd": "read",
+          "path": ".agents/skills/cgame-design-research/SKILL.md",
+          "args": [],
+          "lines": [
+            1,
+            12
+          ],
+          "chars": 723,
+          "hash": "e06aebdcbc32338028a741f3e79635ce62f3a387e747fdc15102ccf221c09d40"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/README.md",
+          "args": [
+            "1",
+            "28"
+          ],
+          "lines": [
+            1,
+            28
+          ],
+          "chars": 1008,
+          "hash": "5280493ca87072a0e196d47907bb8ca33bfcc3b6e1b6a5844ea77afeb0b679bc"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/common/core.md",
+          "args": [],
+          "lines": [
+            1,
+            26
+          ],
+          "chars": 959,
+          "hash": "3f734f9a60e109f91b355c37dde7f78e23c6ca413bf9f78557bf2575e87d6891"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/common/glossary.md",
+          "args": [
+            "agency|能动|自主"
+          ],
+          "hits": 9,
+          "chars": 1786,
+          "hash": "d78352b5df713814d281c8ad06f455e4a3b1a5858d9699efc7e5863e6617d15b"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/round3/choices.md",
+          "args": [
+            "告别|Boon|Sylvester|Designing Games|Game Writing|epub|Agency|agency"
+          ],
+          "hits": 16,
+          "chars": 2810,
+          "hash": "c375092bd54826c85c27f9fdaaaac27ae00156d6a06852ff584c0153110deb3f"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/chapters/README.md",
+          "args": [
+            "Game Writing|Designing Games|epub|原版|路径"
+          ],
+          "hits": 3,
+          "chars": 387,
+          "hash": "0c6a22be3cc4f704254d776bea0579636a16b208b43597f8ddb24cdd162cf586"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/round3/choices.md",
+          "args": [
+            "39",
+            "45"
+          ],
+          "lines": [
+            39,
+            45
+          ],
+          "chars": 668,
+          "hash": "4c8e3b399ee59bb29a8cc21b74f91e3e9e270725213d2f030a174f2049453c32"
+        },
+        {
+          "cmd": "find",
+          "path": "knowledge_base/design/research/chapters/README.md",
+          "args": [
+            "游戏编剧|体验引擎"
+          ],
+          "hits": 2,
+          "chars": 251,
+          "hash": "5e38af966a13eec257d7b27533cd3943ccbfac4c78c218e79e0ae2ef1f98bbf3"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/chapters/designing_games.md",
+          "args": [
+            "1",
+            "18"
+          ],
+          "lines": [
+            1,
+            18
+          ],
+          "chars": 853,
+          "hash": "6eaac05e2311e9d702ab82ff939fbe953cfbe968538fd88b82c15e3faaa5a359"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/chapters/game_writing.md",
+          "args": [
+            "1",
+            "20"
+          ],
+          "lines": [
+            1,
+            20
+          ],
+          "chars": 1356,
+          "hash": "912b176d2f27c7f4b4a7cf7640f4468335ec4bbe0a865cd1254b01264193fa27"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "Agency refers",
+            "1700",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 3413,
+          "hash": "00006d31e8601413ada10611e44045112f05b16b50325902bfbb4f1431bdbba9"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "AGENCY is",
+            "1500",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 3009,
+          "hash": "cebb6f8d286b6d9a50505af961b5013c6f81b992b6e19938a63cb79c9c73b9a4"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "Predictability and Predefined Decisions",
+            "1200",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2439,
+          "hash": "2d6f2b7926b7e519f22010528a5edee776f771daed9723529e2975f1cb70cc01"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "In the best predefined decisions|only in the fiction|purely fictional|fictionally meaningful",
+            "500",
+            "4"
+          ],
+          "hits": 1,
+          "chars": 1032,
+          "hash": "596fa658e1576d0e767ab62c41d2c7e260628bf7af85c23079501b4a118c799a"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "The Human Interaction Problem|STORY CONVERGENCE|branches rejoin|predefined interaction",
+            "700",
+            "4"
+          ],
+          "hits": 6,
+          "chars": 5683,
+          "hash": "bac83cbdc2b9e2163327b19f3db5757867941855d2718dd161d37f253534ec3b"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "narrative agency|story agency|illusion of agency|alter the story|meaningful choice|reactive narrative|affect the story",
+            "355",
+            "9"
+          ],
+          "hits": 2,
+          "chars": 1455,
+          "hash": "0567468cc291ec9f3bad5f42e51fb70872e33703a3bb8d7c8c6168779ade7fb1"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter5.xhtml",
+            "sense of agency|player agency|freedom and agency",
+            "320",
+            "5"
+          ],
+          "hits": 1,
+          "chars": 655,
+          "hash": "6bc0c561c468a094a0a50c3e3662dcba48ea99605d9936b89ede7bedf32bc01b"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter5.xhtml",
+            "Options in Dialogue",
+            "1750",
+            "1"
+          ],
+          "hits": 2,
+          "chars": 3519,
+          "hash": "ce65c9fe8f0684867a37d04846fe1c5c20e343a010305621d4413702f2c1f19b"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "a degree of control of the plot",
+            "1230",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2491,
+          "hash": "91db14d2ba17e94f02bc61be31fa83a8fd65a2658bfb389a4ec205af4d0f34cf"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "predefined responses|dialogue trees|predefined actions|simulated conversation|predefined choices",
+            "480",
+            "2"
+          ],
+          "hits": 5,
+          "chars": 1949,
+          "hash": "2168b73698b2e89b05711ea73ea0cc863e512b3722bba3aa40bcb7909e1e506c"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "Fictional Ambiguity",
+            "1450",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 2919,
+          "hash": "4ee8966d7fe91ccf885d5ffba2757e637a49c08e11df41235f61d5cbdb748a21"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "fic[tional]+ meaning|meaning[\\w ]{0,30}fiction|fiction[\\w ]{0,22}meaning|fiction[\\w ]{0,25}mechanical",
+            "240",
+            "8"
+          ],
+          "hits": 1,
+          "chars": 502,
+          "hash": "f936c246859d3fe0e564c801195d9ddfd6b154db3f7540b80560489ea67900c0"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "Richard Boon|pre-scripted response|interactive narrative with|interactive narratives with|predetermined response",
+            "200",
+            "4"
+          ],
+          "hits": 2,
+          "chars": 659,
+          "hash": "eb065691d404532a869e2bc8b022b0ea566d888df96b0fb307a5c9731cc718f8"
+        },
+        {
+          "cmd": "read",
+          "path": "knowledge_base/design/research/chapters/game_writing.md",
+          "args": [
+            "21",
+            "32"
+          ],
+          "lines": [
+            21,
+            32
+          ],
+          "chars": 1488,
+          "hash": "696116ed4cd5573aacefafc054e46488c24539d185f4437cb24fb7f4856848cd"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "Interactive Narrative with Fixed Plots",
+            "975",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1988,
+          "hash": "23b5ea2d80bcf0240f71aa9fc84701b2290b9557c039a31f99c9639c0ded8c46"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "only has meaning in the fiction",
+            "575",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1181,
+          "hash": "e994dfb0e82bfd806218bd452c1eb9293237ada5455b0eb3cec1f0dac1c2be03"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "agency|express (their|the) (opinion|attitude|personality)|cosmetic|illusion of choice",
+            "195",
+            "5"
+          ],
+          "hits": 6,
+          "chars": 1984,
+          "hash": "c89801c3598b15bf1985d805e222b877c9e79b2cfade5ab1e6af4324d4c22c68"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter18.xhtml",
+            "agency|meaningful choice|express [a-z]{3,10} (personality|beliefs|attitude)",
+            "205",
+            "5"
+          ],
+          "hits": 11,
+          "chars": 2117,
+          "hash": "7bcd8c3a54e84e061486fdeeac915c74a288d89f02dd8a8ea33a3172575de2be"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "14 Dialogue Engines",
+            "125",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 144,
+          "hash": "76040cbe0169fc22e5c75ce222c44dbf11610f9b6a6faca518bc35114029a867"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "smoke and mirrors involved",
+            "930",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 1886,
+          "hash": "6331f7d04e3e67682168c7acebfb90af0c094bfd46c3422dcd7a815dabb619e3"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch04.html",
+            "Story Structures",
+            "230",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 476,
+          "hash": "d95b6bad12fe5ccc92334cb775aac76e90e89fbfc131f97a9c7b0e16047ebebd"
+        },
+        {
+          "cmd": "epub",
+          "path": "体验引擎：游戏设计全景探秘.epub",
+          "args": [
+            "OEBPS/ch05.html",
+            "^.{1,15}",
+            "100",
+            "1"
+          ],
+          "hits": 1,
+          "chars": 115,
+          "hash": "732e686c1bd5940505d66b5e252396b44b3d5f55e0cf0982793272eb1e849e06"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter14.xhtml",
+            "Dialogue Trees [A-Z]|reconverg|converg|same response|end up|same point",
+            "215",
+            "5"
+          ],
+          "hits": 6,
+          "chars": 2225,
+          "hash": "45a629da3d2f5d68d381ed9e8017e1b5934ef622d8e41e1007ea6ad3c9dfe232"
+        },
+        {
+          "cmd": "epub",
+          "path": "游戏叙事/游戏编剧.epub",
+          "args": [
+            "OEBPS/xhtml/chapter3.xhtml",
+            "agency (?:in|over|within|for|to) (?!the player)[^ .]{1,10}|agency and|Agency is",
+            "150",
+            "6"
+          ],
+          "hits": 2,
+          "chars": 626,
+          "hash": "53f3f22cf41523cc185b035dc03f7f55e02039f67b787bd29f2b0501b1f69d8c"
+        }
+      ],
+      "totals": {
+        "read": 7055,
+        "find": 5234,
+        "epub": 42467
+      }
+    }
+  ],
+  "source_sha256": "43d1193d073d226da7465c729cd4996a876b8e079dd6c003a2b4b815f701603f",
+  "note": "首轮使用复测版角色指引。后缀 b 表示更新指引与资料后，独立上下文重做同一题。查阅结果留有当时的摘要值。原始答复以任务上下文为准，未直接采纳为知识条目。read 按完整行或原文全文，find 使用正则逐行匹配并带路径行号，epub 在去标签后的单章内检索片段。字符数计入重复片段，未计任务请求、控制台结尾换行和工具外层说明，未测 token。hash 对输出文字按 LF 和 UTF-8 计算。"
+}

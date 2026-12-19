@@ -1,0 +1,9 @@
+{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
+{"args": ["read", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 2646, "sha": "76a049b000b69f026ef6524438adb57ea4cd8439f2579136287677adf7928b5f"}
+{"args": ["route", "设计", "让他弹一首也可以不点，澡堂把被撕掉的招工告示贴回去，不想像开关，阿常靠卖唱吃饭最烦有人说他可怜，澡堂老板怕伙计被挖走"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
+{"args": ["route", "设计", "两个人守夜，睡得很浅的木匠阿榆，别人总把她当好脾气的人，平安无事，天亮散了，想让人隔几天还记得"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
+{"args": ["list"], "length": 7119, "sha": "a64b8f6f3f5a073290e70f12fa6bffbafb393b0264f14911f930b05d371188e8"}
+{"args": ["lookup", "选择", "--read"], "length": 51, "sha": "c23de3cbf9f43b4a946095a12612933bb86bbc706df6e7f2bc6b02f1461578ca"}
+{"args": ["lookup", "后果", "--read"], "length": 838, "sha": "e77fbb397d98c73385b08a5f972c871c83159cca8800b5550c264c906952bd76"}
+{"args": ["read", ".agents/skills/cgame-design-review/SKILL.md", "knowledge_base/design/common/topics/agency/patterns.md", "knowledge_base/design/common/topics/relationships/patterns.md"], "length": 6419, "sha": "dfae6234b770f6fbd03aca16ef2af2dc86450c1c79b31ad145c82ae5e030f8b3"}
+{"args": ["read", "knowledge_base/design/project/README.md"], "length": 2432, "sha": "af05d9d8f3ad62e5e071d8e5da3ae979176c859552e722e61f3a53707be6025d"}

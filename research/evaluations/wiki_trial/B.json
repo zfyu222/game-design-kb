@@ -1,0 +1,67 @@
+{
+ "code": 0,
+ "model": "deepseek-v4.1-flash",
+ "effort": "max",
+ "reverse": false,
+ "extra": true,
+ "seconds": 433.6,
+ "prompt": "4ebd46398ca8d3cce5ced8fdbd3167ad43d793c4ee0fd875577fe19b9d3b96ed",
+ "prior_timeout_seconds": 1200,
+ "tools": [
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "AGENTS.md",
+   "sha256": "3574f4704148317c057277f3b00b376d2fbaf66058ec41c07b4aa44d6c9f0f93"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/README.md",
+   "sha256": "079fced0f9bf0f9622685dd414713366cab77ca0bfd2b952ba5ad2694348ce75"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/core.md",
+   "sha256": "1a775548858cfab82dceb90dc6bc023d1690ecafd08b2ae99ec46ced305e6ac8"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/README.md",
+   "sha256": "b991ed5b5e708332d2bb33c4bca11fae1cd2a57f365e46a9c6448288af36f115"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/research/wiki/index.md",
+   "sha256": "542e7766a1b38ec9cb3fc0c40df18251f3946fcb64df9dee5b3aa8b890e32d05"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/research/wiki/cases/jobs.md",
+   "sha256": "962957243c7fa8d0c64f0e0619f4c0ec5091cf3cb730786859b81698134f0e69"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/research/wiki/cases/message.md",
+   "sha256": "628c86e94f33af26e2e480c3585b9eafc221bae7b3412aa705a72944ce484d15"
+  }
+ ],
+ "usage": {
+  "input_tokens": 68813,
+  "output_tokens": 40024,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 61184
+ },
+ "lengths": {
+  "药铺": 345,
+  "夜渡": 130,
+  "茶棚": 285,
+  "山寨": 311
+ },
+ "response": "10f400c995ac0940e343f337f3d13b87984c850ab92576a6a61c932b436aaa40"
+}

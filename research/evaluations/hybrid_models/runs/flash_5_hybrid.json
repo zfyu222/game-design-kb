@@ -1,0 +1,38 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 5,
+  "task_name": "竹签",
+  "task_type": "评审",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 13.36,
+      "usage": {
+        "input_tokens": 6371,
+        "output_tokens": 708,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 28.16,
+      "usage": {
+        "input_tokens": 6343,
+        "output_tokens": 1831,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    }
+  ],
+  "query": "跳过",
+  "draft": "五次均按20%抽，未中率0.8⁵=32.768%，远超一成。决定：前四次仍各20%；仅当前四次全未中时，第五次红签概率改为76%。复算：前四次全未中0.8⁴=40.96%，总未中40.96%×24%=9.8304%，达标；理论下限75.586%，取76%留余量。承诺改为“前四次各20%，四连未中后第五次76%”，不可再称每次20%。验收：查配置与扣费，至多5枚；大样本验证前四次约20%、第五次条件概率约76%、总未中≤10%，达标线9.83%。",
+  "draft_chars": 224,
+  "draft_sha256": "c426b23c00032421a2d8bfb95affc71c4b9f213f8c6cddb7040e94bc764e995b",
+  "total_seconds": 41.52
+}

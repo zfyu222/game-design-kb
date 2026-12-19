@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>武馆试弓 · 重算第三箭</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f0e6;color:#243c36;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(930px,94%);margin:24px auto 38px}
+header,section{border-radius:18px;padding:clamp(16px,3vw,28px)}
+header{background:#163c35;color:#fffaf1;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;right:-65px;top:-88px;width:270px;height:270px;border:14px double #ffdb9426;box-shadow:0 0 0 24px #ffdb9411,inset 0 0 0 42px #ffdb9411;border-radius:50%}
+h1,h2,p{margin:0}
+h1{font:bold clamp(24px,4vw,36px)/1.65 serif}
+h2{font-size:19px}
+header small{letter-spacing:.16em;color:#f8cf85}
+header p{max-width:670px;color:#e4eee6}
+section{background:#fffdf7;border:1px solid #dedacb;margin-top:14px}
+.row,.inputs,.switches,.legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.row{justify-content:space-between}
+.inputs{margin-top:14px}.inputs label{flex:1;min-width:128px}
+button,select{background:#fffdf7;font:inherit;color:#23473e;border:1px solid #98aca3;border-radius:9px;padding:7px 13px;cursor:pointer}
+select{display:block;width:100%;margin-top:4px}
+button:hover,select:hover{background:#edf2eb}
+:focus-visible{outline:3px solid #c65328;outline-offset:3px}
+input{accent-color:#126450;width:19px;height:19px;vertical-align:-3px}
+.switches{margin-top:10px}.switches label{cursor:pointer;padding:5px 0}
+#strip{position:relative;margin:18px 0 10px;display:grid;grid-template-columns:repeat(9,1fr);text-align:center;background:#f6efdf;border-radius:12px;overflow:hidden;font-weight:600}
+.cell{position:relative;display:grid;place-items:center;padding:12px 0 8px;border-right:1px dashed #d9ccaf;color:#675939}
+.cell:last-child{border-right:none}.ok{background:#dcebdc;color:#17483d}.cell small{font-size:clamp(11px,2vw,14px)}
+.target{width:min(5vw,46px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#af4020 0 21%,#fffcf1 22% 40%,#af4020 41% 57%,#fffcf1 58%);border:1px solid #ae4020}
+.slot{display:grid;place-items:center;height:45px;width:100%}
+.sight,.impact{height:29px;line-height:29px;font-size:21px}
+.sight{color:#125649}.impact{color:#af4020}
+.legend{color:#665c47;font-size:14px;justify-content:center}
+.result{font-weight:700;color:#125649;text-align:center;margin-top:8px}
+table{margin-top:12px;width:100%;border-spacing:4px;table-layout:fixed;text-align:center}
+th{font-weight:600;font-size:15px}th:first-child{width:21%}
+td{border:2px solid transparent;border-radius:9px;background:#f1ece3;padding:9px 3px}
+td b,td small{display:block}
+td[aria-current=true]{border-color:#195e51}
+td[aria-current=true] b:before{content:"当前 · ";font-size:13px}
+#why{background:#f6efdf;border-left:4px solid #bb7426;padding:10px 14px;margin:12px 0}
+a{color:#145c50}footer{margin:14px 2px;font-size:14px}
+@media(max-width:540px){main{margin-top:10px}body{font-size:15px}th{font-size:14px}section{padding:14px}.switches{gap:4px 14px}.slot{height:32px}td[aria-current=true] b:before{content:"当前";display:block}}
+</style>
+<main>
+<header><small>策划练习　/　武馆试弓</small>
+<h1>这次射中了，能撤掉帮助吗？</h1>
+<p>小满前两箭都没中。第三箭换了好弓，判定也放宽了。保持瞄点不动，猜猜只收回好弓会怎样。</p></header>
+<noscript>请启用 JavaScript，或阅读文末的纸面算例。</noscript>
+<section>
+<div class="row"><h2>重算第三箭</h2><button id="reset">恢复原例</button></div>
+<div class="inputs">
+<label>横风会把箭吹到哪边<select id="wind">
+<option value="-2">向左两格</option><option value="-1">向左一格</option><option value="0">无风</option><option value="1">向右一格</option><option value="2" selected>向右两格</option>
+</select></label>
+<label>小满瞄哪里<select id="aim">
+<option value="-2">左两格</option><option value="-1" selected>左一格</option><option value="0">正中</option><option value="1">右一格</option><option value="2">右两格</option>
+</select></label></div>
+<div class="switches"><label><input id="bow" type="checkbox" checked> 好弓抵消一格横风</label>
+<label><input id="assist" type="checkbox" checked> 连失两箭后，挨着也算中</label></div>
+<div id="strip" aria-hidden="true"></div>
+<div class="legend" aria-hidden="true"><span>▽ 瞄点</span><span>▲ 落点</span><span>浅绿色为命中范围</span></div>
+<p class="result" id="result" role="status"></p>
+</section>
+<section>
+<h2>同一箭，换四种条件</h2>
+<p>每次只换弓或判定，瞄点和风力跟上面相同。试着把瞄点改回正中。</p>
+<table aria-label="同一箭在四种条件下的落点和判定">
+<thead><tr><th>用弓</th><th>只算正中</th><th>挨着也算</th></tr></thead>
+<tbody><tr><th scope="row">旧弓</th><td id="c00"></td><td id="c01"></td></tr>
+<tr><th scope="row">好弓</th><td id="c10"></td><td id="c11"></td></tr></tbody></table>
+<p id="why" aria-live="polite"></p>
+<p><b>再想一步</b>　换把弓，他也许会重新瞄。把风向反过来，先让他自己选，记下判定前的瞄点。光看命中，猜不出他有没有读懂风向。</p>
+</section>
+<footer><a href="improvement.md">回到纸面算例与双人修车</a>　·　教学假设，每次重算同一箭，不累计失败次数。</footer>
+</main>
+<script src="range.js"></script>
+<script>
+const byId = id => document.getElementById(id);
+const wind = byId("wind"), aim = byId("aim"), bow = byId("bow"), assist = byId("assist");
+const pos = n => n === 0 ? "正中" : (n < 0 ? "左" : "右") + Math.abs(n) + "格";
+function draw() {
+  const w = Number(wind.value), a = Number(aim.value);
+  const outcome = (b,h) => shot(w,a,b,h);
+  const selected = outcome(bow.checked,assist.checked);
+  let cells = "";
+  for(let n=-4;n<=4;n++){
+    cells += '<div class="cell' + (Math.abs(n)<=Number(assist.checked) ? ' ok' : '') + '">' +
+      '<div class="sight">' + (n===a ? "▽" : "") + '</div><div class="slot">' +
+      (n===0 ? '<div class="target"></div>' : "·") + '</div><div class="impact">' +
+      (n===selected.offset ? "▲" : "") + '</div><small>' + pos(n) + '</small></div>';
+  }
+  byId("strip").innerHTML=cells;
+  byId("result").textContent="瞄"+pos(a)+"，"+(selected.drift===0?"没有偏移":"往"+pos(selected.drift))+
+    "，落在"+pos(selected.offset)+"，"+(selected.hit?"命中":"没中")+"。";
+  const hits = [];
+  for(const b of [0,1]) for(const h of [0,1]){
+    const s=outcome(b,h), cell=byId("c"+b+h);
+    hits.push(Number(s.hit));
+    cell.className=s.hit?"ok":"";
+    cell.setAttribute("aria-current",String(Boolean(b)===bow.checked && Boolean(h)===assist.checked));
+    cell.innerHTML="<b>"+(s.hit?"命中":"没中")+"</b><small>"+pos(s.offset)+"</small>";
+  }
+  const notes={
+    "0000":"两项都开也没中。把瞄点移近靶心，或往风吹来的方向挪。",
+    "0001":"这次两项缺一不可。好弓让箭靠近一格，宽松判定让这一格也算中。",
+    "0101":"这次两把弓都要靠放宽判定才能中。",
+    "0111":"两项任选一项就能中。单独撤掉哪项都没事，一起撤掉就落空。",
+    "1101":"旧弓本来正中。好弓减小风偏后瞄过头了，靠放宽判定才算中。",
+    "0100":"旧弓靠宽松判定能中，换好弓反而落得更远。让小满重新瞄一次再比。",
+    "1111":"四种条件都中。这一箭分不出两种帮助对过关有没有用，改瞄旁边一格再试。"
+  };
+  byId("why").textContent=notes[hits.join("")];
+}
+for(const control of [wind,aim,bow,assist]) control.addEventListener("change",draw);
+byId("reset").onclick=()=>{wind.value="2";aim.value="-1";bow.checked=assist.checked=true;draw()};
+draw();
+</script>
+</html>

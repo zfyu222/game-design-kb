@@ -1,0 +1,54 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 7,
+  "task_name": "香铺",
+  "task_type": "研究",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 7.73,
+      "usage": {
+        "input_tokens": 6376,
+        "output_tokens": 310,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 7.98,
+      "usage": {
+        "input_tokens": 6634,
+        "output_tokens": 304,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 17.83,
+      "usage": {
+        "input_tokens": 8963,
+        "output_tokens": 968,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    }
+  ],
+  "query": "A/B测试的混淆变量与归因",
+  "summary": "benefit_counts　common/topics/discovery/patterns.md#哪些人真的受益\n先把全部开始的人和走到这一步的人分别算一遍。结果、操作次数、受益人数分开写。几项一起变过，固定其他项再比较。至少回放一次没有这次帮助会怎样，找一种让你撤回建议的结果。\n变化与约束 · 限制也可以创造变化　common/principles/variation.md\n验证　保留版本、配置、种子及行动顺序。若须从中途重现，核对生成器状态和已定的内容。若要玩家据此换法，先分清生成和看见的时刻。先查硬条件，再比较典型、极端、连续重复的样本，最后看玩家是否注意、是否愿意调整。样本中没出现某种情形，还需分辨它被规则排除了，还是仅…\n第一行算对了，往下拖怎么全错了　common/topics/revisit/absolute_reference.md\n把公式读成一句话，分清随行变化的对象与每行共用的参数。 先手算两个不相同的例子，尤其别只测乘数是零的第一行。\n课程依据 research/resources/pace.md",
+  "choice": "1",
+  "read": "topics/discovery/patterns.md",
+  "read_chars": 4000,
+  "read_sha256": "5f678a1baf12d8bf4246d161c9bca8752b1eec305e1796dc029252f63c5bb8e7",
+  "draft": "结论：现在不能给招牌记功。甲20%（24/120），乙30%（18/60），乙高10个百分点；但招牌、券、渠道同时变，两版来客也不同，券还可能直接促成购买。\n\n复测：选两家同渠道、客流相近门店，随机一家换新招牌，另一家留旧，券和陈列统一，跑两周。按首次到店者算隔天回店购买人数。新招牌仍稳定领先才记功，否则不记。",
+  "draft_chars": 154,
+  "draft_sha256": "53c68ce1b818e025f47da5fe53f9f557ea0b4d538bb374381c410151c19030aa",
+  "total_seconds": 33.54
+}

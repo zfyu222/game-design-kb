@@ -1,0 +1,54 @@
+{
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 3,
+  "task_name": "夜袭",
+  "task_type": "设计",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 14.15,
+      "usage": {
+        "input_tokens": 6379,
+        "output_tokens": 1245,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 10.1,
+      "usage": {
+        "input_tokens": 6762,
+        "output_tokens": 508,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 32.89,
+      "usage": {
+        "input_tokens": 8049,
+        "output_tokens": 3852,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    }
+  ],
+  "query": "帧数判定：翻滚到第8帧结束的当帧能否操作；举盾按键帧+2且同帧可挡，如何计算命中帧？",
+  "summary": "表里算出的最优解，能直接用吗 · 同样挡住五次，手感能差多远　common/topics/choices/autotuning.md\n练剑时，师父出剑碰到你的那一刻记作第 0 帧。允许提前或稍晚按格挡，端点也算。先用七个固定时刻试按，每个试一次。 | 版本 | 可挡的时刻 | 从早 3 帧到晚 3 帧依次试按 | 挡住几次 | | 甲 | −2 到 +2 | × ✓ ✓ ✓ ✓ ✓ × …\n课程依据 research/choices/autotuning.md\n游玩场合 · 第二箭已经来了 · 先试着给出两个答案　common/topics/venue/case.md\n- 前情甲，第一箭硬挨了。现在还有一次，可以挡。 - 前情乙，第一箭已经挡掉。现在没有机会了，只能承受。 切换前情，两次恢复时若同样只报箭序，无法只凭这一屏判断。把「还可挡 1 次」或「挡箭机会已用完」加回来就够了。若本来已经有清楚可辨的盾牌图标，先试图标…\n课程依据 research/prototyping/README.md#从设备换到场合\nguard_timing　common/topics/combat/model.md#看见了为什么还挡不住\n先比较指令到达和角色恢复行动这两个时刻。 如果允许按住等候，取较晚的时刻，加上抬盾耗时，再和命中时刻比。若角色一直被上个动作占用，提前报招也未必有用。两者同时发生时，查先算格挡还是先算命中。",
+  "choice": "3",
+  "read": "topics/combat/model.md",
+  "read_chars": 2172,
+  "read_sha256": "4f654c0d319eceba21e19e8ea3614f73f4d9ba4f80f2285835ce83ebaa842ec9",
+  "draft": "只改命中帧：飞刀命中由第9帧延至第10帧，预警从第6帧开始，帧数不变，其余不动。提前预警没有用：翻滚到第8帧结束时，玩家最早可在第8帧举盾，盾要到第10帧才生效；原第9帧命中来不及，延后1帧就是最小改动。\n\n验收：\n1. 第7帧及以前按键作废且不缓存；第8帧举盾，第10帧生效。\n2. 飞刀第10帧命中，同帧挡住。\n3. 第9帧才按，盾第11帧生效，挡不住；命中改回第9帧也失败。\n4. 预警仍在第6帧开始，翻滚与举盾时长不变。",
+  "draft_chars": 204,
+  "draft_sha256": "b3f9987ba7819e5c6c00f81f49526806304e90465f6ab8477670b909dcade5b8",
+  "total_seconds": 57.14
+}

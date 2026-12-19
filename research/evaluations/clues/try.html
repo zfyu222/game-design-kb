@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>出手之前 · 武侠初见</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eae7da;color:#173635;font:17px/1.84 system-ui,"Microsoft YaHei",sans-serif}main{max-width:740px;margin:4vh auto;padding:0 4vw 30px}header,footer{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}small,footer,footer a{font-size:14px;color:#4c6961}h1,h2{font-family:SimSun,serif;line-height:1.25}h1{font-size:clamp(30px,5vw,44px);margin:8px 0 20px}h2{font-size:22px;margin:8px 0}article{padding:clamp(16px,4vw,32px);background:#fffcf2;border-top:4px solid #a94723;box-shadow:0 12px 35px #37483513}p{margin:.5em 0}#text,#echo{white-space:pre-line}section{display:grid;gap:10px;margin:20px 0 12px}button,select,textarea{font:inherit;color:#1a443f;background:#fffffa;border:1px solid #728d80;border-radius:5px;padding:10px 15px;text-align:left}select{font-size:15px;padding:5px 8px}button,select{cursor:pointer}textarea{resize:vertical;width:100%}button.main,button:hover,button:focus-visible{background:#174942;color:white}button:focus-visible,select:focus-visible{outline:3px solid #bb7540;outline-offset:3px}#echo{color:#8f3d20;font-size:16px}footer{margin-top:18px}summary{cursor:pointer;color:#335f51}details{margin-top:14px}
+</style>
+<main><header><small>江湖两件事　／　初见</small><select aria-label="切换段落" id="version">
+<option>客栈 · 甲</option><option>客栈 · 乙</option><option>渡口 · 丙</option><option>渡口 · 丁</option><option>渡口 · 戊</option></select></header>
+<h1 id="title"></h1>
+<article><div id="text"></div><section id="panel" aria-live="polite"></section><div id="echo"></div></article>
+<footer>内容只留在本页。切换段落会清空回答。<a href="README.md">看研究记录</a></footer></main>
+<script>
+const samples={"甲": ["你刚进门，跑堂的小满就冲你招手。\n“客官，帮我把墙上那张告示贴正吧，浆糊就在桌上。”\n屏风后头，佩刀的姑娘递来一把剪子。\n“我叫燕青。劳驾，替我把辫子剪了吧。”\n小满\n“昨晚有人劫了顺风镖局的车。我的工钱也在车上，攒了三年啊。”\n他把寄钱的收条摊在桌上。上头写着一个“陆”字，旁边按着半枚红印。\n燕青\n“昨晚我截了顺风镖局的车。他们拿百姓寄回家的钱作掩护，偷偷往外运赃银。有人认得我这绺白头发。”\n她拍拍脚边的包袱。“百姓的钱我都带着。得想办法还给人家。”\n一只小布袋从包袱里滑出来，落在她脚边。", ["掀开告示，看看底下画的是什么", "把整张告示贴平", "替燕青剪掉辫子", "先放下手里的活，叫两人当面对账", "等雨停，不再插手"], ""], "乙": ["你刚进门，跑堂的小满就冲你招手。\n“客官，帮我把墙上那张告示贴正吧，浆糊就在桌上。”\n屏风后头，佩刀的姑娘递来一把剪子。\n“我叫燕青。劳驾，替我把辫子剪了吧。”\n小满\n“昨晚有人劫了顺风镖局的车。我的工钱也在车上，攒了三年啊。”\n他把寄钱的收条摊在桌上。上头写着一个“陆”字，旁边按着半枚红印。\n燕青\n“昨晚我截了顺风镖局的车。他们拿百姓寄回家的钱作掩护，偷偷往外运赃银。有人认得我这绺白头发。”\n她拍拍脚边的包袱。“百姓的钱我都带着。得想办法还给人家。”\n一只小布袋从包袱里滑出来，袋口盖着半枚红印。", ["掀开告示，看看底下画的是什么", "把整张告示贴平", "替燕青剪掉辫子", "先放下手里的活，叫两人当面对账", "等雨停，不再插手"], ""], "丙": ["跳板边并排搁着两只一样大的竹筐，都没署名，筐口露着黄澄澄的梨。小川摊上晾着张刚写好的比武告示。“擂”字还泛着墨光，当中却缺了几道交叉的细条，露出白纸。\n师姐阿宁正把一捆木剑往船舱里塞，回头喊：“快开船了！帮我把给师弟们买的梨搬上来吧。刚才我想腾手捆剑，把筐往摊上一搁，叫那孩子好一通嚷嚷。”\n小川守着摊，提着笔直叹气：“我才写完，她就往上头压东西。我一急，挪下来跟我家那筐摆一块儿，转头就分不清了。大侠，帮我把我娘从乡下捎来的梨找回来吧。她说那只破筐又能用了，多亏我爹穿烂的那双草鞋。”", ["把左筐侧抬起来瞧瞧底下", "把右筐侧抬起来瞧瞧底下", "抱起左筐", "抱起右筐"], "从跳板朝岸看定左右。问谁、看筐、抱筐都能先做。侧抬后放回。左筐“筐底几根竹篾上，沾着横一道竖一道的湿墨。”右筐“底下破了个洞，拿半截草鞋底缝严了。”可反复看，也可直接抱。\n抱着可放回原位，走近谁都能交。没问过的先听他那段话，仍可抱走。交时阿宁已放好剑，小川也会搁笔。接的人伸手托底，演对应的筐底短句。阿宁只收左筐：“来，给你留个大的！”小川只收右筐：“嘿，爹的大脚趾还磨了个坑呢！”\n交错了，阿宁缩手：“这补丁我可没见过。”小川摊开手：“又蹭我一手墨！我家那筐没上过案。”筐仍在怀里，可放回换筐或转交。收下的筐和对应动作撤掉，另一筐照旧。收过的人再聊只道谢。可随时离场，手里的筐放回去，船才开。只算各自收下的那一趟。"], "丁": ["船板搭上了岸。摊子跟船板之间，两只一般大的竹筐挨着摆，草盖都掖得严严实实，筐上没写名姓。\n阿宁把剑往鞘里一送，抛给你半个梨。梨皮上一道弯弯的褐疤，两头都挨着切口。\n“尝尝。师父还说我这剑劈不匀呢！快，趁船还没开，帮师姐把我那筐梨搬上去。”\n小川在摊后踮着脚喊你。\n“劳驾，帮我找找我娘托人从乡下捎来的那筐梨吧。说就搁在船板边上。我得守摊。”\n“娘说给我装了十二个，一天吃一个，吃完她就回来了。”", ["掀开左筐的草盖", "掀开右筐的草盖", "抱起左筐", "抱起右筐", "吃掉手里的梨"], "两段招呼顺序不限。只问一人就能动筐，没拿到梨不显示吃梨。\n左筐三排梨，每排四个。右筐底下铺着干草，草上摆了八个梨，当中还搁着半个，皮上有一小截褐疤。揭盖只写所见。手里有半个梨时，点筐里那半个可选“合起来瞧瞧”。“两截褐疤接成了个圈。”\n抱筐可放回原处，问过阿宁可搬上船，问过小川可放到摊前。各收一筐，互不等候。收到就揭盖。阿宁收到右筐便拣出半梨咬一口，小川收到左筐便数着梨掰指头：“娘回来那天，正好赶集！”\n送反了，阿宁问“我留的那半个呢？”小川数了两遍，嘀咕道：“那我隔一天吃一个。”\n离开渡口才开船。此前可把送错的筐抱回重放，换对了照常演收对的反应。也能就此走人。若小川留下右筐，下回赶集，他把省下的梨摆在摊头，等娘来吃。"], "戊": ["栈桥口，两只一般大的竹筐并排搁在干草上，筐口都蒙着麻布，没写名字。旁边一条长凳，凳脚挂了块小木牌，上写「油漆未干」。\n师姐阿宁抱着一捆剑，胳膊肘上蹭了一片朱红。\n「光顾着赶船，梨往这凳上一搁，我也跟着坐了。亏我穿的是条旧裤子。」\n「劳你帮我把那筐梨搬上船吧。说好了，今儿谁练剑手上起了泡，谁就多分一个。」\n小川踮脚往摊外望。\n「娘从乡下捎了筐梨给我。捎梨的说，过河时筐就搁在船舱那堆煤上，叫我别往床上放。我走不开，你帮我找回来成吗？」", ["提起左筐", "提起右筐", "解开左筐的麻布", "解开右筐的麻布", "走开"], "两人各说各的，先问谁都行。问过谁就能给谁送。解布只见黄梨，随手盖回。一次提一筐，提起后可选「放回原处」「把筐斜靠在腿上」或送去船上、摊前。斜靠时才露出筐底，左边「竹篾缝里嵌着黑渣，一抹一手黑」，右边「底圈粘着半干的红皮」。看完仍由玩家选。\n送到，收的人伸手托底，阿宁会先搁下剑。送错阿宁说「这手跟掏过灶膛似的。我那筐可没挨过煤」，小川说「咦？这红漆还粘手呢。我那筐该蹭得一手煤呀」。筐仍在玩家手里，能放回换筐，也能直接转送。\n送对右筐，阿宁扯过旧布垫在舱板上。送对左筐，小川把梨搬到摊下，拿湿布给你擦手。各收一次，收走的筐撤掉对应动作，另一筐位置不变。空手可随时走开，回来接着办。"]};
+const $=s=>document.querySelector(s), panel=$('#panel'),v=$('#version');
+let key,menu,tail,first,pick;
+function el(tag,txt,parent=panel){let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
+function btn(txt,fn){const e=el('button',txt);e.onclick=fn;return e}
+function start(){
+ key=v.value.slice(-1);let txt;[txt,menu,tail]=samples[key];
+ $('#title').textContent=tail?'渡口的两筐梨':'雨停之前';
+ $('#text').textContent=txt;$('#echo').textContent='';panel.replaceChildren();
+ el('label','你接下来最想做的一件事是什么？').htmlFor='answer';
+ const box=el('textarea','');box.id='answer';box.rows=2;box.maxLength=100;
+ btn('看看能做什么',()=>{first=box.value.trim()||'跳过';panel.replaceChildren();
+ el('h2','现在轮到你了');[...menu,'都不选'].forEach((m,i)=>btn(m,()=>{pick=m;advance(i)}));panel.querySelector('button').focus()
+ }).className='main'
+}
+function advance(i){
+ $('#echo').textContent='刚才的想法　'+first+'\n选了　'+pick;
+ if(!tail){
+  let bag=key==='甲'?'你翻过布袋，袋口盖着半枚红印。':'你拿起刚才掉下来的布袋。';
+  finish(['画上只有一条黑辫子，中间一道白。','小满一眼瞧见燕青的辫子，闩上了门。','断辫落在你手里，中间夹着一道白。',bag+'小满把收条往袋口一贴，两半红印合成一个“顺”字。钱一文没少。','燕青走了。小满把收条揣回怀里。','你暂时没动。'][i]);return
+ }
+ if(key==='丙'&&i<2)return finish(i?'筐底破了个洞，拿半截草鞋底缝严了。':'筐底几根竹篾上，沾着横一道竖一道的湿墨。');
+ if((key==='丙'||key==='丁')&&i>=2&&i<4){
+   panel.replaceChildren();el('h2','抱起竹筐，你打算怎么做？');
+   const left=i===2;
+   const lines=key==='丙'?(left?['阿宁收了梨。“来，给你留个大的！”','小川摊开手。“又蹭我一手墨！我家那筐没上过案。”']:['阿宁缩手。“这补丁我可没见过。”','小川笑了。“嘿，爹的大脚趾还磨了个坑呢！”']):(left?['阿宁问：“我留的那半个呢？”','小川掰起指头。“娘回来那天，正好赶集！”']:['阿宁拣出半梨咬了一口。','小川数了两遍。“那我隔一天吃一个。”']);
+   for(const [j,a] of ['送给师姐','放到摊前','放回原处'].entries())btn(a,()=>{$('#echo').textContent+='\\n接着选　'+a;finish(lines[j]||'你把竹筐放回原处。')});
+   return
+ }
+ if(key==='戊'&&i<2){
+   panel.replaceChildren();el('h2','筐提起来了。接下来呢？');
+   for(const [a,b] of [['放回原处','竹筐放回草上。'],['把筐斜靠在腿上',i?'筐底粘着半干的红漆。':'筐底嵌着黑渣，一抹一手黑。'],['送到船上',i?'阿宁揭了旧布垫好竹筐。':'阿宁把手一摊。“我那筐可没挨过煤。”'],['送去摊前',i?'小川说：“咦？这红漆还粘手呢。”':'小川把梨放好，递给你一块湿布。']])btn(a,()=>{$('#echo').textContent+='\n接着选　'+a;finish(b)});
+   return
+ }
+ if(key==='戊'&&i<4)return finish('满筐黄梨。你把麻布盖了回去。');
+ if(key==='丁'&&i<2)return finish(i?'干草上有八个梨，还有半个带着一小截褐疤。':'三排梨，每排四个。');
+ if(key==='丁'&&i===4)return finish('你吃掉手里的半个梨。');
+ if(key==='戊'&&i===4)return finish('你空着手走开了。');
+ finish(i>=menu.length?'你暂时没动。':'对照下面的原稿，看看这一步之后还能做什么。')
+}
+function finish(result){
+ panel.replaceChildren();el('h2','这一步之后');el('p',result);
+ const d=el('details','');el('summary',tail?'展开作者写的后续规则':'这一段改了什么',d);
+ el('p',tail||'这次只看提问前有没有看见袋口的红印。原版可以直接对账。这里沿用原版菜单，补写了小布袋滑落的细节。',d).style.whiteSpace='pre-line';
+ btn('再看一遍',start)
+}
+v.onchange=start;
+const requested=decodeURIComponent(location.hash.slice(1));
+if(Object.hasOwn(samples,requested))v.selectedIndex=Object.keys(samples).indexOf(requested);
+start()
+</script></html>

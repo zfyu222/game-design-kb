@@ -1,0 +1,55 @@
+{
+  "diagnostic": "forced_query",
+  "model_key": "flash",
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "task_index": 6,
+  "task_name": "带路",
+  "task_type": "研究",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 10.77,
+      "usage": {
+        "input_tokens": 6370,
+        "output_tokens": 354,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 7.42,
+      "usage": {
+        "input_tokens": 6774,
+        "output_tokens": 365,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 3328
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 43.08,
+      "usage": {
+        "input_tokens": 7202,
+        "output_tokens": 2612,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512
+      },
+      "errors": []
+    }
+  ],
+  "query": "学徒可见门数字、师父独有对照表且两人都能开门，十对全过后让学徒单独过原房间验证是否真学会，十分钟怎么测怎么判断",
+  "summary": "只有十分钟，先让人看什么 · 这十分钟怎么用　common/topics/choices/pitch.md\n接着交代这段演示留下的疑问。玩家可能一路贴墙，根本不用商量。希望下次找没玩过的朋友结对，观察第二个陌生拐角。若一个人全程指挥、另一个人只要按住键，就回头改两端能看到的东西。最后留下两段画面、一次试玩所需的设备和人手、希望对方确认的日期。给对方留时间问。\n课程依据 research/choices/pitch.md\n专长与检定 · 一项专长怎样才算派上了用场 · 怎样算一场有补救的尝试　common/topics/expertise/patterns.md\n先给一次尝试写清结束条件。用得上算式才展开。以下假设有时间就一直试，成功即停。 1. 从失手处继续。 首次成事的机会加上「首次失败、仍能再试、再试成功」的机会。比如四扇窗，学徒只会修其中一扇，师傅能修其中两扇，包含学徒那一扇。等可能分到一扇，学徒没修好，叫…\n课程依据 research/expertise/party.md#三次会面就能分出的四套规则\n数值设计 · 多挨一刀，该动哪个数字　common/topics/damage/patterns.md\n先写要保住的结果，再把一个参数各往上、往下改一点，数一数哪些对局会变。 例如你想让学徒有机会躲过第四刀，先固定两把刀的规则，试木人 20、21、22 点血。再把血量调回去，单独改伤害或先后手。每次都记谁因此提前结束、谁可能多挨一下。\n课程依据 research/damage/README.md",
+  "choice": "1",
+  "read": "topics/choices/pitch.md",
+  "read_chars": 823,
+  "read_sha256": "7ef4577d65fb2f2abcc141fca95bfff597340527b5ea4a87cd0965456d93cc6a",
+  "draft": "**十分钟怎么测**\n① 2分钟：不让师父开口，让学徒单独说出十扇门的数字各对应哪一扇，看他卡在哪一扇。\n② 3分钟：师父在门外不出声、不指，让学徒自己走一遍原房间。只记录：每次点门前是否先看数字、犹豫多久、点错几扇。\n③ 3分钟：请学徒在门外等候，把其中两扇门的数字牌对调，其余不动，师父仍不出声，再走一遍。看他仍点原来那扇，还是先看数字、改点另一扇。\n余2分钟问他：“刚才你是记位置，还是看数字找门？”\n\n**怎么判断**\n- ②过不了，或一进门就等师父出声：十对只是听报数点门，不是认门，不能拿原房间验收。\n- ②能过，且③对调后仍点原来那扇：他记的是十次站位，不是数字。\n- ③先看数字、迟疑后指向数字原先对应的那扇：算在认数字，但对应表只有师父有，他仍不能单独开门。下一步应把表也给他看，或给他自己的表。",
+  "draft_chars": 342,
+  "draft_sha256": "217c2432047c378763c0af2da07d89b79fd7cea44078823ff24dab31ce6ea914",
+  "total_seconds": 61.27
+}

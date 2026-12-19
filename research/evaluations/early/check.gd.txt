@@ -1,0 +1,115 @@
+extends SceneTree
+const SCENE = preload("res://game/areas/camp/camp.tscn")
+var c
+var count := 0
+
+func _initialize():
+	call_deferred("run")
+
+func press(key):
+	for down in [true,false]:
+		var e = InputEventKey.new()
+		e.keycode = key
+		e.pressed = down
+		root.push_input(e,true)
+
+func click(point):
+	for down in [true,false]:
+		var e = InputEventMouseButton.new()
+		e.button_index = MOUSE_BUTTON_LEFT
+		e.position = point
+		e.global_position = point
+		e.pressed = down
+		root.push_input(e,true)
+
+func open_at(actor,mouse):
+	assert(actor.visible)
+	if mouse:
+		click(actor.position)
+		for step in range(480):
+			c._physics_process(1.0/60)
+			if c.dialogue.visible:
+				break
+	else:
+		c.player.position = actor.position
+		press(KEY_E)
+	assert(c.dialogue.visible and not c.walking)
+
+func close_box(how):
+	var old = c.quest
+	match how:
+		0,4: press(KEY_E)
+		1: press(KEY_ESCAPE)
+		2: click(Vector2(400,275))
+		3: click(Vector2(100,110))
+	assert(not c.dialogue.visible and not c.walking)
+	assert(c.quest == old and not c.give.is_visible_in_tree())
+	press(KEY_F)
+	assert(c.quest == old)
+
+func trial(early,mouse,how):
+	c = SCENE.instantiate()
+	root.add_child(c)
+	c.set_physics_process(false)
+	await process_frame
+	assert(c.quest == c.Quest.NEW and c.relic.visible)
+	press(KEY_E)
+	assert(not c.dialogue.visible)
+	if not early:
+		for i in range(2):
+			open_at(c.scout,mouse)
+			assert(c.quest == c.Quest.SEARCHING and c.relic.visible and not c.give.visible)
+			assert("西北" in c.get_node("HUD/Objective").text)
+			close_box(how)
+	open_at(c.relic,mouse)
+	assert(not c.relic.visible and not c.give.visible)
+	assert(c.quest == (c.EARLY if early else c.Quest.FOUND))
+	assert(("谁丢" in c.get_node("HUD/Objective").text) == early)
+	press(KEY_F)
+	assert(c.quest != c.Quest.COMPLETE)
+	close_box(how)
+	press(KEY_E)
+	assert(not c.dialogue.visible)
+	open_at(c.scout,mouse)
+	assert(c.quest == c.Quest.FOUND and c.give.is_visible_in_tree())
+	assert(c.get_node("HUD/Dialogue/Line").text == c.CLUE)
+	if how != 4:
+		close_box(how)
+		c.player.position = Vector2(240,210)
+		open_at(c.scout,mouse)
+	assert(c.give.is_visible_in_tree() and c.quest == c.Quest.FOUND)
+	await process_frame
+	var center = c.give.get_global_rect().get_center()
+	if mouse:
+		click(center)
+	else:
+		press(KEY_F)
+	assert(c.dialogue.visible and not c.walking and not c.give.visible)
+	assert(c.quest == c.Quest.COMPLETE and not c.relic.visible)
+	assert("回了两声" in c.get_node("HUD/Dialogue/Line").text)
+	press(KEY_F)
+	close_box(how)
+	open_at(c.scout,mouse)
+	assert("巡夜的人" in c.get_node("HUD/Dialogue/Line").text)
+	assert(c.quest == c.Quest.COMPLETE and not c.give.visible)
+	close_box(how)
+	c.free()
+	count += 1
+
+func run():
+	for early in [true,false]:
+		for mouse in [true,false]:
+			for how in range(5):
+				await trial(early,mouse,how)
+	assert(count == 20)
+	c = SCENE.instantiate()
+	root.add_child(c)
+	current_scene = c
+	open_at(c.relic,false)
+	close_box(0)
+	press(KEY_R)
+	await scene_changed
+	c = current_scene
+	assert(c.quest == c.Quest.NEW and c.relic.visible and not c.dialogue.visible)
+	print("PASS early: 2 orders x 2 inputs x (4 dismissals + direct), R restart")
+	quit()

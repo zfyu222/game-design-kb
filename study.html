@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>策划阅览室 · CGame</title>
+<link rel="stylesheet" href="research/reader/reader.css">
+<body>
+<header>
+ <a class="brand" href="#learn.md"><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#206654"/><path fill="none" stroke="#f7e8bd" stroke-width="2" d="M7 11q7-2 13 3 6-5 13-3v17q-7-2-13 3-6-5-13-3zM20 14v17"/></svg>策划阅览室</a>
+ <nav><a href="#learn.md">学习路线</a><a href="#guide.md">按问题选课</a><a href="#glossary.md">术语</a><a href="#core.md">常驻摘要</a></nav>
+</header>
+<main>
+ <aside aria-label="查找课程">
+  <div class="tools">
+   <label for="search">课程目录 <span id="count"></span></label>
+   <input id="search" type="search" placeholder="搜课号、题材或问题" autocomplete="off">
+   <div class="filters"><select id="section" aria-label="课程分组"><option value="0">全部课程</option><option value="1">01–19　设计基础</option><option value="2">20–39　重玩与系统</option><option value="3">40–49　玩法与提案</option><option value="4">50–60　制作与故事</option></select>
+   <button id="only" aria-pressed="false">只看收藏</button></div>
+  </div>
+  <div id="catalog"></div>
+ </aside>
+ <section class="paper">
+  <div class="bar"><span id="where"></span><button id="save" aria-pressed="false">收藏本课</button></div>
+  <div id="refs"></div>
+  <article id="article" tabindex="-1"><noscript>请启用 JavaScript 或打开公共教材的 learn.md 阅读。</noscript></article>
+  <div id="step"></div>
+  <footer>本地阅读 · 原文与研究记录为 Markdown 文件，可在编辑器中查看。<span id="storage"></span></footer>
+ </section>
+</main>
+<script src="research/reader/catalog.js"></script>
+<script src="research/reader/reader.js"></script>
+</body>
+</html>

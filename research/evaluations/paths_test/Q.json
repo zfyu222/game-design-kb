@@ -1,0 +1,38 @@
+{
+  "prompt": "88233795ca3cc77aade37b1e856914f74a4b6c6ecda17a63f7245258a2b64f4e",
+  "response": "4cce2c007f2d6a2ae98ae88dd94659b87790bdf29304dc8c7f66d5b6076798c7",
+  "reads": [
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/core.md",
+      "sha256": "8b79bfbb5f1e342025db1b55f3452b54bb15a62a9f5f0ab27d78c132e2b5267d",
+      "example": false,
+      "added": false
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/topics/agency/patterns.md",
+      "sha256": "f653c21f853db42ceffecee819b3043fc221b72e22b27ae006934951d56e1735",
+      "example": true,
+      "added": true
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/principles/agency.md",
+      "sha256": "e9af2789bd34088773a3371dc192b5583b25ec7bacdcb10c07ac106e04df9703",
+      "example": false,
+      "added": false
+    },
+    {
+      "tool": "read_file",
+      "state": "DONE",
+      "path": "common/principles/consequences.md",
+      "sha256": "b1e82bcc996db7d88e4a1b4c0d650633816f4d37fbea5e8c7764c2d22c0cbfb9",
+      "example": false,
+      "added": false
+    }
+  ]
+}

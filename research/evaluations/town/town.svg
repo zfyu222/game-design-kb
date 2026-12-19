@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" fill="none">
+<defs>
+<linearGradient id="air" x2="0" y2="1"><stop stop-color="#142d40"/><stop offset=".28" stop-color="#779c98"/><stop offset="1" stop-color="#172f3a"/></linearGradient>
+<linearGradient id="land" x2=".2" y2="1"><stop stop-color="#355853"/><stop offset="1" stop-color="#152f31"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#386866"/><stop offset="1" stop-color="#112938"/></linearGradient>
+<linearGradient id="tiles" x2=".1" y2=".9"><stop stop-color="#112735"/><stop offset="1" stop-color="#365159"/></linearGradient>
+<radialGradient id="lit"><stop stop-color="#ffa447" stop-opacity=".68"/><stop offset="1" stop-color="#f5892b" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#f8edb9" stop-opacity=".55"/><stop offset="1" stop-color="#f7ecc7" stop-opacity="0"/></radialGradient>
+<g id="pine"><path fill="currentColor" d="M-2 0v-19l-24 1 17-19-10 1 13-20-8 3L0-86l12 31-7-2 13 20-10-1 17 19-23-1V0z"/></g>
+<g id="grove"><use href="#pine" transform="translate(-14 0) scale(.64)"/><use href="#pine"/><use href="#pine" transform="translate(19 6) scale(.8)"/></g>
+<g id="lamp"><circle r="26" fill="url(#lit)"/><path d="M0 -16V15" stroke="#db7a38" stroke-width="1.6"/><rect x="-4" y="-7" width="8" height="14" rx="3" fill="#ef6d34"/><rect x="-2" y="-5" width="4" height="10" rx="2" fill="#ffd480"/></g>
+<g id="roof">
+<path fill="url(#tiles)" stroke="#091f28" stroke-width="2" d="M-72 -9Q-53 1 -36 -31H36Q53 1 72 -9L59 0Q0 9 -59 0Z"/>
+<path d="M-46-37l8 5h76l8-5M-71-9Q-48 2 0-1Q52 2 71-9" stroke="#8ba39a" stroke-width="2"/>
+<path d="M-34-28l-13 24m20-24-10 24m17-24-8 25m16-25-5 26m13-26-1 26m10-26 2 26m7-26 6 26m2-26 9 25m-1-25 11 24" stroke="#627677" stroke-width="1"/>
+</g>
+<g id="hall">
+<ellipse cy="1" rx="74" ry="12" fill="#0f2028" opacity=".6"/>
+<path d="M-54 0v-47H54V0" fill="#723e32" stroke="#18262c" stroke-width="4"/>
+<path d="M-42-34h28v24h-28zm56 0h28v24H14z" fill="#ffc16b"/>
+<path d="M-35-34v24m7-24v24m7-24v24m42-24v24m7-24v24m7-24v24m-76-12h27m28 0h27M-8-38V1H9v-39" stroke="#4b3430" stroke-width="2.8" fill="#241e25"/>
+<path d="M-59 0H59M-64 5H64" stroke="#8c8270" stroke-width="4"/>
+<use href="#roof" y="-41"/><use href="#lamp" x="-52" y="-27"/><use href="#lamp" x="52" y="-27"/>
+</g>
+<g id="tower">
+<use href="#hall" transform="translate(0 -51) scale(.72)"/><use href="#hall"/>
+</g>
+<g id="flag"><path d="M0 0v-60" stroke="#b99a73" stroke-width="3"/><path d="M0-56q16 7 32-1l-8 11 8 7q-20 5-32-1z" fill="#aa4634"/><circle cx="12" cy="-47" r="4" fill="#ecbd75"/></g>
+<g id="water" stroke="#a6c8b7" opacity=".37" stroke-linecap="round"><path d="M0 0h27m12 0h8M22 8h36m9-4h17M4 12h8"/></g>
+</defs>
+<path fill="url(#air)" d="M0 0h820v560H0z"/>
+<circle cx="391" cy="61" r="115" fill="url(#light)"/><circle cx="391" cy="61" r="31" fill="#f7eac5"/>
+<path stroke="#d0ddd0" opacity=".54" d="M268 65h106m27 14h102M28 41h100m578 32h106"/>
+<path fill="#45656c" d="M0 130 88 47l24 6 26-18 105 88L319 51l17 10 11-5 72 67L540 30l15 13 18-10 131 96L820 61v208H0Z"/>
+<path fill="#284855" d="m0 21 53 33 21 36 35-22 100 64 47-28 100 28 36-29 38-4 52-40 105 77 75-33 55-69 17 8 40-42h46v244H0Z"/>
+<path fill="#19353c" d="m0 80 178 60 108-11 79 46 79-39 131-12 66 17 91-50 88 26v162H0z"/>
+<path fill="url(#lake)" d="M0 249H820V560H0z"/>
+<path fill="url(#land)" stroke="#728579" stroke-width="3" d="M-5 163Q146 95 326 159T581 145Q710 108 833 146V413Q794 462 693 431T468 450Q363 477 305 433T163 401T-5 373Z"/>
+<g color="#112e32">
+<use href="#grove" x="95" y="163"/><use href="#grove" x="34" y="143"/><use href="#grove" x="307" y="157"/><use href="#grove" x="493" y="168"/><use href="#grove" x="668" y="163"/><use href="#grove" x="771" y="133"/>
+</g>
+<path stroke="#b59d74" stroke-opacity=".48" stroke-width="9" d="M87 299Q141 230 220 167Q358 177 416 238L577 163Q684 198 694 291L560 342L557 427M417 238L340 342L129 321M354 339Q464 397 560 342M416 238L559 342" stroke-linejoin="round"/>
+<g color="#1b3936"><use href="#grove" x="41" y="246"/><use href="#grove" x="221" y="338"/><use href="#grove" x="608" y="310"/><use href="#grove" x="774" y="332"/><use href="#grove" x="36" y="387"/><use href="#grove" x="461" y="429"/></g>
+<g stroke="#433b35" stroke-width="23"><path d="M535 410v76h125"/></g>
+<path stroke="#9b8066" stroke-width="19" stroke-dasharray="6 2" d="M535 410v76h125"/>
+<use href="#tower" transform="translate(223 140) scale(.93)"/><use href="#flag" x="150" y="139"/>
+<use href="#tower" transform="translate(569 140) scale(.9)"/>
+<use href="#hall" x="114" y="282"/><use href="#hall" x="692" y="283"/>
+<use href="#hall" transform="translate(347 321) scale(1.18)"/><use href="#flag" x="259" y="325"/>
+<use href="#hall" transform="translate(551 419) scale(.74)"/>
+<g fill="#102935"><path d="M106 460q57 9 124-4l-15 18h-93z"/><path d="M138 463q2-31 21-31h34q16 2 16 31z"/></g>
+<path d="M151 462q2-29 12-30m16 0q-10 8-10 30m26-29q-9 6-9 27" stroke="#687269" stroke-width="3"/>
+<use href="#lamp" x="124" y="453"/>
+<g><use href="#water" x="42" y="430"/><use href="#water" x="142" y="495"/><use href="#water" x="304" y="467"/><use href="#water" x="420" y="524"/><use href="#water" x="622" y="509"/><use href="#water" x="715" y="457"/></g>
+<g color="#0e242c"><use href="#grove" transform="translate(14 589) scale(2.2)"/><use href="#grove" transform="translate(802 562) scale(1.8)"/></g>
+</svg>

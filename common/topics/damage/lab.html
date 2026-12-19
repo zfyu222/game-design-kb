@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>武馆试刀 · 数值设计</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#292f3a;--faint:#555f69;--paper:#fffdf7;--rule:#ded9cb;--good:#176252;--bad:#943f2f}
+body{margin:0;background:#f3efe4;color:var(--ink);font:16px/1.6 "Microsoft YaHei",sans-serif}
+main{width:min(1040px,95%);margin:24px auto}
+header{background:#25333f;color:#fffdf3;padding:20px 26px;border-radius:16px;position:relative;overflow:hidden}
+header div{position:relative;width:74%}
+header small{color:#ffd690;letter-spacing:.14em}
+h1,h2,p{margin:0}
+h1{font:700 clamp(28px,4vw,40px)/1.5 SimSun,serif;letter-spacing:.06em}
+h2{font-size:18px}
+header svg{position:absolute;right:1%;width:25%;top:50%;transform:translateY(-50%)}
+.controls,article{background:var(--paper);border:1px solid var(--rule);padding:18px 20px;border-radius:15px}
+.controls{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin:14px 0}
+.group,.line,.combo{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.group span,label{font-size:14px;font-weight:bold;margin-right:4px}
+button{cursor:pointer;color:var(--ink);background:#f4f2e9;border:1px solid #dad6c9;border-radius:8px;padding:7px 11px;font:inherit;font-size:15px}
+button:hover{border-color:#132327}
+button[aria-pressed=true]{color:white;background:#314759;border-color:#314759}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #b94913;outline-offset:3px}
+input{cursor:pointer;accent-color:#a04227;width:120px}
+output{font-size:20px;color:#933921;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#verdict{font-size:20px;font-weight:bold;margin-bottom:14px}
+.mini,footer,details p{font-size:14px;color:var(--faint)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.card{background:#f1eee5;border-radius:12px;padding:14px}
+.card+.card{background:#f8eedb}
+.rate{font:bold 30px/1.4 Georgia,serif;font-variant-numeric:tabular-nums;color:#1d454a;margin:6px 0}
+.track{background:#d6d3c9;height:8px;border-radius:6px;margin:4px 0 9px;overflow:hidden}
+.track div{background:var(--good);height:100%}
+.card p{font-size:14px}
+#trade{padding-top:14px}
+#lot{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin:12px 1px}
+#lot button{padding:5px 0;font-weight:bold;font-variant-numeric:tabular-nums;position:relative}
+#lot .safe{color:#114a3f;background:#cee7d9;border-color:#accdbc}
+#lot .hit{color:#852d20;background:#f6dcd0;border-color:#edc4b1}
+#lot button[aria-pressed=true]{box-shadow:0 0 0 2px var(--ink);border-color:white}
+#lot .safe:before{content:"✓";margin-right:2px}
+#lot .hit:before{content:"×";margin-right:2px}
+#lot button:hover{border-color:var(--ink)}
+#trace{border-top:1px solid var(--rule);padding-top:10px}
+#trace p{font-size:15px}
+#trace strong{color:var(--bad)}
+#rule{margin-top:14px;justify-content:space-between}
+#rule .group{flex:1}
+details{margin:14px 2px}
+summary{cursor:pointer;font-weight:bold}
+details p{margin:7px 0}
+footer{margin:12px 2px}
+@media(max-width:920px){.grid{grid-template-columns:1fr}.controls{justify-content:start}#rule .group{flex:auto}}
+@media(max-width:550px){main{margin:12px auto}.controls,article,header{padding:14px}.controls{gap:10px}header div{width:100%}header svg{opacity:.18;width:47%}.card{padding:10px}.rate{font-size:24px}.grid{gap:10px}.group{gap:4px}button{font-size:14px;padding:7px 9px}#lot{gap:5px}#lot button{font-size:13px}#lot .safe:before,#lot .hit:before{margin-right:0}#rule .group span{width:100%}#verdict{font-size:18px}input{width:100px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 250 160" aria-hidden="true">
+<circle cx="144" cy="79" r="62" fill="#df9e59"/>
+<path d="M20 146h209M42 136h97" stroke="#c08a54" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(150,3)" stroke="#553625" stroke-width="3" fill="#a3633b">
+<rect x="-15" y="14" width="30" height="127" rx="8"/><ellipse cy="14" rx="14" ry="5" fill="#e5b47b"/>
+<path d="M-5 57 -59 37l-4 9 50 25zm13 19 53-22 4 9-51 28zM-6 99 -42 116v15l40-20z"/>
+<path d="M-15 34h30m-30 6h30m-30 53h30m-30 25h30" stroke="#f4cb84" stroke-width="4"/>
+</g>
+<g transform="translate(17,105) rotate(-39)"><rect y="-4" width="36" height="9" fill="#ce7446" rx="4"/><path fill="#ede9d5" d="M35-5h82l20-5Q128 5 109 6H35Z"/><path d="M36-12v24" stroke="#ffcb71" stroke-width="6"/></g>
+</svg>
+<div><small>数值设计　/　纸面推演</small><h1>武馆试刀</h1>
+<p>甲刀固定打 5 点，乙刀打 4 或 6 点。你和木人轮流出刀，木人倒下就停。哪把刀更能帮你少挨一下？</p></div>
+</header>
+<div class="controls">
+<div class="line">
+<label for="hp">木人血量</label><button id="minus" aria-label="血量减一">−</button>
+<input type="range" min="16" max="24" value="20" id="hp">
+<output id="hpNum" for="hp">20</output><button id="plus" aria-label="血量加一">＋</button>
+</div>
+<div class="group" role="group" aria-label="出手顺序"><span>先手</span>
+<button id="player" aria-pressed="true">我先</button><button id="dummy" aria-pressed="false">木人先</button></div>
+<div class="group" role="group" aria-label="要避免挨到哪一刀"><span>别挨</span>
+<button id="four" aria-pressed="true">第四刀</button><button id="five" aria-pressed="false">第五刀</button></div>
+</div>
+<div class="grid">
+<article>
+<div aria-live="polite"><h2 id="verdict"></h2>
+<div class="compare" id="compare"></div>
+<p id="trade"></p></div>
+<div id="rule" class="line"><div class="group" role="group" aria-label="乙刀的伤害规则">
+<span>乙刀怎么出数</span>
+<button id="independent" aria-pressed="true">每刀独立</button>
+<button id="alternate" aria-pressed="false">高低交替</button>
+<button id="floor" aria-pressed="false">第五刀保底</button></div></div>
+<p id="hint" class="mini"></p>
+</article>
+<article>
+<h2>乙刀的 32 张签</h2>
+<p class="mini">格子里的数字是你挨了几刀。✓ 达标，× 没达标。点一张签，看看这场怎么打的。</p>
+<div id="lot" role="group" aria-label="逐张查看等可能的结果"></div>
+<div id="trace" aria-live="polite"></div>
+</article>
+</div>
+<details><summary>试一试　只加 1 点血，哪把刀更合适？</summary>
+<p>先选「我先」「第四刀」「每刀独立」。把木人从 20 点血调到 21 点。甲刀四刀正好打 20 点。乙刀有 10 张签能打出至少 21 点，仍有机会赶上。</p>
+<p>保持 21 点血，改选「第五刀」。乙刀只有一张签会失败。点开这张签，再打开「第五刀保底」，看看改变了哪一次还手。换成「木人先」，这条保底还能帮你躲开第五刀吗？</p>
+<p>每张签用五次独立的正反面组合，已经提前打完的签也照常计数。若要出第六刀，剩余血量最多 4 点，任何结果都够。交替模式只用第一次的正反面，余下各刀跟着规则走。</p>
+</details>
+<footer>虚构练习。每刀必中，木人血量为零就不能再动。你能撑到最后，挨到目标那一刀仍会继续打完。比例按规则算出，未用真人数据。</footer>
+</main>
+<script id="rules">
+// 五次二选一覆盖 32 张等可能签。16–24 点血的范围内，第六刀一定能收尾。
+function play(hp,first,mode,lot){
+ let left=hp;
+ const hits=[],remaining=[];
+ for(let i=0;left>0 && i<6;i++){
+  const raw=mode==='fixed'?5:mode==='alternate'?4+2*((lot+i)%2):4+2*((lot>>i)&1);
+  const damage=mode==='floor'&&i===4&&left===hp-16?Math.max(5,raw):raw;
+  left=Math.max(0,left-damage);
+  hits.push(i===5&&mode!=='fixed'&&mode!=='alternate'?'≥4':damage);
+  remaining.push(left);
+ }
+ return {hits,remaining,received:hits.length-(first?1:0)};
+}
+function run(hp,first,mode,avoid){
+ const rows=Array.from({length:32},(_,i)=>play(hp,first,mode,i));
+ const safe=rows.filter(r=>r.received<avoid).length;
+ return {rows,safe,avg:rows.reduce((n,r)=>n+r.received,0)/32};
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+let first=true,avoid=4,mode='independent',selected=0;
+const rules={independent:'每刀打 4 或 6 点，各占一半，前后互不影响。',alternate:'第一刀打 4 或 6 点，各占一半。随后高低交替，两刀合计 10 点。',floor:'前四刀全打 4 点时，第五刀如果又是 4，就改成 5。其他情况照旧。'};
+const buttons=Object.keys(rules);
+for(let i=0;i<32;i++){
+ const b=document.createElement('button');
+ b.id='lot'+i;
+ b.onclick=()=>{selected=i;render()};
+ $('lot').appendChild(b);
+}
+function card(name,data){
+ const rate=data.safe*100/32;
+ return '<div class="card"><b>'+name+' · 达标率</b><div class="rate">'+rate+'%</div><div class="track"><div style="width:'+rate+'%"></div></div><p>'+data.safe+' / 32 张签达标</p><p>平均挨 '+data.avg+' 刀</p></div>';
+}
+function render(){
+ const h=+$('hp').value;
+ $('hpNum').textContent=h;
+ $('minus').disabled=h<=16;$('plus').disabled=h>=24;
+ for(const [id,on] of [['player',first],['dummy',!first],['four',avoid===4],['five',avoid===5],...buttons.map(id=>[id,mode===id])])$(id).setAttribute('aria-pressed',String(on));
+ const a=run(h,first,'fixed',avoid),b=run(h,first,mode,avoid);
+ $('verdict').textContent='你有 '+(first?avoid:avoid-1)+' 刀机会，'+(a.safe===b.safe?(a.safe?'两把都能达标':'两把都赶不上'):a.safe>b.safe?'甲刀更有把握':'乙刀更有把握');
+ $('compare').innerHTML=card('甲刀',a)+card('乙刀',b);
+ const count=a.rows[0].received;
+ const less=b.rows.filter(x=>x.received<count).length,more=b.rows.filter(x=>x.received>count).length;
+ $('trade').textContent='甲刀固定挨 '+count+' 刀。换乙刀，'+less+' 张签少挨，'+(32-less-more)+' 张一样，'+more+' 张多挨。';
+ $('hint').textContent=rules[mode];
+ b.rows.forEach((r,i)=>{
+  const btn=$('lot'+i),ok=r.received<avoid;
+  btn.textContent=r.received;btn.className=ok?'safe':'hit';
+  btn.setAttribute('aria-pressed',String(i===selected));
+  btn.setAttribute('aria-label','第 '+(i+1)+' 张签，挨 '+r.received+' 刀，'+(ok?'达标':'未达标'));
+ });
+ const r=b.rows[selected];
+ $('trace').innerHTML='<b>第 '+(selected+1)+' 张签 · '+(first?'我先出刀':'木人先打我一下')+'</b><p>我打出　'+r.hits.join(' → ')+'</p><p>木人剩血　'+r.remaining.join(' → ')+'</p><p><strong>我挨了 '+r.received+' 刀，'+(r.received<avoid?'达标':'没达标')+'。</strong> 木人在我第 '+r.hits.length+' 刀后倒下。</p>'+(r.hits.includes('≥4')?'<p class="mini">最后一刀至少打 4 点，足够收尾。</p>':'');
+}
+$('hp').oninput=render;
+$('minus').onclick=()=>{$('hp').stepDown();render()};
+$('plus').onclick=()=>{$('hp').stepUp();render()};
+$('player').onclick=()=>{first=true;render()};$('dummy').onclick=()=>{first=false;render()};
+$('four').onclick=()=>{avoid=4;render()};$('five').onclick=()=>{avoid=5;render()};
+for(const id of buttons)$(id).onclick=()=>{mode=id;render()};
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "T": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_e0d7d911e13c",
+    "taskId": "task_e99d1e550e02"
+  },
+  "F": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_217ffb42bb18",
+    "taskId": "task_16ff3deea8db"
+  },
+  "K": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_48a49d8e2498",
+    "taskId": "task_787ec44273d7"
+  },
+  "south": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_65fa7f2344d8",
+    "taskId": "task_e36fcad13f3f"
+  },
+  "M": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_f5fc4472a67b",
+    "taskId": "task_346253691e8e"
+  },
+  "V": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_c5478048f7bf",
+    "taskId": "task_25cb7962bab0"
+  },
+  "L": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_2d5f1256523e",
+    "taskId": "task_f9ff78bc47ad"
+  },
+  "W": {
+    "agent": "codebuddy",
+    "model": "deepseek-v4.1-flash",
+    "state": "ready",
+    "mode": "structured",
+    "dispatchId": "ctx_aa252b367215",
+    "taskId": "task_6a2842e331aa"
+  }
+}

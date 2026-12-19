@@ -1,0 +1,54 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 2,
+  "task_name": "换座",
+  "task_type": "评审",
+  "method": "hybrid",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 12.54,
+      "usage": {
+        "input_tokens": 11882,
+        "output_tokens": 678,
+        "cache_read_tokens": 0,
+        "total_tokens": 12560
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 11.12,
+      "usage": {
+        "input_tokens": 12157,
+        "output_tokens": 475,
+        "cache_read_tokens": 0,
+        "total_tokens": 12632
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 15.27,
+      "usage": {
+        "input_tokens": 13331,
+        "output_tokens": 1354,
+        "cache_read_tokens": 0,
+        "total_tokens": 14685
+      },
+      "errors": []
+    }
+  ],
+  "query": "实时排序列表选中绑定对象还是行号及确认交互规范",
+  "summary": "决策与策略 · 从四个结果做出一场较量　common/topics/strategy/patterns.md\n把双方能做的事排成行和列，在交叉处写两边在乎的结果。 固定一列，看行玩家会改到哪一行。再固定这一行，看列玩家想换到哪一列。最后回到画面，确认双方在选定之前分别知道什么。算得出回应，也要有机会用出来。\n课程依据 research/strategy/README.md\nselection_persistence　common/topics/interface/case.md\n玩家只想给名单换个顺序，选中的那只猫就不该变。 验收要看重排后的第一刻，也要看执行后的结果。如果从不排序、连续排两次又回到原样，或刚好选了一只没换行的猫，两种做法都可能过关。\nconfirm_action　common/topics/agency/patterns.md#还可以不做吗\n若同一次操作既能询问又会办事，检查每个入口在何时真正结算。只看一眼、退出再来、明确答应，分别留下了什么？让从没听过另一个办法的人，在最后还能回头时也看得出自己会失去什么。",
+  "choice": "2",
+  "read": "topics/interface/case.md",
+  "read_chars": 1781,
+  "read_sha256": "0b011d1e1fec950d5107ff0b9605b067d80118a22c0ebe1e532d2b4e9147152e",
+  "draft": "**交互方案**\n1. **锁定徒弟，不锁排数**：点击徒弟时绑定其唯一ID（如“小林”），不记“第三排”。实时排序后，选中框随小林一起移到第一排，绝不留在原位误选小周。\n2. **确认按钮明示对象**：确认栏直接显示“给小林用药”，让玩家出手前看清给谁用、随时能改选。若目标因治疗离场或已不可用药，则提示并清空选中。\n3. **焦点不代选**：鼠标悬停或方向键移走焦点，不改当前已选徒弟；仅在明确点选/回车确认选人时才换人。\n\n**验收标准**\n必测“选人→选药→触发重排→确认”全流程，不能只测不排序的静态情况：\n1. **重排后、确认前**：小林移至第一排、小周到第三排时，核对选中高亮是否跟着小林走，且确认文案写的是“给小林用药”。\n2. **点击确认后**：核对药实际加在小林身上、库存减一，第三排的小周未受影响。",
+  "draft_chars": 349,
+  "draft_sha256": "0d8231f9e151151af1318aec4a862ea00f90c6022a4cc5d4410ce3276c0416fe",
+  "total_seconds": 38.93
+}

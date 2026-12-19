@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雨停之前 · 江湖两件事</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#112d32;color:#faefd9;font:17px/1.8 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(710px,92%);margin:5vh auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+h1{font:700 clamp(32px,6vw,52px) SimSun,serif;letter-spacing:.08em;margin:14px 0}
+small,footer,a{font-size:14px;color:#b7cec6}article{margin:20px 0;padding:clamp(18px,5vw,40px);background:#f6eedb;color:#203330;border-top:5px solid #bd562d;box-shadow:0 20px 45px #061b2138}
+h2{font:700 23px SimSun,serif;color:#91411c;margin:0 0 14px}p{margin:.55em 0}section{margin-top:24px;display:grid;gap:10px}
+button{font:inherit;text-align:left;padding:10px 16px;cursor:pointer;border:1px solid #738e84;color:#154239;background:#fffaf0;border-radius:4px}
+button:hover,button:focus-visible{background:#204940;color:#fff7ec;outline:2px solid #e29855;outline-offset:2px}
+header button,footer button{background:transparent;color:#e4d4b1;font-size:14px;padding:4px 14px}button:disabled{opacity:.45;cursor:default}#log{font-size:14px;color:#c2dedd}
+details{margin:25px 0}summary{cursor:pointer}#place{color:#e3b679}
+</style>
+<main><header><small>武侠短篇　／　客栈</small><button id="reset">从头开始</button></header>
+<h1>雨停之前</h1><div id="place"></div>
+<article aria-live="polite"><h2></h2><div id="words"></div><section></section></article>
+<footer><button id="back">退回上一步</button><span>按数字选择，或直接点选项</span></footer>
+<details><summary>回看刚才的选择</summary><div id="log"></div></details></main>
+<script>
+const $=s=>document.querySelector(s);
+const first={wall:'卷着',hair:'没剪',slip:false,story:false,end:false,scene:'避雨',words:['你刚进门，跑堂的小满就冲你招手。','“客官，帮我把墙上那张告示贴正吧，浆糊就在桌上。”','屏风后头，佩刀的姑娘递来一把剪子。','“我叫燕青。劳驾，替我把辫子剪了吧。”']};
+let s={...first},historyList=[],actions=[];
+const scene=(scene,...words)=>({scene,words});
+const end=(...words)=>({...scene('雨停了',...words),end:true});
+function moves(x){
+ let a=[];
+ const add=(label,change)=>a.push({label,change});
+ if(x.end)return a;
+ if(!x.slip)add('问小满，为什么这么在意这张告示？',{slip:true,...scene('小满','“昨晚有人劫了顺风镖局的车。我的工钱也在车上，攒了三年啊。”','他把寄钱的收条摊在桌上。上头写着一个“陆”字，旁边按着半枚红印。')});
+ if(!x.story)add('问燕青，为什么非得剪辫子？',{story:true,...scene('燕青','“昨晚我截了顺风镖局的车。他们拿百姓寄回家的钱作掩护，偷偷往外运赃银。有人认得我这绺白头发。”','她拍拍脚边的包袱。“百姓的钱我都带着。得想办法还给人家。”')});
+ if(!x.match&&x.wall==='卷着')add('掀开告示，看看底下画的是什么',{wall:'看过',...scene('墙上的告示','“捉拿劫镖的女贼，赏银十两。”','画上没脸，只有一条黑辫子，中间一道白。松开手，纸又卷了回去。')});
+ if(!x.match&&!x.wall.startsWith('贴'))add('把整张告示贴平',{wall:'贴好了',...scene('小满',x.hair==='没剪'?'“黑辫子，中间一道白……”他回头一看，立刻闩上了门。“姑娘，咱俩得谈谈。”':'“黑辫子，中间一道白……”他往屏风后瞧了瞧，叹了口气。') ,bar:x.hair==='没剪'});
+ if(!x.match&&x.wall==='看过')add('把画折到背面，只贴上半张',{wall:'贴了半张',...scene('小满','“连张画像都没有，我上哪儿找人去？”他扭头继续擦桌子。')});
+ if(!x.match&&x.hair==='没剪'&&!x.bar)add('替燕青剪掉辫子',{hair:'在你手里',...scene('燕青','咔嚓。断辫落在你手里，黑发中间夹着一道白。','“谢了。等雨停了我就走。”')});
+ if(!x.match&&x.hair==='在你手里'&&!x.bar&&x.wall==='贴好了')add('把辫子递给小满，指指屏风',{bar:true,hair:'交给了小满',...scene('小满','“就是她？”他看看画像，一把闩上门。燕青站起身来。')});
+ if(x.slip&&x.story&&!x.match)add('先放下手里的活，叫两人当面对账',{match:true,...scene('两半红印','你问：“燕青，有没有姓陆的？”她从包袱底翻出一个小布袋。小满把收条往袋口一贴，两半红印合成一个“顺”字。','“是我的！”他数了一遍，抬头看着燕青。“钱一文没少。可这一车人，一个个怎么找你？”','“你认得他们？”','“十个里头，倒有八个在我这儿吃过饭。”')});
+ if(x.match)add('把桌子挪到门口，请他俩一起等失主',end('小满把收条压在茶壶底下。“只认收条，谁来也一样。”','燕青把刀搁在桌底下。“你认人，我数钱。”',x.bar?'小满拔开门闩。两个人一左一右，坐在门口。':'雨停了。燕青没走，反倒要了碗热汤。'));
+ if(x.bar)add('帮小满守住门，等衙门来人',end(x.match?'小满抱紧找回来的工钱。“剩下的，交给衙门吧。”':'小满守着门。“姑娘，把你昨晚劫的银子交出来。”','燕青把刀推远了些。“好。那咱们就在这儿等。”'));
+ add(x.bar?'拉开门闩，放燕青走':'等雨停，不再插手',end(x.bar?'你拉开门闩。燕青走进雨里。':'燕青披上蓑衣，走进雨里。',x.match?'小满数着失而复得的工钱，望了眼门外。“别人的呢？”':x.slip?'小满把收条折好，揣回怀里。“我再想想办法。”':'小满收拾好桌子，去后厨了。'));
+ return a
+}
+function draw(){
+ $('#place').textContent='告示'+s.wall+'　·　辫子'+s.hair+(s.bar&&!s.end?'　·　门已闩上':'');
+ $('h2').textContent=s.scene;$('#words').replaceChildren();
+ for(const w of s.words){let p=document.createElement('p');p.textContent=w;$('#words').append(p)}
+ $('section').replaceChildren();actions=moves(s);
+ actions.forEach(({label,change},i)=>{let b=document.createElement('button');b.textContent=(i+1)+'　'+label;b.onclick=()=>{historyList.push({s,label});s={...s,...change};draw()};$('section').append(b)});
+ $('#back').disabled=!historyList.length;$('#log').textContent=historyList.map(h=>h.label).join(' → ')||'你刚进门。';
+ if(s.end){let b=document.createElement('button');b.textContent='换个做法试试';b.onclick=()=>$('#reset').click();$('section').append(b)}
+}
+$('#reset').onclick=()=>{s={...first};historyList=[];draw()};
+$('#back').onclick=()=>{if(historyList.length)s=historyList.pop().s;draw()};
+document.addEventListener('keydown',e=>{if(!e.repeat&&/^[1-9]$/.test(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)$('section').children[Number(e.key)-1]?.click()});draw();
+</script></html>

@@ -1,0 +1,20 @@
+---
+name: cgame-design
+description: 为 CGame 或指定的游戏构思、比较和细化可玩的设计，适用于新玩法、任务、叙事与系统提案。已有方案的独立评审和知识库研究另有入口。
+---
+
+# 写出玩家可以亲身经历的一段设计
+
+需求只有题材或任务太平时，先用[创意构思](../../../knowledge_base/design/common/invention.md)换一个假定，再按同一体验目标筛选。若两个方案结局相同，仍要看玩家在哪一刻亲手做了什么。
+
+改交互时，按项目支持的输入方式各自走到底。能用键盘开始，也要说清只用键盘如何办完。做过决定后回去只问就走，检查台词、提示和实际后果。交稿前遮住结局，看决定当时能否知道该知道的代价。已有分支表时可[照稿回放](../../../knowledge_base/design/research/rehearse.md)，修后重走出错的路和一条原本正确的路。
+
+需求牵涉几种玩法时，用 `python knowledge_base/design/research/route.py 设计 "需求原话"` 找相关短段。已拿到就不重复读。优先让两种合理动机都能走到各自在乎的那一步。例子仅用来理解判断，当前项目事实单独核实。
+
+在 CGame 内先读[目标](../../../knowledge_base/design/README.md#游戏设计目标)、[常驻摘要](../../../knowledge_base/design/common/core.md)，从[项目知识](../../../knowledge_base/design/project/README.md)核实已有能力与待定事项。为别的游戏工作时以该游戏的目标、事实和限制为准。材料齐备时直接使用。
+
+从一次具体经历起笔。谁在乎什么，想自行决定哪一步？写到玩家眼前看得见的东西、手上能做的动作和接着发生的变化。让另一种合理的意图也走一遍。同伴愿不愿意帮忙，先写他答应谁做到哪一步，何时破例或不再算数。若要写网状叙事，追到另一件事中有人据此改变行动的时刻。再走一条他没有得到消息的路，核对他会说什么、会做什么。
+
+用同一体验目标比较更省的写法。方案若依赖玩家提前知道某件事，交代他从哪儿知道。若依赖未确认的制作能力，说明条件不成立时还能保住什么。先检验最可能迫使别处重写的假设。给出能实际走一遍的起点、操作和观察，讲清哪种结果会让你换方案。创作提案与现有实现分开写。
+
+需要更多依据时，从[公共索引](../../../knowledge_base/design/common/README.md)按问题查。筹划与承诺查[选择的写法](../../../knowledge_base/design/common/topics/agency/patterns.md)。换序、半途离开或办不成事，查[排演办法](../../../knowledge_base/design/common/topics/order/patterns.md)。遇到资源争用、成长和补救，查[花费和断路](../../../knowledge_base/design/common/topics/resources/patterns.md)。写专长、队友代劳或失手补救，查[换谁上场](../../../knowledge_base/design/common/topics/expertise/model.md)。要交给别人续写，查[人物交接](../../../knowledge_base/design/common/topics/relationships/patterns.md#留给下一位编剧的几句话)。断言某种顺序必需时，用相反顺序试一次。找到能区分方案的依据就停止扩读。

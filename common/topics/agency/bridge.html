@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>过桥这一招 · 选择练习</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f2e8;color:#1c3935;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(92%,820px);margin:clamp(12px,4vh,44px) auto}
+header,form,fieldset,#choices,footer,.pair,.labels{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}
+header,footer,.labels{justify-content:space-between}
+h1,h2,p,fieldset{margin:0}h1,h2{font-family:serif;line-height:1.35}h1{font-size:clamp(1.6rem,4vw,2.25rem)}h2{font-size:1.2rem}
+p{margin:.65rem 0}a,button{color:#14574f}button,label,.pair>span{background:#fffdf7;border:1px solid #babfae;border-radius:9px}
+button,label{min-height:44px;cursor:pointer;font:inherit;padding:8px 14px}button:hover,label:hover{border-color:#9f421c}
+button:focus-visible,label:focus-within,a:focus-visible{outline:3px solid #c15327;outline-offset:2px}
+#restart{font-size:.92rem}form{align-items:end;margin:18px 0;gap:1.15rem}fieldset{padding:0;border:0;min-width:0;gap:.45em}
+legend{font-size:.92rem;padding:0;margin-bottom:4px;font-weight:bold}
+label{display:flex;align-items:center;gap:6px}input{margin:0;accent-color:#a9451c;width:16px;height:16px}
+label:has(:checked),button[aria-pressed="true"]{background:#164f45;color:#fff}
+.scene{padding:14px 5%;color:#ffffec;background:repeating-linear-gradient(-6deg,#24575a 0 16px,#285d5d 16px 17px);border-radius:12px}
+.labels{font-size:.95rem;font-weight:600}.planks{margin:.6em 0;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;border-block:4px solid #664323}
+.planks span{display:grid;min-height:59px;place-items:center;background:#eed3a0;color:#4e371e;box-shadow:inset 0 -5px #b98956}
+.planks span.crack{background:#ffd2ad;position:relative}.planks span.crack::before{content:"";position:absolute;inset:0;background:#693825;clip-path:polygon(33% 0,45% 0,69% 43%,48% 62%,59% 100%,37% 61%,57% 41%)}
+.planks b{border-radius:50%;width:44px;height:44px;display:grid;place-items:center;background:#184f46;color:white;font:700 1rem serif}
+.planks span:last-child b{background:#973c20}
+#choices button,.pair span{flex:1;text-align:center}#choices button{font-weight:700;padding:9px 5px}
+#choices button small{display:block;font-weight:400}#log{display:block;padding:13px 16px;background:#ece4cf;border-left:4px solid #9d4624;margin:14px 0}
+#comparison{border-top:1px solid #bdb9ab;padding-top:12px}.pair{margin-top:10px}.pair>span{padding:8px}
+.pair b{display:block;color:#933c1e}footer{margin-top:1em;font-size:.92rem}
+[hidden]{display:none!important}
+@media(max-width:520px){form{gap:.7em}label{padding:8px 10px}#choices,.pair{gap:6px}#choices small{font-size:.8rem}#choices button{min-width:0}.scene{padding:10px}.planks b{width:38px;height:38px}.labels{font-size:.85rem}.pair>span{font-size:.91rem}}
+</style>
+<main>
+<header><h1>过桥这一招</h1><button id="restart">恢复原题</button></header>
+<p>有人一棍打向你。下一步，师弟就要踩上前面的木板。裂板一定会断，拉他一把要两格体力，中途没法恢复。</p>
+<section class="scene" aria-label="出招前的桥面">
+<div class="labels"><span id="stamina"></span><span id="condition"></span><span>往右过桥 →</span></div>
+<div class="planks" aria-hidden="true"><span></span><span><b>师弟</b></span><span id="slat"></span><span></span><span><b>你</b></span></div>
+</section>
+<form id="settings">
+<fieldset><legend>师弟前面的木板</legend>
+<label><input type="radio" name="bridge" value="crack" checked>有裂纹</label>
+<label><input type="radio" name="bridge" value="intact">完好</label></fieldset>
+<fieldset><legend>出招前的体力</legend>
+<label><input type="radio" name="energy" value="2" checked>两格</label>
+<label><input type="radio" name="energy" value="3">三格</label></fieldset>
+<label><input type="checkbox" id="learn">学会卸力</label>
+</form>
+<h2>你怎么接这一棍？</h2>
+<p>先保师弟，再让自己少受伤。受伤也能拉人，过桥后剩下的体力没用。</p>
+<div id="choices">
+<button id="block">硬挡<small>不耗力，受伤</small></button>
+<button id="dodge">闪开<small>耗一格，没伤</small></button>
+<button id="turn" hidden>卸力<small>不耗力，没伤</small></button>
+</div>
+<output id="log" aria-live="polite"></output>
+<section id="comparison" hidden>
+<h2>体力和招式不变，换块木板呢？</h2>
+<div class="pair"><span>完好时最合适的招<b id="intact"></b></span><span>有裂纹时最合适的招<b id="broken"></b></span></div>
+<p id="diagnosis"></p>
+</section>
+<footer><a href="options.md">读案例和面馆练习</a><a href="../strategy/lab.html">若对手会变招，试试押镖</a></footer>
+</main>
+<script src="bridge.js"></script>
+</html>

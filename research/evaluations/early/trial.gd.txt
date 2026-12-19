@@ -1,0 +1,77 @@
+extends "res://game/areas/camp/camp.gd"
+
+# 继承移动和选取，增加一种暂时不认识失主的状态。
+const EARLY := 4
+const CLUE := "我的铜哨丢了，尾巴上刻着一个“岚”字。换岗的弟兄还等着呢。"
+const GOALS := ["随处逛逛，或找斥候聊聊", "西北松树下可能有林岚的铜哨", "可以把铜哨还给林岚", "✓  已完成  ·  林间哨声", "问问斥候，谁丢了铜哨"]
+var give := Button.new()
+
+func _ready() -> void:
+	super()
+	dialogue.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	for label in dialogue.get_children():
+		label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	$HUD/Dialogue/Continue.position.x = 316
+	$HUD/Dialogue/Continue.text = "E / Esc / 点击空白  关闭"
+	give.text = "还给林岚  [F]"
+	give.focus_mode = Control.FOCUS_NONE
+	give.mouse_filter = Control.MOUSE_FILTER_STOP
+	give.add_theme_font_size_override("font_size", 12)
+	give.position = Vector2(16, 54)
+	give.size = Vector2(122, 26)
+	give.hide()
+	dialogue.add_child(give)
+	give.pressed.connect(_return_whistle)
+	controls += "     ·     R 重来"
+
+func _refresh() -> void:
+	$HUD/Objective.text = GOALS[quest]
+	relic.visible = quest in [Quest.NEW, Quest.SEARCHING]
+	scout.marker = ["!", "", "?", "", "!"][quest]
+	scout.queue_redraw()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_R and not dialogue.visible:
+			get_tree().reload_current_scene()
+			return
+		if event.keycode == KEY_F and give.is_visible_in_tree():
+			_return_whistle()
+			return
+	super(event)
+	if not dialogue.visible:
+		give.hide()
+
+func _return_whistle() -> void:
+	if quest != Quest.FOUND or not give.is_visible_in_tree():
+		return
+	give.hide()
+	# 明确交还后才结算。
+	quest = Quest.COMPLETE
+	$HUD/Dialogue/Line.text = "就是它！听，山谷那边也回了两声。今晚总算能睡个安稳觉了。"
+	_refresh()
+
+func _interact(actor: Node2D) -> void:
+	if not actor:
+		return
+	if actor == scout and quest in [Quest.SEARCHING, Quest.COMPLETE]:
+		super(actor)
+		return
+	_stop()
+	give.hide()
+	var line: String
+	if actor == relic:
+		quest = EARLY if quest == Quest.NEW else Quest.FOUND
+		line = "捡到一枚铜哨。翻过来一看，尾巴上刻着一个“岚”字。"
+	elif quest == Quest.NEW:
+		quest = Quest.SEARCHING
+		line = "我叫林岚。刻着“岚”字的铜哨丢了，能帮我去西北松树下找找吗？"
+	else:
+		quest = Quest.FOUND
+		line = CLUE
+		give.show()
+	$HUD/Dialogue/Speaker.text = "铜哨" if actor == relic else "斥候  ·  林岚"
+	$HUD/Dialogue/Line.text = line
+	_refresh()
+	hint.hide()
+	dialogue.show()

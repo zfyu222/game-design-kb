@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>火熄以前 · 暮松营地</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1d23;color:#f5edda;font:16px/1.65 "Microsoft YaHei",sans-serif}
+main{max-width:900px;margin:4vh auto;padding:0 22px 40px}header,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:14px 0}h1,h2,p{margin:0}h1{font:700 32px 'SimSun',serif;letter-spacing:4px}h2{font:700 23px 'SimSun',serif;color:#ffcf83}small,footer,summary{font-size:13px;color:#a3bfb7}button,select{font:inherit;cursor:pointer;border:1px solid #50716c;border-radius:6px;background:#163036;color:#fff3db;padding:8px 14px}button:hover,button:focus-visible,select:focus-visible{outline:2px solid #ffbe66;background:#29453f}button:active{background:#4f543a}button kbd{padding:1px 6px;border:1px solid #74978b;border-radius:3px;font-size:14px;margin-right:10px;color:#ffcf83}.art{display:block;width:100%;border-radius:12px 12px 0 0}.box{padding:24px 28px;background:#132a30;border-radius:0 0 12px 12px;box-shadow:0 9px 28px #07121566}
+#actions{display:flex;gap:12px;flex-wrap:wrap}#actions button{min-height:50px;text-align:left}#words{margin:14px 0 20px;min-height:60px;font-size:18px;letter-spacing:.6px}#lamp{font-size:14px;color:#bed2c3}footer{margin:18px 0}details{border-top:1px solid #30484c;padding:12px 0}summary{cursor:pointer;color:#e1bd85}li{font-size:14px;color:#c5d5cd;margin:4px}ol{padding-left:24px}#reset{font-size:14px}#edition{max-width:100%;font-size:14px}#help{margin-top:14px;color:#afc5be;font-size:13px} @media(max-width:620px){main{margin:8px auto;padding:0 14px}#actions button{width:100%}.box{padding:18px}h1{font-size:28px}#words{font-size:16px}.art{height:135px;object-fit:cover}}
+</style>
+<main>
+<header><div><small>暮松营地　/　支线试演</small><h1>火熄以前</h1></div><select aria-label="切换稿件并重开" id="edition"></select></header>
+<svg class="art" viewBox="0 0 860 212" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#183041"/><stop offset="1" stop-color="#9a8a73"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#45646b"/><stop offset="1" stop-color="#1c393d"/></linearGradient>
+<radialGradient id="lit"><stop stop-color="#ffea91"/><stop offset=".19" stop-color="#ffb347" stop-opacity=".7"/><stop offset="1" stop-color="#ff9933" stop-opacity="0"/></radialGradient>
+<path id="pine" d="M0 0l-13 31 6-3-13 28 7-4-13 28h52L13 52l7 4L7 28l6 3Z"/>
+</defs>
+<rect width="860" height="212" fill="url(#sky)"/><circle cx="322" cy="55" r="27" fill="#f6dba7" id="moon"/>
+<path fill="#445969" d="M0 98L123 47 229 88 290 70 405 109 561 50 611 70 742 17 860 95V152H0"/>
+<path fill="#293f4c" d="M0 71L81 96 165 67 269 115 365 94 450 130 566 87 602 102 750 56 860 88V156H0"/>
+<path fill="#1c363c" d="M0 95L217 128 423 138 632 109 860 64V154H0"/>
+<path fill="url(#water)" d="M0 127L860 133V212H0Z"/>
+<path fill="none" stroke="#d1bf97" stroke-width="2" opacity=".59" d="M301 136h47m-72 6h87m-58 7h20m4 5h58m-96 8h63m-81 9h46m-69 12h61m105-32h42m-67-7h21"/>
+<path fill="#10262d" d="M0 160L202 178 242 201 384 202 426 172 587 154 860 105V212H0"/>
+<g fill="#112932"><use href="#pine" transform="translate(820 -24) scale(2.3)"/><use href="#pine" transform="translate(750 12) scale(1.6)"/><use href="#pine" transform="translate(574 62) scale(1.2)"/><use href="#pine" transform="translate(46 -15) scale(2.6)"/><use href="#pine" transform="translate(108 39) scale(1.55)"/></g>
+<path fill="#685648" d="M591 152L644 86 728 93 776 156Z"/><path fill="#ad9069" d="M586 155L644 86 684 155Z"/><path fill="#293039" d="M620 154L644 93 659 154Z"/>
+<path fill="#14272d" d="M104 147Q174 171 255 143L233 166H131Z"/><path fill="#383332" d="M146 154V109L200 99 222 109V153Z"/>
+<path d="M138 111L183 89 231 111Z" fill="#16252b"/><path d="M459 175l39 -5m-34-4 29 12" stroke="#77604a" stroke-width="6"/>
+<g id="glow"><circle r="49" fill="url(#lit)"/><rect x="-5" y="-8" width="10" height="17" fill="#ffe6a3" rx="3"/><path d="M-7-9H7M-7 10H7" stroke="#381d0a" stroke-width="3"/></g>
+</svg>
+<div class="box" id="box">
+<div class="bar"><h2 id="where"></h2><span id="lamp"></span></div>
+<p id="words" aria-live="polite"></p><div id="actions"></div>
+<p id="help"></p></div>
+<footer><span>明早要过河送药。营地里只剩一盏灯。</span><button id="reset">从头再来</button></footer>
+<details><summary>查看这次经过</summary><ol id="log"></ol></details>
+<details><summary>试试哪里可能出错</summary><p>切到旧表，用键盘去渡口，照按钮借灯。再重来一次，只用鼠标把灯借给船工，去药棚听一句就走。两次都看看灯去了哪里。换回试玩稿，再试一遍。</p></details>
+</main>
+<script>
+const tables=/*TABLES*/, el=id=>document.getElementById(id), select=el("edition");
+for(const title of Object.keys(tables))select.add(new Option(title,title));
+let pos,buttons;
+function go(node,label){
+ pos=node;
+ const [text,...raw]=tables[select.value][node], morning=node[0]==='d';
+ buttons=raw.map(x=>x.split('|'));
+ el('where').textContent=({b:'渡口 · 船工',m:'药棚 · 郎中',c:'营地 · 火堆旁',d:'次日清晨'})[node[0]];
+ el('lamp').textContent=(morning?'昨夜留在':'灯在')+['你手里','渡口','药棚'][node[1]];
+ el('words').textContent=text;
+ el('glow').setAttribute('transform','translate('+['476 154','182 130','640 132'][node[1]]+')');
+ el('glow').style.display=morning?'none':'';
+ el('moon').setAttribute('fill',morning?'#ffb765':'#f6dba7');
+ el('sky').firstElementChild.setAttribute('stop-color',morning?'#bb8263':'#183041');
+ el('actions').replaceChildren();
+ for(const [id,key,name,dest] of buttons){
+  const b=document.createElement('button'),k=document.createElement('kbd');
+  k.textContent=key;b.append(k,name); b.dataset.action=id;
+  b.onclick=()=>go(dest,'点击「'+name+'」');el('actions').append(b)
+ }
+ el('help').textContent=morning?'故事到这里结束了。换一种决定再试一次。':('bm'.includes(node[0])?'E、Esc 或点对话框空白处，只收起对话。':'点选按钮或按对应的字母键。');
+ const item=document.createElement('li');item.textContent=label+'　→　'+el('where').textContent+' · '+el('lamp').textContent;el('log').append(item);
+}
+function start(){el('log').replaceChildren();go('c0','入夜')}
+function input(key){
+ const back='bm'.includes(pos[0])&&['E','ESCAPE','空白'].includes(key);
+ const hit=buttons.find(b=>back?b[0]==='back':b[1].toUpperCase()===key);
+ if(hit)go(hit[3],key+'「'+hit[2]+'」')
+}
+document.addEventListener('keydown',e=>{if(e.repeat||e.altKey||e.metaKey||e.ctrlKey||e.target===select)return;input(e.key.toUpperCase())});
+el('box').onclick=e=>{if(!e.target.closest('button')&&!window.getSelection().toString())input('空白')};
+el('reset').onclick=start;select.onchange=()=>{start();select.blur()};start()
+</script></html>

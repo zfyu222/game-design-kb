@@ -1,0 +1,37 @@
+{
+  "body": "# 策划常驻摘要\n\n先核实项目目标和现有行为。只展开会改变决定的内容。\n\n## L0 判断标准\n\n- **从玩家的处境开始。** 希望他亲自决定什么，之后记得什么？\n- **给重要的差别留成本。** 删掉这一步，谁少了哪种机会？能否更省？\n- **允许改判。** 分开事实、观察和猜想。什么证据会让你改主意？[依据](philosophy.md)\n\n## L1 按问题展开\n\n先选最可能让方案失效的一处。回到玩家还能改主意的那一刻，用当时知道的事走两遍，只换一个条件。看下一件事里谁能察觉、谁会改变行动。若只是猜测为什么没人选，先找另一个也说得通的原因。写进交付正文的动作和后果要能直接照做。\n\n[八种思路](thinking.md) · [怎么取短段](../research/routing.md)\n\n[主题](principles/coherence.md) · [动机](principles/motivation.md) · [预期](principles/expectation.md) · [挑战](principles/challenge.md) · [选择](principles/agency.md) · [平衡](principles/balance.md) · [反馈](principles/feedback.md) · [后果](principles/consequences.md) · [注意](principles/attention.md) · [变化](principles/variation.md)\n\n查异译或术语用[术语表](glossary.md)。\n\n# 写出玩家可以亲身经历的一段设计\n\n需求牵涉几种玩法时，用 `python knowledge_base/design/research/route.py 设计 \"需求原话\"` 找相关短段。已拿到就不重复读。优先让两种合理动机都能走到各自在乎的那一步。例子仅用来理解判断，当前项目事实单独核实。\n\n在 CGame 内先读[目标](../../../knowledge_base/design/README.md#游戏设计目标)、[常驻摘要](../../../knowledge_base/design/common/core.md)，从[项目知识](../../../knowledge_base/design/project/README.md)核实已有能力与待定事项。为别的游戏工作时以该游戏的目标、事实和限制为准。材料齐备时直接使用。\n\n从一次具体经历起笔。谁在乎什么，想自行决定哪一步？写到玩家眼前看得见的东西、手上能做的动作和接着发生的变化。让另一种合理的意图也走一遍。同伴愿不愿意帮忙，先写他答应谁做到哪一步，何时破例或不再算数。若要写网状叙事，追到另一件事中有人据此改变行动的时刻。再走一条他没有得到消息的路，核对他会说什么、会做什么。\n\n用同一体验目标比较更省的写法。方案若依赖玩家提前知道某件事，交代他从哪儿知道。若依赖未确认的制作能力，说明条件不成立时还能保住什么。先检验最可能迫使别处重写的假设。给出能实际走一遍的起点、操作和观察，讲清哪种结果会让你换方案。创作提案与现有实现分开写。\n\n需要更多依据时，从[公共索引](../../../knowledge_base/design/common/README.md)按问题查。筹划与承诺查[选择的写法](../../../knowledge_base/design/common/topics/agency/patterns.md)。换序、半途离开或办不成事，查[排演办法](../../../knowledge_base/design/common/topics/order/patterns.md)。遇到资源争用、成长和补救，查[花费和断路](../../../knowledge_base/design/common/topics/resources/patterns.md)。写专长、队友代劳或失手补救，查[换谁上场](../../../knowledge_base/design/common/topics/expertise/model.md)。要交给别人续写，查[人物交接](../../../knowledge_base/design/common/topics/relationships/patterns.md#留给下一位编剧的几句话)。断言某种顺序必需时，用相反顺序试一次。找到能区分方案的依据就停止扩读。",
+  "records": {
+    "B": {
+      "draft": "2d407c09922b1021208932cae3ee9e5090756410ecb89bc2b9786eece73b6cd6",
+      "lookup": null
+    },
+    "Y": {
+      "draft": "87eea1bc5bda19d29e5727414982bde4b4ec3b4719b0e57ceb72f5ae1a32253a",
+      "lookup": null
+    },
+    "V": {
+      "draft": "d4851ef6734771e3378a0c23a0baccc6d278ed5b8810b7a638ae0855d6edc7bf",
+      "lookup": null,
+      "receipt": {
+        "agent": "codebuddy",
+        "model": "deepseek-v4.1-flash",
+        "effort": "max",
+        "dispatchId": "ctx_a87f8b78a7c1",
+        "taskId": "task_ebe2d4fbda39",
+        "state": "ready"
+      }
+    },
+    "N": {
+      "draft": "90aa6fa7172cf93d8ed9ae550a125ab90a00ea2f7af3d6812d6a62978a4b86b2",
+      "lookup": null,
+      "receipt": {
+        "agent": "codebuddy",
+        "model": "deepseek-v4.1-flash",
+        "effort": "max",
+        "dispatchId": "ctx_d0480242778f",
+        "taskId": "task_5b9735f82cec",
+        "state": "ready"
+      }
+    }
+  }
+}

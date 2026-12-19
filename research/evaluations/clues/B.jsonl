@@ -1,0 +1,4 @@
+{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
+{"args": ["read", "AGENTS.md", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 3410, "sha": "8a068186e18576099ae577bd73f1bd2bece87f3ce937522e7aebf26f37651407"}
+{"args": ["read", "knowledge_base/design/project/README.md", "knowledge_base/design/common/topics/order/patterns.md"], "length": 5769, "sha": "decc3c93dc4ad75b15be2c22f937578225b1d03d4d45d43d07e4023381154faa"}
+{"args": ["route", "设计", "想让玩家自己想个办法认出哪筐是哪筐，替两边把事办好。谁先问都可以，也能只帮一个人。拿错也要能把戏演下去。"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}

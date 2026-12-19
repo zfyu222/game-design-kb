@@ -1,0 +1,128 @@
+{
+ "code": 0,
+ "model": "deepseek-v4.1-flash",
+ "effort": "max",
+ "reverse": true,
+ "extra": true,
+ "seconds": 193.3,
+ "prompt": "cfe2e9ef5adbb738653598fef8d244fb2767cbd3a28ef05891e9c6ad62404c6d",
+ "tools": [
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "AGENTS.md",
+   "sha256": "3574f4704148317c057277f3b00b376d2fbaf66058ec41c07b4aa44d6c9f0f93"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/README.md",
+   "sha256": "079fced0f9bf0f9622685dd414713366cab77ca0bfd2b952ba5ad2694348ce75"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/core.md",
+   "sha256": "1a775548858cfab82dceb90dc6bc023d1690ecafd08b2ae99ec46ced305e6ac8"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/README.md",
+   "sha256": "b991ed5b5e708332d2bb33c4bca11fae1cd2a57f365e46a9c6448288af36f115"
+  },
+  {
+   "name": "Grep",
+   "ok": true
+  },
+  {
+   "name": "Grep",
+   "ok": true
+  },
+  {
+   "name": "Read",
+   "ok": false
+  },
+  {
+   "name": "Read",
+   "ok": false
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/principles/consequences.md",
+   "sha256": "b1e82bcc996db7d88e4a1b4c0d650633816f4d37fbea5e8c7764c2d22c0cbfb9"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/principles/agency.md",
+   "sha256": "e9af2789bd34088773a3371dc192b5583b25ec7bacdcb10c07ac106e04df9703"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/topics/agency/patterns.md",
+   "sha256": "bbdafc61f62897a7b37d3663fbf488afeaa67d5410fd445291f7ee302cea2e89"
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/thinking.md",
+   "sha256": "927ae5a9b1706615bcdea56dde3d11a1bdf70c1543def172e06911297bbd6c64"
+  },
+  {
+   "name": "Grep",
+   "ok": true
+  },
+  {
+   "name": "Grep",
+   "ok": true
+  },
+  {
+   "name": "Grep",
+   "ok": true
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/topics/choices/authority.md",
+   "sha256": "a78238bd3cd759dd8ba7faa1781a63ec95c47cf9b148993c5066da0e12879e2b",
+   "limit": 40
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/topics/order/patterns.md",
+   "sha256": "7ff3b6d27ced5ba7cf930ecd52e73452356661894989c7ff194c7d2eecd04ee8",
+   "limit": 70
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/topics/resources/patterns.md",
+   "sha256": "5b200dc7823f0f0ea292087f1d8f7a81462a9b63a17f858656f33074d6b25e8a",
+   "limit": 60
+  },
+  {
+   "name": "Read",
+   "ok": true,
+   "path": "knowledge_base/design/common/topics/agency/model.md",
+   "sha256": "268963c71f5286772586a591c020fa36d09998719787d6f81502ff5b6a004608",
+   "limit": 60
+  }
+ ],
+ "usage": {
+  "input_tokens": 224391,
+  "output_tokens": 66379,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 174336
+ },
+ "lengths": {
+  "山寨": 401,
+  "茶棚": 382,
+  "夜渡": 176,
+  "药铺": 404
+ },
+ "response": "89071c590f3b1d46d64231be967e66c9cb18e043dae85a679a07d7e8fe1cc595"
+}

@@ -1,0 +1,54 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 2,
+  "task_name": "换座",
+  "task_type": "评审",
+  "method": "classic",
+  "steps": [
+    {
+      "step": "query",
+      "seconds": 11.98,
+      "usage": {
+        "input_tokens": 11890,
+        "output_tokens": 645,
+        "cache_read_tokens": 0,
+        "total_tokens": 12535
+      },
+      "errors": []
+    },
+    {
+      "step": "choice",
+      "seconds": 10.57,
+      "usage": {
+        "input_tokens": 12218,
+        "output_tokens": 484,
+        "cache_read_tokens": 0,
+        "total_tokens": 12702
+      },
+      "errors": []
+    },
+    {
+      "step": "draft",
+      "seconds": 17.82,
+      "usage": {
+        "input_tokens": 13386,
+        "output_tokens": 1884,
+        "cache_read_tokens": 0,
+        "total_tokens": 15270
+      },
+      "errors": []
+    }
+  ],
+  "query": "实时排序列表选中对象锁定实体还是行号",
+  "summary": "selection_persistence　common/topics/interface/case.md\n玩家只想给名单换个顺序，选中的那只猫就不该变。 验收要看重排后的第一刻，也要看执行后的结果。如果从不排序、连续排两次又回到原样，或刚好选了一只没换行的猫，两种做法都可能过关。\n02 线索与发现　common/topics/discovery/case.md\n这是规定好的四种构图。开演后取景框实时显示灯光效果，不考抓拍速度。没有最优照片和完成度奖励。若玩家想要清晰正脸，最迟得在落座前知道前排才有。若只想拍到戏偶，已经坐在前排还可以关灯。「还能试灯」救不回「还能换座」。 记得侧缝又在前排落座的人，可能以为演出中还…\n课程依据 research/discovery/README.md\n05 专长与检定　common/topics/expertise/patterns.md\n再分别看能尝试的人、真的试过的人、失败后还能动的人和办完的人。连续失败者才会见到的援手，接手率即使很高，也不能据此认为换他首发更好。只拿十连败截图也不能证明有人改了概率。短序列和汇总方法 · 相同开头掩盖的回放错误\n课程依据 research/expertise/party.md#三次会面就能分出的四套规则",
+  "choice": "1",
+  "read": "topics/interface/case.md",
+  "read_chars": 1781,
+  "read_sha256": "0b011d1e1fec950d5107ff0b9605b067d80118a22c0ebe1e532d2b4e9147152e",
+  "draft": "**交互定案：选中绑定徒弟本人，不绑定行号**\n1. **选中跟随人**：点选徒弟时记录唯一ID。小林被包扎升到第一排后，选中高亮与确认信息（「给小林用药」）同步跟到第一排，不得给顶进第三排的小周用药。\n2. **不可顺延**：若已选徒弟在确认前离场或不再适用该药，取消选中并提示重选。\n3. **焦点不改选中**：重排、鼠标悬停或键盘移焦点时，不改变已选目标，确认只对已选徒弟生效。\n\n**验收标准**\n1. **构造跨行重排**：必测“选中第3排小林→选药→包扎重排至第1排、小周补至第3排”，不能用未换行或排两次回原位代替。\n2. **查重排第一刻**：重排后立刻核对高亮框在第1排小林身上，确认区显示给小林用药，小周未被选中。\n3. **查执行结果**：鼠标和键盘确认后，药均实际用于小林，小周状态不变，库存扣减正确。",
+  "draft_chars": 349,
+  "draft_sha256": "fd338572fb906089a511e72a68b8df0c4a145fc51c82ffb7615a8b172c926838",
+  "total_seconds": 40.37
+}

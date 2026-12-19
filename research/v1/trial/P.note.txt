@@ -1,0 +1,8 @@
+题面 knowledge_base/design/research/v1/trial/tasks.txt 全文469字符。
+额外查阅共11504字符，按原文字符串长度计，含空白，不含工具输出的计数和包装。
+.agents/skills/cgame-design/SKILL.md 全文1986
+knowledge_base/design/README.md 全文8362（含首页链接文字，未打开评估或审查链接）
+knowledge_base/design/common/core.md 全文702
+knowledge_base/design/common/topics/expertise/improvement.md 查询“帮忙|朋友|独自|代劳”命中行以单换行连接454
+前三份和题面直接按路径读取，无查询词。委托中给定的入口约束未另读文件。
+选案没有改变。合印坊的验证增加了先口述再实盖，区分怕连累朋友与看不出差异。雪地邮差增加两种输入各自回放，判定格按题面时序推算。

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>战斗设计手记 · 差一招，差一瞬</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e34;--muted:#536268;--teal:#07655f;--clay:#994123;--line:#d5d6c9;--paper:#fffdf6}
+body{margin:0;background:#f1eee4;color:var(--ink);font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main,header>div{max-width:1040px;margin:auto;padding:24px clamp(14px,4vw,44px)}
+header{background:#132f35;color:var(--paper);border-bottom:4px solid #b98749}
+header nav,.top,.range-label,.key{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+nav a{color:#f7d396;text-decoration:none;padding:4px 0}
+nav a:hover{text-decoration:underline}a{color:var(--teal)}
+h1,h2{font-family:Georgia,"Songti SC",SimSun,serif;line-height:1.3;margin:12px 0}
+h1{font-size:clamp(30px,4vw,46px);letter-spacing:.05em}h2{font-size:clamp(22px,3vw,29px)}p{margin:8px 0 14px}
+header p{color:#d8e5dc;margin-bottom:0}
+section{background:var(--paper);border:1px solid var(--line);padding:clamp(14px,3vw,30px);margin-bottom:24px;border-radius:12px;box-shadow:0 4px 12px #463f2810;scroll-margin:12px}
+em{font-style:normal;font-size:18px;color:var(--clay);margin-right:12px}
+button,select{border:1px solid #919d96;border-radius:6px;padding:6px 12px;background:#fffef8;color:var(--ink);font:inherit;cursor:pointer}
+button:hover{background:#f3ead8}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #be8742;outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,1.85fr);gap:clamp(18px,4vw,40px);margin-top:20px}
+.controls label{display:block;margin:0 0 13px}select{width:100%;margin-top:5px}
+input[type=range]{width:100%;margin:6px 0 0;accent-color:var(--teal);height:21px;cursor:pointer}
+output,.value{font-weight:700;font-variant-numeric:tabular-nums;color:var(--teal)}
+figure{background:#eeeede;border-radius:8px;margin:0;padding:18px}
+figcaption{font-size:15px;color:var(--muted)}
+small{font-size:14px;color:var(--muted)}
+#rounds{display:grid;grid-template-columns:repeat(auto-fit,minmax(66px,1fr));gap:6px;margin:14px 0}
+.round{text-align:center;font-size:14px}.round b{display:block;font-variant-numeric:tabular-nums;border-radius:4px;background:var(--teal);color:white;padding:3px;margin-top:4px}
+.round b:last-child{background:var(--clay)}.round b.out{background:transparent;color:var(--muted);border:1px dashed #a69d88;padding:2px}
+.result{font-size:20px;line-height:1.5;font-weight:700;margin:10px 0 6px}
+.key{justify-content:flex-start;font-size:14px;margin:4px 0}.key button{font-size:14px;padding:5px 9px}
+.axis{position:relative;border-top:1px solid #8c998e;margin-top:22px;display:flex;justify-content:space-between;line-height:1.5;font-size:13px}
+.axis:before{content:"";position:absolute;inset:-5px 0 auto;height:5px;background:repeating-linear-gradient(90deg,#8c998e 0 1px,transparent 1px 10%)}
+#bars{margin-top:6px;background:linear-gradient(90deg,#b9c6bb80 1px,transparent 1px) 0 0/10% 100%;padding-bottom:8px}
+.bar{height:13px;border-radius:2px;background:var(--teal)}
+#busy{background:#857049}#lift{background:#345675}#impact{border-right:3px solid var(--clay);background:repeating-linear-gradient(-45deg,#b6553526 0 5px,#b6553544 5px 8px)}
+#bars p{margin:10px 0 3px;font-size:14px}.question{border-left:3px solid #af8046;padding-left:12px;margin-top:18px}
+@media(max-width:750px){.grid{grid-template-columns:1fr;gap:10px}figure{padding:13px}.controls{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.controls label:last-child,.key{grid-column:1/-1}header nav{font-size:14px}}
+@media(max-width:420px){.controls{display:block}.top{gap:0}.key{gap:6px}.axis{font-size:12px}}
+</style>
+<header><div><nav><a href="README.md">← 战斗设计第一课</a><span><a href="#round">回合制</a>　<a href="#guard">即时制</a></span></nav>
+<h1>差一招，差一瞬</h1><p>先猜结果，再调一个数。看看谁失去了出手的机会，谁只是晚了一点。</p></div></header>
+<main>
+<section id="round">
+<div class="top"><h2><em>01</em>抢先一步，能赢吗？</h2><button id="resetD">恢复原题</button></div>
+<p>每轮双方各打一次，每次必定命中。默认倒下就失去本轮还没出的招。试试把甲的伤害从 4 调到 5，再改成乙先手。</p>
+<div class="grid"><div class="controls">
+<label><span class="range-label">甲的生命 <output for="ha" id="vha"></output></span><input id="ha" type="range" min="1" max="20" value="10"></label>
+<label><span class="range-label">甲的伤害 <output for="da" id="vda"></output></span><input id="da" type="range" min="1" max="10" value="4"></label>
+<label><span class="range-label">乙的生命 <output for="hb" id="vhb"></output></span><input id="hb" type="range" min="1" max="20" value="10"></label>
+<label><span class="range-label">乙的伤害 <output for="db" id="vdb"></output></span><input id="db" type="range" min="1" max="10" value="4"></label>
+<label>结算顺序<select id="order"><option value="a">甲先手</option><option value="b">乙先手</option><option value="both">同轮两招都算</option></select></label>
+</div>
+<div><figure><figcaption>每轮结束时的剩余生命 · 上排甲，下排乙</figcaption><div id="rounds"></div>
+<small>虚线表示这一轮还没出招就已倒下。数字为 0 且有底色，表示出过招也倒下了。</small>
+<div aria-live="polite"><p class="result" id="winner"></p><div id="totals"></div></div></figure>
+<p class="question" id="compare"></p>
+<small>这里只有攻击。<a href="case.md">救人的练习</a>还可以放弃一次攻击做别的事，两题分别推演。</small></div></div>
+</section>
+<section id="guard">
+<div class="top"><h2><em>02</em>早看见，为什么还会挨打？</h2><button id="resetG">恢复原题</button></div>
+<p>重锤在第 680 毫秒命中。认出招式到按键用 210 毫秒，抬盾用 140 毫秒。允许提前按住，上一动作一结束就开始抬盾，盾举起后持续有效。</p>
+<div class="grid"><div class="controls">
+<label><span class="range-label">认出招式 <output for="cue" id="vcue"></output></span><input id="cue" type="range" min="0" max="600" step="10" value="200"></label>
+<label><span class="range-label">动作解锁 <output for="free" id="vfree"></output></span><input id="free" type="range" min="0" max="720" step="10" value="560"></label>
+<label>盾和锤同时到<select id="tie"><option value="guard">先算格挡</option><option value="hit">先算命中</option></select></label>
+<div class="key"><button id="earlier">认招提早 100</button><button id="unlock">再提前解锁</button><button id="edge">同时到达</button></div>
+</div>
+<div><figure><figcaption>从敌人起手开始计时 · 毫秒</figcaption>
+<div class="axis"><span>0</span><span>500</span><span>1,000</span></div>
+<div id="bars"><p id="thinkText"></p><div class="bar" id="think"></div><p id="busyText"></p><div class="bar" id="busy"></div><p id="liftText"></p><div class="bar" id="lift"></div><p>重锤命中　680</p><div class="bar" id="impact" style="width:68%"></div></div>
+<div aria-live="polite"><p class="result" id="blocked"></p><div id="limit"></div></div></figure>
+<p class="question">先把认招时刻调到 100，再把动作解锁调到 500。哪一步让你挡住了？改成同时到达，试着只换结算顺序。</p></div></div>
+<small>所有时间都是教学假设。预先猜招、短暂无敌、丢输入或按帧取整需要另外计算。<a href="model.md">阅读条件和推导</a></small>
+</section>
+</main>
+<script id="math">
+function duel(ha,da,hb,db,order){
+ const rows=[];
+ while(ha>0&&hb>0){
+  const a=order!=='b'||ha>db, b=order!=='a'||hb>da;
+  ha=Math.max(0,ha-(b?db:0)); hb=Math.max(0,hb-(a?da:0));
+  rows.push({ha,hb,a,b});
+ }
+ return {rows,win:ha?'甲胜':hb?'乙胜':'双方倒下'};
+}
+function guard(cue,free,tie){
+ const press=cue+210,start=Math.max(press,free),end=start+140,margin=680-end;
+ return {press,start,end,margin,ok:margin>0||(margin===0&&tie==='guard')};
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+function number(id,unit=''){const n=Number($(id).value);$('v'+id).textContent=n+unit;return n}
+function drawD(){
+ const v=['ha','da','hb','db'].map(id=>number(id)),[ha,da,hb,db]=v;
+ const {rows,win}=duel(...v,$('order').value);
+ $('rounds').replaceChildren();
+ rows.forEach(({ha,hb,a,b},i)=>{
+  const r=document.createElement('div');r.className='round';r.textContent='第 '+(i+1)+' 轮';
+  for(const [name,h,hit] of [['甲',ha,a],['乙',hb,b]]){
+   const item=document.createElement('b');item.textContent=name+' '+h;
+   if(!hit)item.className='out';
+   item.setAttribute('aria-label',name+'剩'+h+'点生命，'+(hit?'已出手':'未出手'));r.append(item)
+  }
+  $('rounds').append(r)
+ });
+ $('winner').textContent=win+' · '+rows.length+' 轮';
+ $('totals').textContent='甲需要命中 '+Math.ceil(hb/da)+' 次，实际出手 '+rows.filter(x=>x.a).length+' 次。乙需要命中 '+Math.ceil(ha/db)+' 次，实际出手 '+rows.filter(x=>x.b).length+' 次。';
+ $('compare').textContent='同一组数字，甲先动时'+duel(...v,'a').win+'，乙先动时'+duel(...v,'b').win+'，同轮两招都算时'+duel(...v,'both').win+'。';
+}
+function drawG(){
+ const cue=number('cue',' 毫秒'),free=number('free',' 毫秒');
+ const {press,start,end,margin,ok}=guard(cue,free,$('tie').value);
+ for(const [id,l,r,title] of [['think',cue,press,'认招到按键'],['busy',0,free,'上个动作占用'],['lift',start,end,'抬盾到生效']]){
+  $(id+'Text').textContent=title+'　'+l+' → '+r;
+  $(id).style.marginLeft=l/10+'%';$(id).style.width=(r-l)/10+'%';
+ }
+ $('blocked').textContent=(ok?'挡住了':'没挡住')+' · '+(margin===0?'同一时刻':(margin>0?'早了 ':'晚了 ')+Math.abs(margin)+' 毫秒');
+ $('limit').textContent='第 '+press+' 毫秒按键，第 '+end+' 毫秒盾生效。'+(press<free?'按住后还得等动作结束。':press>free?'人能动了，指令还没到。':'按键和动作解锁同时发生。');
+}
+function setup(ids,select,reset,draw){
+ for(const id of [...ids,select])$(id).addEventListener('input',draw);
+ $(reset).onclick=()=>{for(const id of ids)$(id).value=$(id).defaultValue;$(select).selectedIndex=0;draw()};draw()
+}
+setup(['ha','da','hb','db'],'order','resetD',drawD);
+setup(['cue','free'],'tie','resetG',drawG);
+for(const [id,c,f] of [['earlier',100,560],['unlock',100,500],['edge',100,540]]){
+ $(id).onclick=()=>{$('cue').value=c;$('free').value=f;drawG()}
+}
+</script>
+</html>

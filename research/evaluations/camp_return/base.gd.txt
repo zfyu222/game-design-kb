@@ -1,0 +1,60 @@
+extends SceneTree
+const SCENE = preload("res://game/areas/camp/camp.tscn")
+var c
+
+func _initialize():
+	call_deferred("run")
+
+func press(key):
+	for down in [true,false]:
+		var e = InputEventKey.new()
+		e.keycode = key
+		e.pressed = down
+		root.push_input(e,true)
+
+func click(point):
+	for down in [true,false]:
+		var e = InputEventMouseButton.new()
+		e.button_index = MOUSE_BUTTON_LEFT
+		e.position = point
+		e.global_position = point
+		e.pressed = down
+		root.push_input(e,true)
+
+func visit(actor,mouse):
+	assert(actor.visible)
+	if mouse:
+		click(actor.position)
+		for step in range(480):
+			c._physics_process(1.0/60)
+			if c.dialogue.visible:
+				break
+	else:
+		c.player.position = actor.position
+		press(KEY_E)
+	assert(c.dialogue.visible and not c.walking)
+
+func run():
+	for mouse in [false,true]:
+		c=SCENE.instantiate()
+		root.add_child(c)
+		c.set_physics_process(false)
+		await process_frame
+		assert(c.quest==0 and not c.relic.visible)
+		visit(c.scout,mouse)
+		click(Vector2(240,288))
+		print("base: click in dialogue closed=",not c.dialogue.visible)
+		if c.dialogue.visible:
+			click(Vector2(340,120))
+		assert(not c.dialogue.visible and not c.walking)
+		visit(c.relic,mouse)
+		assert(c.quest==2 and c.scout.marker=="?")
+		press(KEY_ESCAPE)
+		visit(c.scout,mouse)
+		assert(c.quest==3 and c.scout.marker=="")
+		press(KEY_ESCAPE)
+		assert(c.quest==3)
+		print("base: ", "mouse" if mouse else "keyboard", " FOUND -> talk -> COMPLETE -> Esc -> COMPLETE")
+		c.free()
+	print("PASS base")
+	quit()

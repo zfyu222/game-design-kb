@@ -1,0 +1,17 @@
+编号	短词	口语问题	可用入口	含线索的问题	可用入口二	初查口语	初查短词	初查线索
+01	体验目标与取舍	两拨玩家想要的感觉刚好相反，先听谁的	experience_priorities audience_fit player_preferences player_experience design_tradeoffs	玩家想自己探索，自动指路会不会毁了乐趣	guidance_timing experience_priorities discovery_checks	-	-	discovery_checks guidance_timing
+02	回访动机	人倒是天天来，一拿完东西就下线，能说他们喜欢玩吗	return_reasons return_window rewards_alignment	第二天回来领奖，还算喜欢玩法吗	return_window return_reasons	-	return_reasons	return_window
+03	选项的价值	再塞三个按钮进去，玩家就能多做几件事吗	option_value elegance player_agency	给新手加更多技能，他就更自由了吗	option_value	-	option_value	option_value
+04	反馈回路	赚得多的人下轮买得起更好的船，差距会一直拉大吗	feedback_loop positive_feedback_loop currency_flow	正反馈循环怎么让人越赢越容易赢	feedback_loop positive_feedback_loop	-	feedback_loop	feedback_loop
+05	最佳回应	他老爱走左边，我还需要两边都派人吗	best_response strategic_interaction mixed_strategy	双方胜率都一样，说明没有必胜打法吗	balance_target dominance strategic_interaction	-	best_response	-
+06	伤害分布	两把刀平均都砍十点，哪把更有把握两刀砍掉二十血	damage_distribution expected_damage number_of_hits	平均伤害一样，为什么这把剑总要多打一下	damage_distribution number_of_hits	-	damage_distribution	damage_distribution
+07	成本曲线	车上再多放一个箱子，该收玩家多少钱	cost_curve cart_upgrade trade_routes	玩家之间互相买卖能把多余的金币收走吗	currency_flow	-	cost_curve	resource_checks
+08	表现变化	换了好装备就能过，怎么知道玩家自己有没有长进	performance_change player_skill learning_transfer	越来越容易过关就是玩家变厉害了吗	performance_change player_skill	-	performance_change	-
+09	格挡时机	我一看他抡锤就按了，怎么还是没防住	guard_timing action_review counterplay	按了格挡还是挡不住，应该延长预警吗	guard_timing counterplay	-	guard_timing	guard_timing
+10	关卡路线	进来时跳下去很方便，拿完宝箱怎么让人走回去	level_routes route_design valve battery_route	抱起东西后原路回不去，要加一扇单向门吗	level_routes route_design	-	level_routes	level_routes
+11	角色消息来源	报信的人半路被拦，城里守门的凭什么认得我	character_info knowledge_interval character_memory	同伴不在场，他能知道刚才的秘密吗	character_info	-	character_info	character_info
+12	选择保留	列表一排序，刚才挑的东西变成另一个了	selection_persistence keyboard_focus usability	刷新列表后选错人了怎么办	selection_persistence	-	-	selection_persistence
+13	水平差异	老玩家把活儿全干了，刚来的只能站旁边看	skill_differentials cooperative_play independent_coop	高手带新手，新人插不上手怎么办	skill_differentials	-	-	skill_differentials
+14	原型取舍	只有半天工夫，先做哪一点能试出这玩法值不值得做	prototype_priority prototype_fidelity game_prototype prototype_sequence	先做哪个原型能尽早发现风险	prototype_priority	-	-	prototype_priority
+15	试玩证据	两批人玩的时间不一样，能直接比过关的人数吗	playtest_evidence benefit_counts playtest_counts	试玩时提示给早了，过关的更多了算改好吗	playtest_evidence	-	playtest_evidence	playtest_evidence
+16	项目范围	交付提前一周，砍掉哪块还能保住最好玩的地方	project_scope design_tradeoffs iteration_plan production_schedule production_dependencies	只剩两天工期，删什么能赶上交付	project_scope production_dependencies iteration_plan production_schedule	-	project_scope	last_chance

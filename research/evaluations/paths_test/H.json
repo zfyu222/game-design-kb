@@ -1,0 +1,104 @@
+{
+  "code": 0,
+  "seconds": 254.0,
+  "model": "deepseek-v4.1-flash",
+  "effort": "max",
+  "reverse": true,
+  "condition": "p",
+  "tools": [
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/core.md",
+      "sha256": "8b79bfbb5f1e342025db1b55f3452b54bb15a62a9f5f0ab27d78c132e2b5267d",
+      "example": false
+    },
+    {
+      "tool": "Glob",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/agency/patterns.md",
+      "sha256": "d4bc4b41527d887f9b0c8a710ecf0906591ea3be6fc1257ab3fc283f61985ead",
+      "example": true
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/consequences.md",
+      "sha256": "b1e82bcc996db7d88e4a1b4c0d650633816f4d37fbea5e8c7764c2d22c0cbfb9",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/order/patterns.md",
+      "sha256": "7ff3b6d27ced5ba7cf930ecd52e73452356661894989c7ff194c7d2eecd04ee8",
+      "example": false
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/principles/agency.md",
+      "sha256": "e9af2789bd34088773a3371dc192b5583b25ec7bacdcb10c07ac106e04df9703",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/order/model.md",
+      "sha256": "14ee01ae037cbe72328f14a616a7801157108e6115204882783344b6b238ef19",
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/topics/agency/radio.md",
+      "sha256": "724f309aa0c26f213933d2046d41dc78f964afa6401c90db5e8ec3a7878598ed",
+      "example": false
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Grep",
+      "ok": true,
+      "example": false
+    },
+    {
+      "tool": "Read",
+      "ok": true,
+      "path": "knowledge_base/design/common/quick.md",
+      "sha256": "ed9e6084d1ba4e3dae6f26349de8ef17e021b372a695dd631fa7bcd474ec0571",
+      "limit": 80,
+      "example": false
+    }
+  ],
+  "prompt": "d3775c53ea5a50bd51c87871cdba76992225f55ab73621ced8c0ab090698002f",
+  "lengths": {
+    "渡船": 343,
+    "修琴": 353,
+    "镖局": 356
+  },
+  "response": "da39ed9dfc5aca236487a59edf8e3a7c119620af7c6e6d29cff4b1c4695193d0"
+}

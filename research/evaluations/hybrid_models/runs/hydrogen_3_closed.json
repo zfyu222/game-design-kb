@@ -1,0 +1,26 @@
+{
+  "model_key": "hydrogen",
+  "model": "gemini-4-hydrogen",
+  "effort": "medium",
+  "task_index": 3,
+  "task_name": "夜袭",
+  "task_type": "设计",
+  "method": "closed",
+  "steps": [
+    {
+      "step": "draft",
+      "seconds": 16.29,
+      "usage": {
+        "input_tokens": 11868,
+        "output_tokens": 1538,
+        "cache_read_tokens": 0,
+        "total_tokens": 13406
+      },
+      "errors": []
+    }
+  ],
+  "draft": "**改动方案**\n保持预警开始帧不变（维持第6帧），仅将飞刀命中帧从第9帧延后2帧至第11帧。\n\n**调整依据**\n翻滚到第8帧才结束，此前按键作废且无缓存，玩家最早在第9帧才能按出举盾；盾在按键帧+2才生效，即最快第11帧起效。改早预警无法跳过翻滚硬直，因此只延后命中帧2帧是改动最小的可挡方案。\n\n**验收标准**\n1. 翻滚第1至8帧内按举盾，确认无响应且松手后不触发缓存。\n2. 翻滚结束后首帧（第9帧）按举盾，确认第11帧盾牌生效。\n3. 敌人第6帧正常出预警，飞刀实际命中判定严格落在第11帧。\n4. 实测“翻滚后首帧按盾”，角色在第11帧同帧格挡成功、不受伤；若延至第10帧按盾，则第11帧格挡失败正常受击。",
+  "draft_chars": 297,
+  "draft_sha256": "f2fd83e80d6493fc0ed4397ea8aa54ece12af101622784b5611723e8bd25bc1a",
+  "total_seconds": 16.29
+}
