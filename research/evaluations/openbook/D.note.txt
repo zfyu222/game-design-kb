@@ -1,1 +1,0 @@
-common/invention.md 让阿芸自己定下次去不去、怎样提醒她。common/topics/agency/patterns.md 老主顾没看排练，进店先问同一句，听见抢答才转向玩家。

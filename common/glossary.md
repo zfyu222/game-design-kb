@@ -46,8 +46,10 @@
 | 机会成本 · Opportunity Cost | [`opportunity_cost`](principles/balance.md) | **选了这一步，就做不成的最佳替代方案值多少？只算原本办得到的。** 现在拿到这项好处，要放弃哪种将来的机会？ | Game Balance 第 23 章 |
 | 构筑可行性 · Levels of Viability | [`build_viability`](principles/balance.md) | **看目标玩家用这套搭配能否通过必经难关，即使另有更强的搭配。** 一般玩家能否用这套搭配走完全程？另查职业、属性与整段历程。局部差异见[角色构筑](topics/expertise/model.md)。 | Game Balance 第 9 章 |
 | 支配关系 · Dominance | [`dominance`](principles/balance.md) | **逐种对手行动比较。甲有一格更差，就不能说甲处处不差。** 在给定目标下处处不差和平均更优有何不同？检索占优、弱支配。 | Game Balance 第 25 章、The Art of Game Design 第 13 章 |
+| 选用率与胜率 · Pick Rate and Win Rate | [`pick_and_win_rate`](principles/balance.md#选的人多，和选了会赢，要一起看) | **选用率和胜率要一起看。选的人多、胜率却一般，也可能是全场都在针对它，先查它挤掉了谁。** 人人都选、人人都用、胜率不高却很热门、该不该削弱。团队检索词 | [换过招仍占优的案例](../research/strategy/README.md#换过招仍占优的案例) |
 | 程序化生成 · Procedural Generation | [`procedural_generation`](principles/variation.md) | 生成结果在哪些方面有变化，又须保证什么？ | Procedural Generation in Game Design 第 1、2 章 |
 | 分支汇合 · Branch Convergence | [`branch_convergence`](principles/consequences.md) | 不同历史共用场景时还要保留哪些差异？英文为团队检索词，原书也使用 parallel paths。 | Game Writing 第 4 章与[第 14 章复算](../research/round3/dialogue.md#同到终点能共用哪一句)、Interactive Storytelling 第 9 章 |
+| 假分支与回应 · Acknowledged Choice | [`acknowledged_choice`](principles/consequences.md#当场回一句，能代替真分支吗) | **每个选择都值得给一句专属回应，但别指望它单独撑起“选择算数”。真分支留给玩家最在意的一两处。** 加一句回应够不够、选了没区别、多一句台词、假选项。团队检索词 | [三版文字冒险的对照](../research/round3/choices.md#三版文字冒险的对照) |
 
 ## 设计与验证
 
@@ -65,6 +67,7 @@
 | 中文检索词 | 概念 ID | 何时查 |
 | --- | --- | --- |
 | 选项的价值 · Value of an Option | [`option_value`](topics/agency/options.md) | 选项数量、自由度与招式、技能取舍、加技能、增加选项。团队检索词 |
+| 选项过多 · Choice Overload | [`choice_overload`](topics/agency/options.md#选项多到挑不动吗) | 选项太多、挑花眼、看花眼、挑不动、选择困难、一次给几个选项合适。团队检索词 |
 | 招式使用机会 · Opportunities to Use an Ability | [`ability_use`](topics/agency/options.md#为什么大家都只按一个键) | 只按一个键、只用普攻、实战用不上、新手记不住、分开教、没体力。团队检索词 |
 | 删减技能 · Removing an Ability | [`remove_ability`](topics/agency/options.md#没人用的技能能删吗) | 冷门技能、没人用的招、删除技能、保留退路。团队检索词 |
 | 选择的时间线 · Choice Timeline | [`choice_timeline`](topics/agency/model.md) | 把实际规则与玩家理解分别放回当时 |
@@ -96,6 +99,8 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | 发现备选办法 · Option Discovery | [`option_discovery`](topics/discovery/model.md) | 没看见、没看懂、误解前提、以为必须、知道太迟、知情放弃 |
 | 玩家推理 · Player Deduction | [`player_deduction`](topics/discovery/patterns.md#让玩家自己想出办法) | 自己想出办法、推断、辨认、线索时机、选项剧透、验证猜想 | [依据](../research/discovery/deduction.md) |
 | 线索与试玩 · Discovery Checks | [`discovery_checks`](topics/discovery/patterns.md) | 初见、引导、大箭头、自发提及和追问 |
+| 催促与岔路 · Urgency and Detours | [`urgency_detours`](topics/discovery/patterns.md#催着赶路时，岔路还灵吗) | 倒计时、赶时间、玩家不去岔路、支线没人走。团队检索词 |
+| 自动提示的时机 · Automatic Hint Timing | [`automatic_hints`](topics/discovery/patterns.md#系统自动开口，什么时候响) | 提示弹得太早、同伴抢先说出答案、多久后提示、提示太啰嗦。团队检索词 |
 | 受益人数 · Beneficiaries | [`benefit_counts`](topics/discovery/patterns.md#哪些人真的受益) | 交集、重叠人数、成功率变化、保住订单、归因、同时改动 |
 | 试玩人数与次数 · Playtest Counts | [`playtest_counts`](topics/discovery/patterns.md#先数一次真实的机会) | 使用率、机会、分母、重复点击、退出、上榜、撤回次数 |
 | 帷幕后的一张相片 · Curtain Photo | [`curtain_photo`](topics/discovery/case.md) | 同样的动作有不同意图，误选也能成功 |
@@ -157,6 +162,7 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | 月亮底下有条鲸 · Moon Whale | [`moon_whale`](topics/expertise/case.md) | 一拍还是两拍，双鲸、长线和回身。团队检索词 |
 | 表现变化 · Performance Change | [`performance_change`](topics/expertise/improvement.md) | 学会了还是升级了、进步原因、过关率提高、能否撤掉辅助。团队检索词 |
 | 失利补偿 · Failure Assistance | [`failure_assist`](topics/expertise/improvement.md#连输之后，下一关能撤掉辅助吗) | 系统补偿、失手后放宽判定、动态难度、自动瞄准。团队检索词 |
+| 降难度留人 · Easing Difficulty for Retention | [`difficulty_retention`](topics/expertise/improvement.md#连输之后，下一关能撤掉辅助吗) | **有随机实验支持，但对象是最近玩得少的人，不是连输的人，不能拿来证明连败保底有用。** 降低难度能不能留住玩家、快要流失的玩家。团队检索词 |
 | 合作中的独立判断 · Independent Decision Making in Co-op | [`independent_coop`](topics/expertise/improvement.md#跟朋友过了，自己也会了吗) | 朋友报答案、跟着过关、自己能不能做。团队检索词 |
 | 玩家技巧 · Player Skill | [`player_skill`](topics/expertise/model.md#是玩家会了还是角色会了) | 真实技巧、实际技能、Real Skill、辨认和执行。过关能否证明学会 |
 | 角色技能 · Virtual Skill | [`virtual_skill`](../research/expertise/growth.md#过了这一关能推断什么) | **保持玩家操作相同，换掉角色能力，看游戏替他补了多少。** 虚拟技能、游戏内实力、自动修正与失误保护。能做对哪一步 |
@@ -178,6 +184,7 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | --- | --- | --- |
 | 关卡路线 · Level Routes | [`level_routes`](topics/space/model.md) | 关卡空间、岔路、捷径、折返、回头路、回程。团队检索词 |
 | 路线设计 · Route Design | [`route_design`](topics/space/patterns.md) | 地标、绕路、迷路时，移提示还是开门。团队检索词 |
+| 吸引玩家走过去 · Drawing Players In | [`drawing_players`](topics/space/patterns.md#怎样让人自己想走过去) | **先露一点、挡一点，挡住的地方要看着过得去，走到了要有回应。** 玩家自己想去探索、远处的塔、想去看看、好奇心。团队检索词 |
 | 环路生成 · Cyclic Generation | [`cyclic_generation`](../research/space/README.md#先做房间还是先做路线) | **先定分路和重逢的位置，再把房间填进去，走一遍确认两路都能用。** 循环生成、嵌套环路、先定结构与房间拼接 |
 | 单向通行 · Valve | [`valve`](topics/space/model.md#环路怎样改变体验) | 单向阀、高台和单向门，通行方向与开门方向。另查非对称锁、Asymmetrical Lock |
 | 带着电池回来 · Battery Route | [`battery_route`](topics/space/case.md) | 抱着东西回不去、断桥和一次性工具。团队检索词 |
@@ -227,6 +234,7 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | 心流 · Flow | [`flow`](topics/revisit/flow.md) | 持续专注、沉浸感、挑战与能力、时间过得快 |
 | 顿悟 · Insight | [`insight`](topics/revisit/insight.md) | 突然想通、学会、验证猜想、惊喜和顿悟 |
 | 回访动机 · Reasons to Return | [`return_reasons`](topics/revisit/return_reasons.md) | 断签清零、签到压力、约练、怕朋友白等、定时收菜、回来试新招、留存上涨。团队检索词 |
+| 断签之后 · Broken Streak | [`broken_streak`](topics/revisit/return_reasons.md#断签之后，他还回来吗) | 连续签到断了、断签的人会不会流失、补签、还回来吗。团队检索词 |
 | 停手时机 · Stopping Point | [`stopping_point`](topics/revisit/return_reasons.md#奖励让人想再玩，还是舍不得停) | 舍不得停、玩完后悔、再打一把、玩家懊悔、Player’s Remorse、奖励到期。团队检索词 |
 | 回访窗口 · Return Window | [`return_window`](topics/revisit/return_window.md) | 次日留存、跨日、回流、领奖就走、跨午夜。团队检索词 |
 | 洗牌 · Deck Shuffling | [`deck_shuffle`](topics/revisit/deck_shuffle.md) | 牌堆、抽牌重复、抽签、随机排序、掉落表 |
@@ -235,6 +243,7 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | 数值图表 · Balance Chart | [`balance_chart`](topics/revisit/balance_chart.md) | 画图、趋势线、折线图、样本快照。团队检索词 |
 | 回合推演 · Turn Simulation | [`turn_simulation`](topics/revisit/turn_simulation.md) | 逐行推演、迭代计算、出招顺序和冷却。团队检索词 |
 | 首次到达 · First Passage | [`first_passage`](topics/revisit/first_passage.md) | 马尔可夫链、转移矩阵、首次达成、中位数、截止概率 |
+| 掉率与保底 · Drop Rate and Pity | [`drop_rate_pity`](topics/revisit/first_passage.md#掉率很低时，倒霉的人有多少) | **1% 的掉率抽满 100 次，仍有 36.6% 的人没拿到。加第 100 次必出的保底，实际产出率从 1% 升到约 1.58%。** 抽一百次还没有、一直不出货、抽卡、保底设在第几抽、加保底产出变多、非酋。团队检索词 |
 | 区域变化 · Regional Variation | [`region_variation`](topics/revisit/region_variation.md) | 随机地图、程序生成、区域拼接、固定地标。团队检索词 |
 | 谜题可解性 · Puzzle Solvability | [`puzzle_solvability`](topics/revisit/puzzle_solvability.md) | 无解、倒推谜题、多解、强制猜测、解法连续性 |
 | 角色通行条件 · Actor Traversal | [`actor_affordance`](topics/revisit/actor_affordance.md) | 随机地形、同伴卡住、敌人寻路、环境行为。团队检索词 |
@@ -300,6 +309,7 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | --- | --- | --- |
 | 试玩证据 · Playtest Evidence | [`playtest_evidence`](topics/playtest/model.md) | 提示提前、主动尝试和过关人数，观察时间不同怎么比。团队检索词 |
 | 试玩主持稿 · Playtest Script | [`playtest_script`](topics/playtest/patterns.md) | 试玩脚本、主持人何时开口，谁先问、谁先给提示 |
+| 试玩人数 · Playtest Sample Size | [`playtest_sample`](topics/playtest/patterns.md#找几个人，看到什么就改) | 找几个人试玩、几个人够不够、五个人够吗、改完再测。团队检索词 |
 | 边玩边说 · Thinking Aloud | [`thinking_aloud`](topics/playtest/patterns.md#边玩边说适合查什么) | 出声思考、口述想法会影响操作吗 |
 | 离群值 · Outliers | [`outliers`](topics/playtest/patterns.md#一条反常记录值不值得改) | 异常值、极端记录、反常用时，一人卡住要不要改 |
 | 小鸭过河 · Playtest Example | [`plank_playtest`](topics/playtest/case.md) | 首次转动、丢失记录、亮灯前过关。自拟练习 |
@@ -343,6 +353,8 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | 内外循环 · Inner and Outer Loops | [`nested_loops`](topics/loops/model.md#一次操作和长期目标怎么接上) | 内循环、外循环、局内局外、即时动作与长期目标。快慢和核心程度分开看 |
 | 重复游玩 · Repetitive Play | [`repetitive_play`](topics/loops/patterns.md) | 反复刷、重复劳动、太肝、像上班、Grind。团队检索词 |
 | 失败反馈 · Failure Feedback | [`failure_feedback`](topics/loops/failure.md) | 失败提示、战败复盘、死因不明、重来不知道怎么改、下一把改哪里。团队检索词 |
+| 输了怪谁 · Failure Attribution | [`failure_attribution`](topics/loops/failure.md#输了以后，他在怪谁) | 玩家觉得游戏不讲理、不公平、骂游戏、怪自己、不服气。团队检索词 |
+| 失败惩罚 · Failure Penalty | [`failure_penalty`](topics/loops/failure.md#输一次，同时扣了几样) | **把输一次扣掉的时间、物品、成长和机会逐项列出来，看叠起来重不重。要改就每次只减一项。** 死亡惩罚、死一次、惩罚太重、掉经验、掉装备、跑回来。团队检索词 |
 | 出手复盘 · Action Timing Review | [`action_review`](topics/loops/failure.md#按键亮了，怎么还挨打) | 按早了、按晚了、按键亮了、收招、动作没出来、手慢。团队检索词 |
 | 解谜提示 · Puzzle Hints | [`puzzle_hints`](topics/loops/failure.md#解谜失败只说“错了”够吗) | 验牌记录、解谜失败、谜题提示、提示泄题、提示剧透、提示直接给答案。团队检索词 |
 | 学习迁移 · Transfer of Learning | [`learning_transfer`](topics/loops/patterns.md#怎么判断玩家真的学会了) | 会背、真学会、换个场景还能用吗。团队检索词 |
@@ -354,6 +366,8 @@ Task Order、Order Checks、Paper Bird 是团队检索词。任务结构的用�
 | 中文首选词与英文原词 | 概念 ID | 需要分辨的问题 |
 | --- | --- | --- |
 | 交易路线 · Trade Routes | [`trade_routes`](topics/trade/model.md) | 跑商、倒卖、套利、买卖差价、循环获利。单趟赚钱后还能照样跑吗？团队检索词 |
+| 经济监控 · Economy Monitoring | [`economy_monitoring`](topics/trade/patterns.md#上线以后，每天看哪几个数) | **每天看四个数：新发多少、收走多少、各人群手里有多少、同一篮东西卖多少钱。** 上线后看哪些经济数据、通货膨胀怎么发现、金币太多、刷钱脚本、物价上涨。团队检索词 |
+| 贫富差距 · Wealth Gap | [`wealth_gap`](topics/trade/model.md#多出来的钱落在谁手里) | **先按人群算每天的净增，看多出来的钱在谁手里，再给那群人准备消耗。别照人均收。** 老手钱太多、新手没钱、钱集中在少数人手上、通货膨胀落在谁身上。团队检索词 |
 | 货币流向 · Currency Flow | [`currency_flow`](topics/trade/model.md#谁的钱变多了) | 货币回收、全服金币、手续费去向、新增与换手。团队检索词 |
 | 交易系统 · Trading Systems | [`trade_rules`](topics/trade/patterns.md) | 玩家交易、运费、收购价、交易费、拍卖、挂单与赠礼 |
 | 成本曲线 · Cost Curve | [`cost_curve`](topics/trade/patterns.md#多一个货位值多少钱) | Cost/Power Curve、传递性、升级定价、组合效果、装备标价、付完钱还用得上吗 |

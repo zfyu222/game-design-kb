@@ -1,1 +1,0 @@
-参考 .agents/skills/cgame-design/SKILL.md「按项目支持的输入方式各自走到底」：成稿让鼠标/键盘都能选并能带哨离开，列为验收；knowledge_base/design/common/core.md「给重要的差别留成本」：两路完成台词与再谈小事按way区分。其余无。

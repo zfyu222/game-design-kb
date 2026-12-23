@@ -1,1 +1,0 @@
-据 camp.gd 的 FOUND 即完成与对话点击不移动，改为持哨选项并保留点击规则；据 camp_hud.tscn 的 Continue 标签改为选项/离开提示；据 camp_test.gd 的点击/E 验法写验收①—③；据 forest_whistle.md 沿用四阶段与目标文案。

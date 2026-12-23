@@ -29,7 +29,7 @@ Schell 强调互相需要能给帮助创造机会，Sylvester 提醒一人犯错
 
 ## 怎样复算
 
-[三个码头](../../common/topics/coop/case.md)和[交互页](../../common/topics/coop/lab.html)为本库自拟。仓库根目录运行 `node knowledge_base/design/research/coop/check.cjs`。脚本逐格核对页面的两人去向，再算上限。
+[三个码头](../../common/topics/coop/case.md)和[交互页](../../common/topics/coop/lab.html)为本库自拟。仓库根目录运行 `node research/coop/check.cjs`。脚本逐格核对页面的两人去向，再算上限。
 
 - 每人三种本地消息，各有两种合法回应。固定约定共 8 种，双方独立约定有 64 对。无联络最高 5 格，岸上先定且船能跟就跟为 6 格。不能跟时船改去哪个合法地点都不影响得失。
 - 互报时，按两个方向分别验证，从西优先或从东优先都可以达到 9 格。另查完全共享消息时，双方按同一个优先顺序也能达到 9 格，无须临场喊话。6 格只剩一处可去，另外 3 格有两处。

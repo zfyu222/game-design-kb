@@ -1,9 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 2762, "sha": "1ff2b10c3c636d2adff10ffb1172bbf3a6b7d45b0a58752f3f642a7fbb221e17"}
-{"args": ["route", "设计", "山坡三只风筝单击翻跟头，改造成路过自愿停下来、再来还想试不一样的东西，只有单击无文字"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
-{"args": ["route", "设计", "队友桃子明早搬去外地，今晚陪她收店明早车站送行，初稿帮她收好东西明天道谢上车，想让人明早还在掂量昨晚那件小事，她准时走不改结局"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
-{"args": ["read", "knowledge_base/design/common/principles/variation.md", "knowledge_base/design/common/principles/agency.md", "knowledge_base/design/common/principles/feedback.md", "knowledge_base/design/common/principles/attention.md"], "length": 6310, "sha": "a650a12035bfa7cfcab6bbeec0d32d127b1898aa98bec97ebf245a9be56b6ea8"}
-{"args": ["read", "knowledge_base/design/common/topics/relationships/patterns.md#一个相处的小动作", "knowledge_base/design/common/principles/consequences.md", "knowledge_base/design/common/principles/expectation.md"], "length": 4610, "sha": "0f523c1332364a124d59e9a553343ac6c0b3513502fd6969ba50ba0b674674a4"}
-{"args": ["find", "玩具"], "length": 587, "sha": "2fc921a28ce1850ebb40a420046d107f1a35730bb8796f405792904cd6ebcb2c"}
-{"args": ["find", "小动作"], "length": 1320, "sha": "a6b207816a0adb670b4ff0b7019778e62b157442a95c47e398047fb8ae321c29"}
-{"args": ["read", "knowledge_base/design/common/topics/agency/patterns.md", "knowledge_base/design/research/relationships/gesture.md"], "length": 4103, "sha": "bfc2a0e39b6a7802b7e3e4cea0881b2bdcc0d338851f835a75fb4671e8767fa8"}

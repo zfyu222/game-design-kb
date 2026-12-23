@@ -11,18 +11,13 @@ if __name__ == "__main__":
     sys.dont_write_bytecode = True
 
 if __package__:
-    from . import lookup, wiki, desk
+    from . import lookup, desk
 else:
     import lookup
-    import wiki
     import desk
 
 HERE = Path(__file__).resolve().parent
 DESIGN = HERE.parent
-ROOT = DESIGN.parents[1]
-ENTRY = ROOT / "AGENTS.md"
-HOSTED = ENTRY.is_file()
-BASE = ROOT if HOSTED else DESIGN
 
 
 def read(path):
@@ -47,13 +42,8 @@ class PageFiles(HTMLParser):
 
 
 def check():
-    sources = (
-        [ENTRY, *DESIGN.rglob("*.md"), *(ROOT / ".agents/skills").glob("cgame-design*/SKILL.md")]
-        if HOSTED
-        else sorted(DESIGN.rglob("*.md"))
-    )
-    documents = {p: read(p) for p in sources}
-    issues = wiki.check(DESIGN)
+    documents = {p: read(p) for p in sorted(DESIGN.rglob("*.md"))}
+    issues = []
     if not desk.verify():
         issues.append("阅览室数据过期。请运行 python -B research/desk.py build")
     links = 0
@@ -61,16 +51,7 @@ def check():
 
     def verify(passed, page, note):
         if not passed:
-            issues.append(f"{page.relative_to(BASE)}　{note}")
-
-    if HOSTED:
-        for suffix, task in (("", "设计"), ("-review", "评审"), ("-research", "研究")):
-            skill = ROOT / ".agents/skills" / ("cgame-design" + suffix) / "SKILL.md"
-            body = documents.get(skill, "")
-            commands = re.findall(r"`[^`\n]*?research/((?:desk|route)\.py [^`\n]*)`", body)
-            verify(len(commands) == 1 and commands[0].startswith("desk.py ask ") and
-                   f"--task {task}" in commands[0] and "--cases" in body,
-                   skill, f"请检查统一的 desk.py ask 入口与任务类型 {task}")
+            issues.append(f"{page.relative_to(DESIGN)}　{note}")
 
     # Markdown 片段对应中文标题，HTML 片段对应元素 ID。
     pages = {}
@@ -89,7 +70,8 @@ def check():
             links += 1
             name, _, anchor = unquote(link).partition("#")
             target = (page.parent / name).resolve() if name else page
-            if not HOSTED and not target.is_relative_to(DESIGN):
+            if not target.is_relative_to(DESIGN):
+                verify(False, page, f"链接指向仓库外 {link}")
                 continue
             edges[page].add(target)
             if not target.is_file():
@@ -100,7 +82,7 @@ def check():
                 text = documents[target] if target in documents else read(target)
                 match = re.search(r"^#{1,6} +" + re.escape(anchor) + r" *$", text, re.M)
                 verify(match, page, f"找不到标题 {link}")
-    reached, todo = set(), ([ENTRY] if HOSTED else [DESIGN / "README.md", DESIGN / "charter.md"])
+    reached, todo = set(), [DESIGN / "README.md", DESIGN / "charter.md"]
     while todo:
         current = todo.pop()
         if current not in reached:

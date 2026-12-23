@@ -35,4 +35,4 @@
 
 别忘了短线现金流问题：就算长期扩产提升了每轮收益率，眼前仍可能因为垫资太狠而来不及交第一单，先查[升级赚了钱为什么还是会输](../topics/resources/model.md#升级赚了还会输在哪里)；如果允许下一轮再补救，去查[空仓破产后靠什么再次启动](../topics/resources/model.md#能再赚一份需要什么)。如果想把每条反馈画回玩家下一次做决定的界面上，见[核心循环设计](../topics/loops/model.md)，或去[面包店交互练习](../topics/loops/lab.html)对比同一条反馈早到和晚到的天壤之别。
 
-[差距如何回到下一轮](../../research/deep/systems.md#差距怎样回到下一轮) · [初次数值复算](../../research/evaluations/m1_review.md) · [信息、预期与学习](expectation.md) · [变化与约束](variation.md)
+[差距如何回到下一轮](../../research/deep/systems.md#差距怎样回到下一轮) · [信息、预期与学习](expectation.md) · [变化与约束](variation.md)

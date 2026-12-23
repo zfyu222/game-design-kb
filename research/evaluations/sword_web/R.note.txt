@@ -1,1 +1,0 @@
-common/topics/order/patterns.md：泄密后若选②，阿石仍不知道；必须亲口转告才改变他对玩家的态度。common/topics/agency/patterns.md：聊掉剑只进下页，点明阿石才泄密，离开可再选。

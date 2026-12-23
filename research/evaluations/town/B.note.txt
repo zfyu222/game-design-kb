@@ -1,1 +1,0 @@
-common/threads.md 影响了醒木的两种用途。E2 借出时就提到堵漏，B4 和 F4 各用一次便封住另一条路。common/topics/order/patterns.md 影响了药单的去向，E4 贴出后不能再拿去问沈师傅，B3 烧掉后也不能上墙。

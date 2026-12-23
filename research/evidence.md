@@ -91,7 +91,7 @@
 | 核对位置 | 作者在这段讨论了什么 |
 | --- | --- |
 | [Interactive Storytelling](chapters/interactive_storytelling.md) 第 9 章，198／185、204–205／191–192 | 区分影响范围不同的分支。中等长度的路径可以汇合，作者同时要求替代路径提供值得经历的差别。 |
-| [Interactive Storytelling](chapters/interactive_storytelling.md) 第 13 章，271–272／258–259 | 作者以假想项目说明多条主线怎样挤占单次游玩可以看到的内容。这个例子不能用来估算本项目重玩率。 |
+| [Interactive Storytelling](chapters/interactive_storytelling.md) 第 13 章，271–272／258–259 | 作者以假想项目说明多条主线怎样挤占单次游玩可以看到的内容。这个例子不能用来估算具体项目的重玩率。 |
 | [游戏编剧](chapters/game_writing.md) 第 4 章图 4.3、4.4 | DeMarle 对比持续分叉和在关键点重新汇合的结构。后者控制资源增长，同时限定了必经事件的次序。 |
 | [程序化叙事](chapters/procedural_storytelling.md) 第 4 章，58／41、62／45，Papering Over the Seams | Horneman 讨论通用内容与具体情境间的取舍。承接前一事件、解释前因后果的短句可能承担很复杂的依赖。中文对照见 `index_split_038.html`。 |
 

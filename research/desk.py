@@ -10,9 +10,9 @@ from pathlib import Path
 import re
 import sys
 if __package__:
-    from . import search_text, wiki, route
+    from . import search_text, route
 else:
-    import search_text, wiki, route
+    import search_text, route
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -120,7 +120,7 @@ def locate(query,limit=2,task=None):
         if not remaining:return
 
 def local_results(query,task):
-    root=Path(os.environ['LOCALAPPDATA'])/'CGame/design-research'
+    root=Path(os.environ['LOCALAPPDATA'])/'game-design-kb/design-research'
     python=root/'bge-zh-small/venv/Scripts/python.exe'
     if not python.is_file() or not (root/'qwen-local/rerank.gguf').is_file():
         raise FileNotFoundError('本地检索环境未安装')
@@ -153,35 +153,28 @@ def ask(query,limit,task):
             selected[-1]=base[0]
         return selected[:limit]
     except (OSError,KeyError,TypeError,ValueError,IndexError,subprocess.SubprocessError) as exc:
-        print(f'本地重排不可用（{type(exc).__name__}），已退回术语和课程查找。',file=sys.stderr)
+        # 本地语义重排是**可选加装**（需要 %LOCALAPPDATA% 下的 bge-zh-small 与
+        # qwen-local/rerank.gguf）。没装是常态，不是故障——关键词那一路照常给出结果。
+        # 原先不分情况一律打印「本地重排不可用（FileNotFoundError）」，
+        # 结果第 2 轮 32 个作答者全都以为这个工具坏了。
+        # 所以：没装就安静（只在 --verbose 时说一句），装了却出错才告警。
+        missing=isinstance(exc,FileNotFoundError)
+        if not missing:
+            print(f'本地重排出错（{type(exc).__name__}: {exc}），已退回术语和课程查找。',
+                  file=sys.stderr)
+        elif os.environ.get('DESK_VERBOSE'):
+            print('未安装本地语义重排（可选），正在用术语和课程查找。',file=sys.stderr)
         return list(locate(query,limit,task))
 
 
-def summary(query,limit=2,experience=False,task=None,classic=False):
+def summary(query,limit=2,task=None,classic=False):
     lines=[]
-    wanted=set()
     results=ask(query,limit,task) if task and not classic else locate(query,limit,task)
     for label,name,s,r in results:
         lines.append(f"{label}　common/{name}")
         lines.append(s[:128]+('…' if len(s)>128 else ''))
         if r:
             lines.append('课程依据 '+r['sources'][0][0])
-            wanted.update('common/'+n for n in r['pages'])
-        else:
-            wanted.add('common/'+name.partition('#')[0])
-    if experience:
-        notes,history=wiki.load(ROOT)
-        direct=[]
-        for key,entry in notes.items():
-            state,_=wiki.status(key,entry,history)
-            if state not in ('已核对','有争议','候选'):continue
-            tags=entry['keywords'].split()
-            row=f"经验 [{state}] {entry['title']}　research/wiki/cases/{key}.md"
-            if any(tag in query for tag in tags):
-                direct.append(row)
-            elif entry['primary'].partition('#')[0] in wanted:
-                lines.append(row)
-        lines=direct+lines
     return '\n'.join(lines) or '未匹配到课程。请查 common/guide.md 或按术语查 research/lookup.py。'
 
 def payload():
@@ -203,10 +196,9 @@ if __name__=='__main__':
             search.add_argument('--classic',action='store_true',help='只查术语和课程，不启动本地模型')
         search.add_argument('query')
         search.add_argument('-n',type=int,choices=(1,2,3),default=3 if mode=='ask' else 2)
-        search.add_argument('--cases',action='store_true',help='另列相关经验标题和状态，不自动展开案例')
     args=cli.parse_args()
     if args.mode in ('find','ask'):
-        print(summary(args.query,args.n,args.cases,getattr(args,'task',None),getattr(args,'classic',False)))
+        print(summary(args.query,args.n,getattr(args,'task',None),getattr(args,'classic',False)))
     elif args.mode=='build':
         OUTPUT.write_bytes(payload().encode())
         print('更新阅读页',len(data()[0]),'课',len(data()[1]),'份公共资料')

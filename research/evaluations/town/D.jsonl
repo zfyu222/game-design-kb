@@ -1,4 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md"], "length": 1002, "sha": "e5fe0c95f7fe1c697b26c98bd42fc7520a43ac8223f3058f8108180100da7adf"}
-{"args": ["list", "town"], "length": 4, "sha": "88d91fa49b2c19a9cdf80599cfbaf6ed33fd679f365f1e9b9ef585531207592f"}
-{"args": ["list", "."], "length": 7457, "sha": "7b7f3f28c22fb09d5034d1da3510c1804aee4f339287dddedc500ec4bb9eb30d"}

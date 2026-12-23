@@ -1,1 +1,0 @@
-common/topics/relationships/patterns.md 的「一个相处的小动作」用于回访，玩家依领哨人敲两短回应或敲一长发令。cgame-design/SKILL.md 用于双输入分别走完两路、回访先退再练。

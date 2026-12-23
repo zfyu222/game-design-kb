@@ -53,6 +53,6 @@
 
 ## 复查与保留问题
 
-从策划知识库设计目录运行 `python -B research/check_index.py`、`python -B research/test_route.py`、`python -B research/v1/audit.py` 和 `python -B research/v1/verify.py`。最后一项按原始文件字节检查封存，跨系统复制时需保留原换行。另核查第 40–60 课的算例与四份互动练习脚本。
+从仓库根目录运行 `python -B research/check_index.py`、`python -B research/test_route.py`、`python -B research/v1/audit.py` 和 `python -B research/v1/verify.py`。最后一项按原始文件字节检查封存，跨系统复制时需保留原换行。另核查第 40–60 课的算例与四份互动练习脚本。
 
-[旧目录的 21 句情境](README.md#检索实查)用正文搜索，仍有 5 句没在前三项找到原课。按标题和 ID 能查到，不等于随口说一句就能找到。保留这五个漏例。跨项目只核过无需 CGame 人物与规则即可作答，未把公共目录单独迁往另一仓库试用。
+[旧目录的 21 句情境](README.md#检索实查)用正文搜索，仍有 5 句没在前三项找到原课。按标题和 ID 能查到，不等于随口说一句就能找到。保留这五个漏例。跨项目只核过无需原项目人物与规则即可作答。

@@ -1,4 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "AGENTS.md", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 3511, "sha": "7e4453285fb3ab7b438ce90da34df64811a81d318665093a30a0cd217578f2e6"}
-{"args": ["read", "knowledge_base/design/common/topics/discovery/patterns.md#让玩家自己想出办法", "knowledge_base/design/project/README.md"], "length": 3277, "sha": "ab5beabae96d586daa5c9225036673b5edaa73ef26fb90c0ee7627436a677b32"}
-{"args": ["read", "knowledge_base/design/common/topics/order/patterns.md#排演办法"], "length": 11, "sha": "604a542d52d29f80a97cf20f7aa24a0aba9519ee5ef7f1abcc0fa9eff754fe0a"}

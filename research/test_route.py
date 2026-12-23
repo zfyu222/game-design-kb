@@ -69,7 +69,7 @@ if __name__=="__main__":
     assert "character_info" in keys("同伴不知道秘密，怎么不改结局")
     assert keys("两件事彼此影响，先找谁都行，也能只办一件")==["order_checks"]
     assert keys("两个任务相互牵连，两人互相听不见")==["character_info","order_checks"]
-    assert keys("他尤其不想让林岚知道自己怕了")==["character_info"]
+    assert keys("他尤其不想让师姐知道自己怕了")==["character_info"]
     for line in ("两个窗口互相影响","先找谁做界面","林子看不见了"):
         assert not keys(line)
     for line in ("停下来拍张照","修复自愿报名的界面","不改结局字幕颜色"):

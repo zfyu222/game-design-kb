@@ -1,9 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "knowledge_base/design/README.md", "knowledge_base/design/common/core.md"], "length": 5005, "sha": "102786a95c06cf391192f298ee0718e2b0043a6a79901df7ce65b1deaadc6931"}
-{"args": ["read", ".agents/skills/cgame-design/SKILL.md"], "length": 1642, "sha": "7f14c636ab674df8ba8bd8278d6bedba977dd215b76f9aaaeb92c6ca1740e9d4"}
-{"args": ["route", "设计", "两个差事捆成一把锁，怎么改得值得自己拿主意"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
-{"args": ["route", "设计", "队友平时拿我开涮，画通缉像挂在家，选哪边都有戏"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
-{"args": ["read", "knowledge_base/design/common/topics/agency/patterns.md"], "length": 2345, "sha": "043c0e958547e53a6659992d04ae7ab4c282bb1725937250b2a7c93b9c04d5bc"}
-{"args": ["read", "knowledge_base/design/common/topics/relationships/patterns.md"], "length": 2843, "sha": "e26df2df79d53798bcb52cc68203851e52978edbaef98a873d732b34f8dfbc84"}
-{"args": ["read", "knowledge_base/design/common/topics/order/patterns.md"], "length": 2830, "sha": "21088ca0313e20bfbde4a467f75ee28e9b570aee3d1367af5f0f8a880ba5416a"}
-{"args": ["read", "knowledge_base/design/project/experience.md"], "length": 1249, "sha": "df07f7d787fc47f32ffed7ca7063f1bd8ca9d3c41a0e284620f4aaca5bffd50d"}

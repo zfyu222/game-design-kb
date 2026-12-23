@@ -36,7 +36,7 @@ Time Outside of Encounters 区分战后的恢复与对下一战的期待。Respo
 
 ## 怎样复算
 
-在项目根目录执行 `node knowledge_base/design/research/combat/check.cjs`，仅需 Node.js。脚本从[教学页](../../common/topics/combat/lab.html)读取实际函数和滑块范围。
+在仓库根目录执行 `node research/combat/check.cjs`，仅需 Node.js。脚本从[教学页](../../common/topics/combat/lab.html)读取实际函数和滑块范围。
 
 - 双方生命各 1–20、单击伤害各 1–10，三种顺序共 120,000 组。页面逐轮扣血，脚本用各自需要的命中次数复查每轮生命、出手和胜负。
 - 认招 0–600、解锁 0–720 毫秒，每 10 毫秒一档，两种同刻优先级共 8,906 组。页面按两个时刻中的较晚者计算，脚本逐毫秒推进到举盾完成。所有输入均为教学假设。

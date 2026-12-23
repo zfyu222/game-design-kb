@@ -1,1 +1,0 @@
-common/core.md 影响了排戏定稿前可重排、班主复述谁叫的安排。.agents/skills/cgame-design/SKILL.md 影响了路上用实际轨迹兼容点地和方向键，以及在第三对石头上试辨谁先动的做法。

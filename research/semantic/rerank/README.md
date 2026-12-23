@@ -52,10 +52,10 @@
 
 ## 怎样试查
 
-从项目根目录运行。回放和复算用 Python 标准库，不调用模型。回放会核对当前公共原文与试验时的指纹，正文更新后不要把旧评分套给新材料。
+从仓库根目录运行。回放和复算用 Python 标准库，不调用模型。回放会核对当前公共原文与试验时的指纹，正文更新后不要把旧评分套给新材料。
 
 ```powershell
-$trial = 'knowledge_base/design/research/semantic/rerank'
+$trial = 'research/semantic/rerank'
 python -B -X utf8 "$trial/report.py"
 python -B -X utf8 "$trial/test_rerank.py"
 python -B -X utf8 "$trial/try_query.py" --replay A08
@@ -64,7 +64,7 @@ python -B -X utf8 "$trial/try_query.py" --replay A08
 [试查工具](try_query.py)默认仅在本机生成融合结果。使用[上轮的独立环境](../README.md#怎样复算)，先核对本地结果。只有明确加 `--hydrogen` 才会经本机 agy 调用外部模型一次，发送本次问题和十二段公共资料，可能产生费用。仅用于允许外发的非敏感提问和资料。调用错误与空选分开处理。
 
 ```powershell
-$cache = Join-Path $env:LOCALAPPDATA 'CGame\design-research\bge-zh-small'
+$cache = Join-Path $env:LOCALAPPDATA 'game-design-kb\design-research\bge-zh-small'
 $py = Join-Path $cache 'venv\Scripts\python.exe'
 & $py -B -X utf8 "$trial/try_query.py" --query "玩家点了队友，队伍重排后怎么验收？"
 ```

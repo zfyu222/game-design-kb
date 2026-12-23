@@ -1,7 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "knowledge_base/design/README.md", "knowledge_base/design/common/core.md"], "length": 4877, "sha": "4a8123f14dc9eb78f92fa8ccf295856127c21c7082aeaf9f53fc602bc07b6863"}
-{"args": ["read", ".agents/skills/cgame-design/SKILL.md"], "length": 1642, "sha": "7f14c636ab674df8ba8bd8278d6bedba977dd215b76f9aaaeb92c6ca1740e9d4"}
-{"args": ["route", "设计", "想让这几十步值得玩第二次 希望有人能一路走过，也有人愿意在这里跟同伴玩一会儿"], "length": 132, "sha": "895a0b6fd55c64bac5849f05cae3bf6e8643fd8562f8f01cb706739da6cc9c37"}
-{"args": ["route", "设计", "排戏 在排练里看出她是怎样的人 想知道她下回还敢不敢跟我一起去见老主顾"], "length": 7, "sha": "324a7d1e2b9dc28ee278ac7fa3963d25abe590ff84b87561d1f548a483beafdf"}
-{"args": ["read", "knowledge_base/design/common/invention.md", "knowledge_base/design/common/topics/agency/patterns.md"], "length": 4053, "sha": "0c95a1c86843c799ef99f4f3c82d09a19c9f42e5c699cb6ce3749f60a37831b8"}
-{"args": ["read", "knowledge_base/design/common/topics/relationships/patterns.md", "knowledge_base/design/common/principles/agency.md"], "length": 5016, "sha": "3c3d0bc716b1600323b94b9bb8c3e868c0dca7ffbfa03e7f0f644960f0dcb7eb"}

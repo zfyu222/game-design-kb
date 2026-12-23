@@ -1,1 +1,0 @@
-camp.gd 的 FOUND 原在交谈时完成，改为仅选 2 或 3 完成。camp_hud.tscn 的 Continue 所在底行改放横排选项。camp_test.gd 的靠近即完成断言拆分。设计目标中道路交汇后仍有影响，落实为复访敲回音或示范呼气。

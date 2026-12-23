@@ -28,6 +28,12 @@
 
 **跨书核对。** 回查 [Schell 第 21 章](../chapters/art_of_game_design.md) A Word about Landmarks，地标可以帮助辨认位置。回查 [Adams 与 Dormans 第 10 章](../chapters/game_mechanics.md) Linear Missions in Open Game Spaces，地形开放可以与办事顺序固定并存。Dormans 同时参与两书，解释一致不等于独立验证。结合上面四章，我们在[公共模型](../../common/topics/space/model.md)中分开问场地怎么连、手里条件够不够和眼下看得出什么。这个三问是团队归纳。
 
+## 怎样让人愿意走过去
+
+《旷野之息》的三角形地形和「引力」设计出自 CEDEC 2017 演讲，读的是 [4Gamer](https://www.4gamer.net/games/341/G034168/20170901120/) 和 [Fami通](https://www.famitsu.com/news/201708/31140870.html) 的现场报道，不是演讲原件。团队最初用高塔当点、塔间摆事件当线，试玩者觉得被牵着走，才改用对玩家有好处的地方来吸引。两家媒体对玩家走动热力图的说法相反，没有采用。没有「好玩程度因此提高」的数据。
+
+遮挡与到达后的回应见 [Gómez-Maureira 等 2021](../discovery/studies.md#看得出岔路就会去探索吗)第 7 节。密林被当成边界是作者的猜测。地雾和密林各只有一两处，不能推广成「雾比树好」。
+
 ## 本轮边界
 
 [运电池练习](../../common/topics/space/case.md)故意把耗时简化为耗电。滑雪、赛车、守城和维修工厂均为新编教学情境。未做真人试玩，也没有用 AI 评审偏好代替教学效果。还没回答真实镜头下要提前多远看清岔口、不同速度与输入设备如何影响判断。后续可结合 [Game Design Workshop 第 7、8 章](../chapters/game_design_workshop.md)研究如何用低成本原型区分这些解释。本轮未计入这两章。

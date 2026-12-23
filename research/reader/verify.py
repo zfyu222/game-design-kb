@@ -57,10 +57,8 @@ if __name__=='__main__':
         for _,key,ref,_ in lookup.entries():
             first=next(locate(key,1,task))
             assert first[:2]==(key,ref), (task,key,first)
-        assert 'voice.md' in summary('台词读起来很别扭',3,True,task)
-        assert 'voice.md' not in summary('台词读起来很别扭',3,False,task)
         assert not list(locate('',3,task))
-    print('三种任务的术语 ID 首项、经验开关和空查询通过')
+    print('三种任务的术语 ID 首项和空查询通过')
     archived()
     course,pages=data()
     test('旧目录',[(row['n'],row['hint']) for row in course[39:]])
@@ -68,8 +66,5 @@ if __name__=='__main__':
     test('改写题',fresh)
     assert all(find(str(n))[0][0]['n']==f'{n:02}' for n in range(1,61))
     assert not find('') and not find('xyzzyunlikely')
-    assert 'jobs.md' in summary('三种差事',experience=True)
-    assert 'jobs.md' not in summary('三种差事')
-    assert 'voice.md' in summary('这个台词我完全看不懂，说话一点不像正常人',1,True,'设计').splitlines()[0]
-    assert 'threads.md' in summary('优秀的网状叙事策划，究竟是怎样构思出任务之间的联系的？',1,False,'设计')
+    assert 'threads.md' in summary('优秀的网状叙事策划，究竟是怎样构思出任务之间的联系的？',1,'设计')
     assert verify(),'请运行 research/desk.py build'

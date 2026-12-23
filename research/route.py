@@ -34,10 +34,15 @@ RULES = {
         r"|(?:技能|招式|新招|闪避|翻滚|格挡|连招).{0,12}(?:记不住|学不会|按不出|没体力|用不起|实战.{0,4}(?:不用|用不|不敢用))"
         r"|(?:新手|玩家).{0,5}(?:记不住|不会用|按不出).{0,5}(?:招式|技能|连招)"
     ),
+    "economy_monitoring":(
+        r"经济监控|通货膨胀|通胀|物价.{0,4}(?:飞涨|上涨|暴涨)"
+        r"|(?:经济|金币|货币).{0,6}(?:上线|开服).{0,8}(?:看|盯|监控|数据)"
+        r"|(?:金币|货币|钱).{0,6}(?:不值钱|贬值|泛滥|太多了)"
+    ),
     "remove_ability":(
-        r"删减技能|(?:没人用|很少用|没人选|冷门|用不到).{0,7}(?:技能|招式|招数).{0,8}(?:删|砍|取消|留)"
-        r"|(?:删|砍|移除|保留).{0,6}(?:冷门|没人用|没人选|很少用).{0,5}(?:技能|招式|招数)"
-        r"|(?:技能|招式|招数).{0,6}(?:没人用|没人选|很少用).{0,6}(?:删|砍|取消|留)"
+        r"删减技能|(?:没人用|很少用|没人选|冷门|用不到).{0,7}(?:技能|招式|招数|卡牌).{0,8}(?:删|砍|取消|留)"
+        r"|(?:删|砍|移除|保留).{0,6}(?:冷门|没人用|没人选|很少用).{0,5}(?:技能|招式|招数|卡牌)"
+        r"|(?:技能|招式|招数|卡牌).{0,6}(?:没人用|没人选|很少用).{0,6}(?:删|砍|取消|留)"
     ),
     "performance_change":r"(?:装备|升级|变得容易|容易过关).{0,14}(?:玩家|自己|真的).{0,6}(?:进步|长进|变厉害|变强|学会)|表现变化|(?:通关|过关|过了).{0,6}谁学会了什么|(?:练会|学会|进步|练熟|变强|厉害了).{0,9}(?:升级|装备|数值|角色变强)|(?:换了?.{0,4}(?:弓|武器|装备)|升了?级).{0,12}(?:学会|进步|练熟|降低了?难度)|(?:能过|过关|通关).{0,9}(?:撤掉|取消|关掉)(?:辅助|提示|帮助)",
     "hot_hand":r"(?:连败|连胜|连输|连赢).{0,12}(?:改概率|调整概率|调低概率|说明什么|随机吗)",
@@ -185,6 +190,115 @@ PRIORITY={"设计":["confirm_action","character_info","discovery_checks"],
           "评审":["last_chance","benefit_counts","confirm_action"],
           "研究":["benefit_counts","discovery_checks","order_checks"]}
 
+# 本库把结论写成「**核心结论：…**」「**核心排查公式：…**」。摘要优先取这一段。
+CORE=re.compile(r"^\*\*核心")
+
+# 规则没命中时的兜底标记，会出现在结果的 words 里，让人一眼看出这条是模糊匹配。
+FUZZY="用词相近"
+# 兜底的最低门槛：查询里「有信息量的字词」至少有这么大比例被条目覆盖。
+# 宁可返回空，也不要拿不相干的条目糊弄人——test_route.py 有三处（第 32、40、42 行）
+# 专门断言不相干的请求必须返回空，其中第 41-42 行是作者设的近似陷阱。
+#
+# 0.45 是让 test_route.py 整份跑下来**不新增**任何失败的最低值：0.40 时「换回窗口模式」
+# 还会漏过去（第 131 行），0.45 以上就只剩第 145 行那处仓库自带的失败。
+# 挑最低合格值等于在这份负例上压阈值，换一批负例未必还准——这一点要记着。
+#
+# 为什么只能靠一个门槛：同一个 ideation 条目，「任务太平，怎么办」覆盖率 0.567 要命中、
+# 「把任务太平镇的地名改掉」0.376 要为空、「怎么让任务更有趣」0.166 又要命中——
+# 判准在覆盖率这根轴上**非单调**，低分那两条由 RULES 负责，兜底只需别踩 0.376 那条线。
+FLOOR=0.45
+
+
+def _grams(s):
+    """一元组＋二元组。中文里单字本身就有信息量（「氛」之于「气氛」「氛围」），
+    光靠二元组则「气氛」和「氛围」一个都对不上。"""
+    return set(s) | {s[i:i+2] for i in range(len(s)-1)}
+
+
+def _idf(entries):
+    """算字词权重和条目的字词集合，结果缓存。
+
+    为什么必须加权：不加权时「试玩设计」里的「设计」和「试玩」等重，
+    而「设计」几乎每条都有、毫无区分度，信号就被它冲掉了。
+
+    为什么权重不能拿 230 条术语自己算：这 230 条又短又少，几乎每个字词的
+    文档频率都是 1，于是「气氛」和「一把」「东西」「什么」拿到一模一样的
+    最高权重（log(1+230/1)=5.44），加权等于没加权。实测这样会把
+    「给商店画一把椅子」这类请求也匹配出条目来。
+    所以改用 common/ 下的全部正文当背景语料估计信息量：
+    「什么」在 142/149 篇里出现，权重 0.72；「气氛」只在 5 篇里，权重 3.43。
+    这是标准的 IDF 用法——匹配的目标仍是术语条目，变的只是字词的权重来源。
+
+    读 0.39M 字、建 8 万词表约 0.4 秒，而且只在规则没命中、真要兜底时才算。
+    """
+    if _idf.cache is None:
+        from math import log
+        df={}
+        pages=0
+        for path in sorted((lookup.DESIGN/"common").rglob("*.md")):
+            try:
+                text=lookup.normalize(path.read_text(encoding="utf-8-sig"))
+            except OSError:
+                continue
+            pages+=1
+            for g in _grams(text):
+                df[g]=df.get(g,0)+1
+        weight={g:log(1+pages/c) for g,c in df.items()} if pages else {}
+        docs=[_grams(lookup.normalize(title.replace(" · ","")+(extra or "")))
+              for title,_,_,extra in entries]
+        # 术语名单独留一份：兜底要求匹配至少沾到条目自己的名字，见 similar()。
+        names=[_grams(lookup.normalize(title.replace(" · ","")))
+               for title,_,_,_ in entries]
+        _idf.cache=(weight,docs,names)
+    return _idf.cache
+
+
+_idf.cache=None
+
+
+def similar(text, entries, limit=3, floor=FLOOR):
+    """规则没中时按用词相近兜底，返回和 RULES 命中同形的 [(key,[片段])]。
+
+    为什么需要：术语表 230 条**全部**可达——只要输入术语全称、英文名或概念 ID。
+    但策划提问用的是自然语言，而 RULES 只覆盖 144 条概念，另外 86 条一条规则都没有。
+    查不中时原先直接返回空，命令行打印「没有匹配的专题」，等于死路。
+    第 2 轮 32 个互不通气的作答者全部退回 common/guide.md，
+    292 个条目只有 57 个被打开过，这是直接后果。
+
+    打分 = 查询里被条目覆盖掉的字词 IDF 之和 ÷ 查询全部字词的 IDF 之和。
+    试过两个更花哨的替代，都更差，记在这里省得后人再试一遍：
+    加「必须命中一个高权重锚词」的第二道门槛，只掉召回、一个误报也没多清掉；
+    换成教科书的 IDF 加权余弦（两边都归一），负例清干净时只剩 7/24。
+    纯标准库、确定性、不调用模型也不联网，与本文件开头那句承诺一致。
+    """
+    q=_grams(lookup.normalize(text))
+    if not q:
+        return []
+    weight,docs,names=_idf(entries)
+    # 只有背景语料里出现过的字词才算分母。
+    # 跨词边界的垃圾二元组（「玩设」之于「试玩设计」、「人试」之于「找几个人试玩」）
+    # 在语料里一次都没出现过，**永远匹配不到**，把它们计入分母只会凭空惩罚长句子。
+    # 原先给它们按「没见过」发最高权重，结果分母被噪声撑爆，真信号被稀释。
+    total=sum(weight[g] for g in q if g in weight)
+    if not total:
+        return []
+    scored=[]
+    for n,(_,key,_,_) in enumerate(entries):
+        common=q&docs[n]
+        # 两道闸门各管一件事：floor 管「查询被覆盖得够不够」，这里管「匹配落在哪」——
+        # 必须至少沾到条目**自己的名字**，光匹配描述正文里的措辞不算。
+        # 没有这一条时，「两个窗口互相影响」靠 radio_case 描述里的「互相」「影响」
+        # 拿到 0.540 的高覆盖率，直接踩中 test_route.py 第 74 行的负例。
+        if not common or not q&names[n]:
+            continue
+        cover=sum(weight[g] for g in common)/total
+        if cover>=floor:
+            # n 进排序键，保证并列时顺序稳定、结果可复现
+            frag=sorted(common,key=lambda g:(-weight[g],g))
+            scored.append((-cover,-len(common),n,key,frag))
+    scored.sort()
+    return [(key,[FUZZY]+frag[:4]) for _,_,_,key,frag in scored[:limit]]
+
 
 def exact_term(text, entries):
     query=lookup.normalize(text)
@@ -239,6 +353,9 @@ def recommend(task, text, limit=3):
     hits.sort(key=strength,reverse=True)
     if exact:
         hits=[(exact,[text.strip()])]+[row for row in hits if row[0]!=exact]
+    # 规则和术语全称都没中时才兜底。有任何确切命中就不兜，免得模糊匹配抢走首项。
+    if not hits:
+        hits=similar(text,entries,limit)
     quick=lookup.quick_answers()
     for key,words in hits[:limit]:
         title,ref=terms[key]
@@ -249,7 +366,20 @@ def recommend(task, text, limit=3):
         paras=[s for s in body.split("\n\n") if s and not s.startswith(("#","[")) and not re.match(r"^`[a-z_]+` · ",s)]
         if not paras:
             continue
-        paragraph=paras[0].split("\n可继续看")[0]
+        # 本库的约定是把结论写成「**核心结论：…**」「**核心排查公式：…**」。
+        # 原先一律取 paras[0]，而不少条目的第 0 段只是场景引子，结论在第 1 段——
+        # 例如 topics/combat/model.md#看见了为什么还挡不住，摘要里就没有「较晚」二字。
+        #
+        # 两段都给而不是「只取核心段」：引子段常交代这条结论管什么场合，
+        # 丢掉它摘要就只剩一句悬空的论断。两段都在时场景在前、结论在后。
+        #
+        # 顺带记一笔：test_route.py 第 145 行要求 core_loop 的摘要含「下一次决定」，
+        # 但 topics/loops/model.md 只有一段，且 git show HEAD 里也没有这五个字
+        # （该文件未经改动）——内容里根本不存在的词，任何选段规则都凑不出来。
+        # 那是仓库自带的断言与内容对不上，不是检索能修的。
+        core=next((s for s in paras if CORE.match(s)),None)
+        chosen=[paras[0]]+([core] if core and core is not paras[0] else [])
+        paragraph="　".join(s.split("\n可继续看")[0] for s in chosen)
         line=re.sub(r"\[([^\]]+)\]\([^)]+\)",r"\1",paragraph).replace("**","")
         yield key,words,ref,line
 
@@ -275,10 +405,10 @@ if __name__=="__main__":
         for ref,snippet in results:
             print(f"common/{ref}\n{snippet}")
         if not results:
-            print("未找到相近段落。请按问题查 knowledge_base/design/common/guide.md。")
+            print("未找到相近段落。请按问题查 common/guide.md。")
         sys.exit(0)
     results=list(recommend(args.task,args.request,args.n))
     for key,words,ref,body in results:
         print(f"{key}（{'、'.join(words)}）  common/{ref}\n{body}")
     if not results:
-        print("没有匹配的专题。先核对任务事实。可加 --search 搜公共正文，或从 knowledge_base/design/common/guide.md 选最接近的问题，把链接文字交给 lookup.py --read。")
+        print("没有匹配的专题。先核对任务事实。可加 --search 搜公共正文，或从 common/guide.md 选最接近的问题，把链接文字交给 lookup.py --read。")

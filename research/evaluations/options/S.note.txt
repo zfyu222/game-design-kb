@@ -1,1 +1,0 @@
-依据 .agents/skills/cgame-design/SKILL.md：风筝写清静止画面下每次点击后的状态与同色相遇；送行让两种处置都在站台被重提，保留掂量。另参考 knowledge_base/design/common/core.md 的从玩家处境与亲手动作起笔。

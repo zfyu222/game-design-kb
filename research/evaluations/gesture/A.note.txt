@@ -1,1 +1,0 @@
-交稿说明：点歌依 agency/patterns.md「让询问和承诺各有代价」拆开点歌与帮忙，依 relationships/patterns.md「先写他肯替谁做哪一步」定阿常分寸；成稿见付钱、白听、可怜与澡堂三种贴法。守夜依 cgame-design「让另一种合理意图也走一遍」写不冷与好脾气。

@@ -76,7 +76,7 @@ def lookup(terms, expand=False, limit=1):
         ranked = sorted((match(row, term), n) for n, row in enumerate(table) if term)
         hits = [table[n] for score, n in ranked if score < 3]
         if not hits:
-            output.append(f"术语表未命中「{query}」，可换短词或在 knowledge_base/design/common/guide.md 按问题选课。")
+            output.append(f"术语表未命中「{query}」，可换短词或在 common/guide.md 按问题选课。")
             continue
         # 两个标题都含「关系」时，排在前面的「支配关系」不是更可靠的命中。
         if limit == 1 and len(hits) > 1 and ranked[0][0] == ranked[1][0]:
@@ -111,7 +111,7 @@ def lookup(terms, expand=False, limit=1):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="每个短词优先查概念 ID、标题、同义提醒。路径从 knowledge_base/design 起。")
+    parser = argparse.ArgumentParser(description="每个短词优先查概念 ID、标题、同义提醒。路径从仓库根目录起。")
     parser.add_argument("terms", metavar="词", nargs="+", help="短词、概念 ID，或用 ID#小标题 取同页的一节")
     parser.add_argument("-n", type=int, default=1, help="每词最多查几条，默认 1。首位并列时先列候选名")
     parser.add_argument("--read", action="store_true", help="展开定位段。指向整页时只取开头和小标题")

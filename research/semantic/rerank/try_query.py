@@ -29,7 +29,7 @@ def main():
     mode=parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--replay',help='回看匿名选稿，如 A08')
     mode.add_argument('--query',help='试查一个短问题')
-    parser.add_argument('--model',type=Path,default=Path(os.getenv('LOCALAPPDATA',Path.home()))/'CGame/design-research/bge-zh-small')
+    parser.add_argument('--model',type=Path,default=Path(os.getenv('LOCALAPPDATA',Path.home()))/'game-design-kb/design-research/bge-zh-small')
     parser.add_argument('--hydrogen',action='store_true',help='向本机 agy 配置的外部模型提交本次问题和公共候选摘录')
     args=parser.parse_args()
     if args.replay:

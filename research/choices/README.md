@@ -31,7 +31,7 @@ D 为《体验引擎》，P 为《游戏设计中的程序化生成》，S 为�
 
 ## 可复查的数字
 
-在知识库设计目录运行 `python -B research/choices/verify.py`。脚本只用标准库。
+在仓库根目录运行 `python -B research/choices/verify.py`。脚本只用标准库。
 
 - [P4](elegance.md#p4) 枚举有放回抽取，指定两种同场的概率是 24/125。35 种无序组合不等可能。[P26](generation_model.md#p26) 重数序列后继，不把结尾接回开头。
 - [B25](balance_target.md#b25) 按原收益表把删掉的招放回来，原解可被单方改进。用分数核对另一组候选策略的上下界都为 110/399。只验证此表的两人零和模型。

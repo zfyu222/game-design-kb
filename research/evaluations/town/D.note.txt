@@ -1,1 +1,0 @@
-受 knowledge_base/design/README.md 的网状叙事与选择自由度目标影响：六人各一件事互为钥匙，D1 解锁 A2/B3/C2，A1 解锁 B2/C3，C2 解锁 E2，F1 解锁 B4/E3，B2 解锁 F2；先做与后做会改变可用按钮，见 D.txt 各选行条件与晨行。

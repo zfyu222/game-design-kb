@@ -1,4 +1,4 @@
-// node knowledge_base/design/research/loops/check.cjs
+// node research/loops/check.cjs
 const assert=require("node:assert/strict");
 const fs=require("node:fs"), path=require("node:path"), vm=require("node:vm");
 const html=fs.readFileSync(path.join(__dirname,"../../common/topics/loops/lab.html"),"utf8");

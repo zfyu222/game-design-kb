@@ -1,4 +1,4 @@
-// 在仓库根目录执行 node knowledge_base/design/research/trade/check.cjs
+// 在仓库根目录执行 node research/trade/check.cjs
 const fs=require("node:fs"), path=require("node:path"), vm=require("node:vm");
 const assert=require("node:assert/strict");
 const html=fs.readFileSync(path.join(__dirname,"../../common/topics/trade/lab.html"),"utf8");

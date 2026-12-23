@@ -14,7 +14,7 @@
 
 [建设纲领](../charter.md) · [策划首页](../README.md)
 
-想把底层原理用到不同游戏，试试[最后八拍和双人面馆](judgement.md)。第一次用，先看[进城找医生的六个例子](quick.md)。想试一次验收，点[谁肯借我车](../research/evaluations/pilot/borrow.html)。
+想把底层原理用到不同游戏，试试[最后八拍和双人面馆](judgement.md)。第一次用，先看[进城找医生的六个例子](quick.md)。
 
 **从[常驻摘要](core.md)开始。** [通读后复查](../research/foundation/README.md)保留 3 条 [L0 设计判断标准](philosophy.md)，展开为 10 个 L1 原理条目，均为待实践验证的跨书归纳。通过[中英术语表](glossary.md)查找概念及译名，通过[专长与检定研究](../research/expertise/README.md)、[人物关系研究](../research/relationships/README.md)、[资源与成长研究](../research/resources/README.md)、[线索与发现研究](../research/discovery/README.md)、[任务换序研究](../research/order/README.md)、[第三轮研读](../research/round3/README.md)、[第二轮研读](../research/deep/README.md)和[章节索引](../research/chapters/README.md)回查依据。
 
@@ -29,8 +29,6 @@
 | L4 案例与细节 | 哪些实例、反例、推导或测试能帮助判断？ | 需要校验或深入研究时 |
 
 **首个完整专题**　[玩家体验、能动性与有意义的选择](topics/agency/README.md)从玩家的一句抱怨出发，把 L0 与 L1 接到[解释模型](topics/agency/model.md)、[方案取舍](topics/agency/patterns.md)和[电台纸面推演](topics/agency/radio.md)。可直接从手上的问题进入任一层。
-
-**任务、关卡和网状叙事**　想找两件事的联系，看[两个任务怎么连起来](threads.md)。[两件事可以换序时](topics/order/README.md)处理提前完成、消耗后无解、角色缺席、误会与重访。玩家说「还能动，却怎么也过不去」，查[从这里还有解吗](topics/order/model.md#还能操作就还有解吗)。写作、实现与测试对同一个动作理解不同，查[动作前后各停一次](topics/order/patterns.md#在动作前后各停一次)。只有两种先后也能做成一关小游戏，见[先开红门会卡住吗](topics/order/case.md)。
 
 **规则、制作与故事**　[第 50–60 课](topics/practice/README.md) · [对战成长](topics/practice/pvp_growth.md) · [纸面到实机](topics/practice/prototype_sequence.md) · [策划作品集](topics/practice/portfolio.md) · [写好结尾](topics/practice/story_structure.md) · [生成内容的责任](topics/practice/generator_responsibility.md)。
 
@@ -70,6 +68,8 @@
 
 **数值、经济与成长**　[现在花掉，以后还有路吗](topics/resources/README.md)关注资源争用、截止时刻、投资回本和角色构筑。若几条任务共用一人，或玩家以为以后可以重练，先查[最后一次能挽回的机会](topics/resources/patterns.md#最后一次能挽回是什么时候)。比如[先拿奖励还是留一格电](topics/resources/case.md)，得看玩家什么时候才知道订单要什么颜色。
 
+**任务与叙事**　想找两件事的联系，看[两个任务怎么连起来](threads.md)。[两件事可以换序时](topics/order/README.md)处理开放世界、银河城和任务系统里的提前完成、消耗后无解、角色缺席、误会与重访。玩家说「还能动，却怎么也过不去」，查[从这里还有解吗](topics/order/model.md#还能操作就还有解吗)。写作、实现与测试对同一个动作理解不同，查[动作前后各停一次](topics/order/patterns.md#在动作前后各停一次)。只有两种先后也能做成一关小游戏，见[先开红门会卡住吗](topics/order/case.md)。
+
 **角色与关系**　[两位同伴为什么反应不同](topics/relationships/README.md)区分好感、立场、许可、承诺和行动。需要交给另一位编剧续写时，先看[留给他的几句话](topics/relationships/patterns.md#留给下一位编剧的几句话)。若只想弄清两个人都答应了该谁先出手，试一局[队友帮一次还是每次都帮](topics/relationships/case.md)。
 
 **过关后能否撤掉帮助**　[谁学会了什么](topics/expertise/improvement.md) · [武馆试弓](topics/expertise/range.html) · [朋友报的是线索还是答案](topics/expertise/improvement.md#跟朋友过了，自己也会了吗)。
@@ -91,8 +91,6 @@
 - **复盘时**，区分文献观点、综合推论、设计假设与实际观察。若新的证据只在特定游戏中成立，先保留在项目记录里。
 
 例如，听到「选择太少」时，先辨认玩家想决定什么。考虑加新招或删冷门招，先试[护送师弟过桥](topics/agency/options.md)。无法表明立场，查[能动性](principles/agency.md)。其他做法走不通，查[选择的代价与可行性](principles/balance.md)。决定以后无人记得，查[分支汇合与后果](principles/consequences.md)。若要从零构思一场戏，先从[规则与表达](principles/coherence.md)找一个让玩家亲身参与的动作。
-
-[判断检查](../research/evaluations/l0_l1_review.md)为十个原理分别比较了两种目标下的建议。研究记录与检查案例都按需查阅。
 
 需要少读几段时，可以从[术语定位](../research/standards.md#让查证停在合适的位置)用中文短词、英文原词或概念 ID 进入同一份 Markdown。仍可直接用上面的链接和全文搜索。
 

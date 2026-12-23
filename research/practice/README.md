@@ -35,7 +35,7 @@ B《游戏平衡》2 章，G《游戏编剧》6 章，X《Advanced Game Design�
 
 ## 怎样复算
 
-在知识库设计目录运行 `python -B research/practice/verify.py`。脚本复算练习和原文中影响判断的几组数字，另对照本轮 51 个章号与章表。八人单循环的总场数和不涨分的胜率见 [B14](pvp_growth.md#b14)，两骰峰值见 [X8](system_boundary.md#x8)，两套成本基数见 [F15](portfolio.md#f15)。只核算所列假设，不能据此确定真实胜率、工期或收入。
+在仓库根目录运行 `python -B research/practice/verify.py`。脚本复算练习和原文中影响判断的几组数字，另对照本轮 51 个章号与章表。八人单循环的总场数和不涨分的胜率见 [B14](pvp_growth.md#b14)，两骰峰值见 [X8](system_boundary.md#x8)，两套成本基数见 [F15](portfolio.md#f15)。只核算所列假设，不能据此确定真实胜率、工期或收入。
 
 ## 检索复盘
 

@@ -1,3 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "knowledge_base/design/README.md", "knowledge_base/design/common/core.md"], "length": 5443, "sha": "5361658efec13c035c49a3eed12c4d9057acfb4762a944b2df33fd989c913846"}
-{"args": ["read", ".agents/skills/cgame-design/SKILL.md"], "length": 1758, "sha": "9e360ff033df18ad11a77cce7a66872eb3fb8e5d0c129082d39d878cab542635"}

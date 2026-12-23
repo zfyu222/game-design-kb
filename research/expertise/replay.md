@@ -26,7 +26,7 @@
 [Godot 的 RandomNumberGenerator 文档](https://docs.godotengine.org/en/stable/classes/class_randomnumbergenerator.html)说明设定 `seed` 会改变当前状态。恢复既有序列可在初始化后把先前保存的 `state` 交回。内部算法属于实现细节。以下是独立[小实验](replay.gd)，不用任何游戏进度。项目根目录下，用本机的 Godot 4.8 稳定版运行。
 
 ```powershell
-godot --headless --path . --script res://knowledge_base/design/research/expertise/replay.gd --quit-after 90
+godot --headless --path . --script res://research/expertise/replay.gd --quit-after 90
 ```
 
 初始种子 13729，每次取 1 至 6 的整数。先用了 `1 5 5`，保存当时的状态。下表是 `4.8.stable.official.6b1d9928d` 的一次结果，测试断言比较同一版本内的顺序，不要求将来版本也给出这些值。

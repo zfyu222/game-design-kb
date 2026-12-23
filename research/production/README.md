@@ -30,7 +30,7 @@ Sellers 第 12 章 `OEBPS/ch12.xhtml` 本次节选 Effective Game Prototyping �
 
 ## 怎样复算
 
-仓库根目录执行 `node knowledge_base/design/research/production/check.cjs`。读取[排期页](../../common/topics/production/lab.html)逐日输出，按[题设](../../common/topics/production/case.md)独立核对岗位工作量、先后限制和工期下界。
+仓库根目录执行 `node research/production/check.cjs`。读取[排期页](../../common/topics/production/lab.html)逐日输出，按[题设](../../common/topics/production/case.md)独立核对岗位工作量、先后限制和工期下界。
 
 设 P 是路况天数，R 是回放天数，C 是提示天数，G 是看台天数。中间至少要有 P + R 天给程序，至少要有 1 + C + G 天给美术。若必须等路况才做提示且确有提示，还至少要 P + C 天。取这些下界中的最大值，再加首尾两天。本例里美术能在等路况时先画看台，逐日排法可以达到下界。多人共用工具、任务不能中途换手、合并返工等都可能让这个算法失效。
 

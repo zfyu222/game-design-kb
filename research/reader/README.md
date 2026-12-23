@@ -1,35 +1,35 @@
 # 自己读一课，或让 Agent 查一个问题
 
-[离线阅览室](../../study.html) · [课程地图](../../common/learn.md) · [按问题找资料](../routing.md) · [经验索引](../wiki/index.md) · [三阶段计划](../plan.md#策划Wiki三阶段计划)
+[离线阅览室](../../study.html) · [课程地图](../../common/learn.md) · [按问题找资料](../routing.md) · [建设计划](../plan.md#阅览室与查找工具)
 
 ## 自学
 
 直接打开阅览室。可以按编号、标题和正文里的词筛选，在同一页翻前后课、收藏、跳去练习或原文。比如搜“密谈”，读第 37 课。先想一句店小二见到玩家时会说的话。假如他只托人送马，一直没有收到回话，他敢说马已经送到了吗？
 
-[课文](../../common/topics/revisit/generated_speech.md)把安排和结果分开。换到球赛，解说能知道刚刚进球，却未必能说已经反超。再换一个条件，故意说错的解说若有可靠记分牌可以对照，处理就会不同。点[研究记录](../revisit/generation.md#让变化有上下文)可查生成内容怎样受到上下文约束。店小二的对白是教材练习，原书没有替这个项目设定台词。
+[课文](../../common/topics/revisit/generated_speech.md)把安排和结果分开。换到球赛，解说能知道刚刚进球，却未必能说已经反超。再换一个条件，故意说错的解说若有可靠记分牌可以对照，处理就会不同。点[研究记录](../revisit/generation.md#让变化有上下文)可查生成内容怎样受到上下文约束。店小二的对白是教材练习，不是原书的台词。
 
-收藏只在当前浏览器的本地储存中，换路径或清理浏览器后可能丢失。浏览器不能储存时仅保留本次。正文链接在本页切换，练习和研究原件单独打开。Markdown 是否直接显示取决于浏览器，也可以用编辑器打开。习惯 Obsidian 的读者可打开 knowledge_base 文件夹，从 design/common/learn.md 顺着链接读，用反向链接查哪些条目引用了同一份材料。
+收藏只在当前浏览器的本地储存中，换路径或清理浏览器后可能丢失。浏览器不能储存时仅保留本次。正文链接在本页切换，练习和研究原件单独打开。Markdown 是否直接显示取决于浏览器，也可以用编辑器打开。习惯 Obsidian 的读者可把仓库根目录作为库打开，从 common/learn.md 顺着链接读，用反向链接查哪些条目引用了同一份材料。
 
 ## 工作中查一段依据
 
 游戏策划、设计评审与策划研究都从 ask 进入，分别传入 `--task 设计`、`--task 评审`、`--task 研究`，实例见[统一入口](../routing.md)。另有[本地语义检索对照](../semantic/README.md)，不参与日常排名。
 
-在项目根目录运行。只读本地文件，无需启动服务。用 ask 优先查术语，剩余位置用课程补足。find 只查课程，适合记得题目、例子或编号时使用。
+在仓库根目录运行。只读本地文件，无需启动服务。用 ask 优先查术语，剩余位置用课程补足。find 只查课程，适合记得题目、例子或编号时使用。
 
 ```powershell
-python -B -X utf8 knowledge_base/design/research/desk.py ask "客栈老板忽然说出了玩家背着他讲的话，生成对白怎样检查？" -n 1
-python -B -X utf8 knowledge_base/design/research/desk.py find "三种差事" --cases -n 1
-python -B -X utf8 knowledge_base/design/research/desk.py find 08
+python -B -X utf8 research/desk.py ask "客栈老板忽然说出了玩家背着他讲的话，生成对白怎样检查？" -n 1
+python -B -X utf8 research/desk.py find "三种差事" -n 1
+python -B -X utf8 research/desk.py find 08
 ```
 
-输出最多三条，每条给位置和短摘。课程附一个研究入口，具体判断还要回到原段核对。加 --cases 会另列相关经验标题及状态，按主条目或关键词匹配。候选和有争议的记录只能当作复查线索。例如“差事”既会找到相关的[镖局](../wiki/cases/jobs.md)，也可能带出同一课程下无关的口信问题。只取会影响手上决定的那一条。没有匹配到合适的课，再按[问题导读](../../common/guide.md)或全文搜索。页面筛选用字面匹配，下面的查找结果只适用于命令行。
+输出最多三条，每条给位置和短摘。课程附一个研究入口，具体判断还要回到原段核对。只取会影响手上决定的那一条。没有匹配到合适的课，再按[问题导读](../../common/guide.md)或全文搜索。页面筛选用字面匹配，下面的查找结果只适用于命令行。
 
 ## 2026-12-18 走查
 
 先试了两条以前的真实提问，能看出不同入口的用处。
 
 - “优秀的网状叙事策划，究竟是怎样构思出任务之间的联系的？” 用 ask 的第一项就能到[两份委托](../../common/threads.md)。镖师要挡住追兵，郎中要过桥送药，只拆几块桥板也许够用。若还要抬伤员回来，就得重想。这一页还能追到[研究与反例](../casting/threads.md)。
-- “这个台词我完全看不懂，说话一点不像正常人。” 单查课程，前三项都偏了。这次把原有评审和用户反馈收进[林岚的例子](../wiki/cases/voice.md)。加 --cases 后，明确命中关键词的经验会先列出。依然要自己核对是否同一问题。这是回填旧例，不能算预测命中。该经验在第二阶段副本以外。
+- “这个台词我完全看不懂，说话一点不像正常人。” 单查课程，前三项都偏了。台词好不好懂要回到[同一句话的两种听法](../../common/principles/expectation.md#同一句话的两种听法)，按玩家在这一屏能确认的对象和下一步动作核对。
 
 表中每格依次为第一条找到、前三条内找到的题数。用相同的问题对照[原正文搜索](../search_text.py)和[两种查法](../desk.py)。
 
@@ -47,13 +47,13 @@ python -B -X utf8 knowledge_base/design/research/desk.py find 08
 
 ## 维护和复查
 
-教材只改 common 的 Markdown。由脚本生成的 [catalog.js](catalog.js) 只含公共资料和指向研究记录、练习的链接，不放项目设定、整本原书或评估答卷。改完公共资料后再生成。[结构检查](../check_index.py)会提示副本过期。浏览器检查用临时配置打开本地页面，默认找 Chrome 或 Chromium，也可以在命令末尾传浏览器路径。
+教材只改 common 的 Markdown。由脚本生成的 [catalog.js](catalog.js) 只含公共资料和指向研究记录、练习的链接，不放项目设定、整本原书或评测答卷。改完公共资料后再生成。[结构检查](../check_index.py)会提示副本过期。浏览器检查用临时配置打开本地页面，默认找 Chrome 或 Chromium，也可以在命令末尾传浏览器路径。
 
 ```powershell
-python -B -X utf8 knowledge_base/design/research/desk.py build
-python -B -X utf8 knowledge_base/design/research/reader/verify.py
-python -B -X utf8 knowledge_base/design/research/reader/test_browser.py
-python -B -X utf8 knowledge_base/design/research/check_index.py
+python -B -X utf8 research/desk.py build
+python -B -X utf8 research/reader/verify.py
+python -B -X utf8 research/reader/test_browser.py
+python -B -X utf8 research/check_index.py
 ```
 
-[检索检查](verify.py)复算上表及课号、空查询、经验开关和数据一致性。[浏览器检查](test_browser.py)在宽、窄两种窗口打开 149 份公共页面和 60 个课程入口，核对标题、目录选择、宽度、编号、词语、分组、收藏和锚点。没有测不同浏览器的兼容性。
+[检索检查](verify.py)复算上表及课号、空查询和数据一致性。[浏览器检查](test_browser.py)在宽、窄两种窗口打开 149 份公共页面和 60 个课程入口，核对标题、目录选择、宽度、编号、词语、分组、收藏和锚点。没有测不同浏览器的兼容性。

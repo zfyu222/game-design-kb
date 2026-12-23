@@ -1,8 +1,8 @@
 # 本地小模型能接手资料筛选吗
 
-2026-12-18 · [事前约定](plan.md) · [上轮在线对照](../rerank/README.md) · [知识库作用复盘](../../evaluations/use.md)
+2026-12-18 · [事前约定](plan.md) · [上轮在线对照](../rerank/README.md)
 
-**后续决定**　三个 Skill 已默认使用[换候选并保留原入口首项](../../routing.md)，使用 [query.py](query.py) 在本机排序。下文保留试验当时的建议。相同十二段，Qwen 前三命中 26/36，上轮在线为 27/36。换一批候选并给原入口首项留位置，试验中前三命中 29/36。没有给在线模型重跑这批候选，不能据此比较模型强弱。
+**后续决定**　设计、评审、研究三种任务的 `desk.py ask` 已默认使用[换候选并保留原入口首项](../../routing.md)，使用 [query.py](query.py) 在本机排序。下文保留试验当时的建议。相同十二段，Qwen 前三命中 26/36，上轮在线为 27/36。换一批候选并给原入口首项留位置，试验中前三命中 29/36。没有给在线模型重跑这批候选，不能据此比较模型强弱。
 
 ## 各自做什么
 
@@ -56,10 +56,10 @@
 
 ## 怎样复算
 
-从项目根目录运行。复算和单测只用 Python 3.12 标准库，不需要启动模型。[复算脚本](replay.py)核对[原始分数](results.json)对应的正文、问题、文件顺序和摘录指纹，还检查 72 道旧题的两种候选与上轮一致。材料改动后应另存新结果。
+从仓库根目录运行。复算和单测只用 Python 3.12 标准库，不需要启动模型。[复算脚本](replay.py)核对[原始分数](results.json)对应的正文、问题、文件顺序和摘录指纹，还检查 72 道旧题的两种候选与上轮一致。材料改动后应另存新结果。
 
 ```powershell
-$trial = 'knowledge_base/design/research/semantic/local'
+$trial = 'research/semantic/local'
 python -B -X utf8 "$trial/replay.py"
 python -B -X utf8 "$trial/test_local.py"
 ```
@@ -69,8 +69,8 @@ python -B -X utf8 "$trial/test_local.py"
 这台机器已准备好模型。其他 Windows x64 机器需要把 [ggml-org 的 Q8_0 文件](https://huggingface.co/ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF/tree/a02f48bb4f057028298c21fa033da2b30d7742d5)放到下列根目录的 qwen-local/rerank.gguf，文件为 639,153,184 字节。[本地服务脚本](service.py)会核对模型 SHA-256。下载 [llama.cpp b13435](https://github.com/ggml-org/llama.cpp/releases/tag/b13435) 的 llama-b13435-bin-win-vulkan-x64.zip，核对压缩包 SHA-256 为 `3944d9c22ea564b768eff65086dd701686912b9d4c4f88306dff6fe9c35fffc4`，把 llama-server.exe 和配套文件解压到 qwen-local/b13435。只监听 127.0.0.1 随机端口，每次生成临时密钥，命令结束时停止。脚本不下载模型，不转向在线服务。
 
 ```powershell
-$root = Join-Path $env:LOCALAPPDATA 'CGame\design-research'
-$trial = 'knowledge_base/design/research/semantic/local'
+$root = Join-Path $env:LOCALAPPDATA 'game-design-kb\design-research'
+$trial = 'research/semantic/local'
 python -B -X utf8 "$trial/trial.py" $root --query "电脑挑的格挡时间，为什么人玩着别扭？" --method all
 ```
 

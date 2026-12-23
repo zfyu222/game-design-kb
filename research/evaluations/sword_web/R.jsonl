@@ -1,4 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "knowledge_base/design/README.md#游戏设计目标", "knowledge_base/design/common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 2842, "sha": "02c477bc4c26637911d5a684d5396c7f16a60c8adb649d7c499ad23ef0443247"}
-{"args": ["route", "设计", "给可玩的《师妹的木剑》加上这件事。想让两件事彼此影响，玩家可以先找谁都行，也能只办一件。保留原来两种教法和回访练剑。只加阿石一人，和林岚隔着一片树林，互相看不见、听不见。仍是后山这一晚，不切场景。用现有走近交谈、捡剑、对话选择和文字动作，每页最多四项，键鼠都能玩。别加战斗系统。"], "length": 147, "sha": "1ca4396fb3ce51faad1351c88ca9b3e624e9dde6698b115167412788082548c6"}
-{"args": ["read", "knowledge_base/design/common/topics/agency/patterns.md#还可以不做吗", "knowledge_base/design/common/topics/order/patterns.md"], "length": 3061, "sha": "7edea583511eaa2147de2adea4230e38cd4d91ab7e579786611b788bcf3aa7ed"}

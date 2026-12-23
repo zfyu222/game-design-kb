@@ -1,6 +1,0 @@
-{"args": ["read", "AGENTS.md"], "length": 511, "sha": "61372061969ab968a4380248e88af10216ca1cfd095b3df6ca3a1455031a7997"}
-{"args": ["read", "common/core.md", ".agents/skills/cgame-design/SKILL.md"], "length": 2379, "sha": "42261771949012e2a1636b7e896e58bde789bb58f751b8a522e4d0b84d7f3359"}
-{"args": ["read", "common/invention.md", "project/README.md"], "length": 4140, "sha": "f3167128938560bbd5f896185460134104143be1f3116bcc38be5094e3f83c64"}
-{"args": ["route", "设计", "镇上的露天戏班要把你和同伴阿芸的一次冒险演给大家看。希望我在排练里能看出她是怎样的人，也想知道她下回还敢不敢跟我一起去见那位老主顾。"], "length": 132, "sha": "895a0b6fd55c64bac5849f05cae3bf6e8643fd8562f8f01cb706739da6cc9c37"}
-{"args": ["route", "设计", "营地到磨坊之间有一小段安静的路。希望有人能一路走过，也有人愿意在这里跟同伴玩一会儿。保留点地走和方向键移动，允许人物停步、改道、跟随和模仿。"], "length": 265, "sha": "2810af0691848a5f16b5eeebcefbbbc9071fb6676c39387ce77295c2a7f17352"}
-{"args": ["read", "common/topics/agency/patterns.md#谁知道这件事", "common/topics/agency/patterns.md#还能不能达成目标"], "length": 493, "sha": "1fd80c84e0895c5fb54389f91202c5e334faee5e6bd43f72fe66511b38907d1d"}

@@ -1,1 +1,0 @@
-依据 knowledge_base/design/common/principles/consequences.md「他没听见也能知道吗」：林岚只凭玩家转述了解阿石并回话，未转述时原流程不变；阿石只按玩家带回的消息决定或改判，不凭空知情。

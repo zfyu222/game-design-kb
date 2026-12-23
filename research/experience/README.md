@@ -33,7 +33,7 @@ Tynan Sylvester，[*Designing Games: A Guide to Engineering Experiences*](../cha
 
 ## 怎样核对练习
 
-在仓库根目录运行 `node knowledge_base/design/research/experience/check.cjs`。检查[老松树下](../../common/topics/experience/lab.html)的五种初判、三份委托、四种后续做法都有对应反馈，核对三份反例和报名期限的算术。桌面与窄屏浏览器另试了先选再看、切换、回看和重置。文本练习只记录当前页的选择，不上传信息。
+在仓库根目录运行 `node research/experience/check.cjs`。检查[老松树下](../../common/topics/experience/lab.html)的五种初判、三份委托、四种后续做法都有对应反馈，核对三份反例和报名期限的算术。桌面与窄屏浏览器另试了先选再看、切换、回看和重置。文本练习只记录当前页的选择，不上传信息。
 
 程序只检查可走通和反馈是否对应。它无法判定哪种设计最有趣。还要让初见玩家在实际地图上试，尤其看标出入口时他们是否已经选定目的地。预案见[怎样看出改错了](../../common/topics/experience/patterns.md#怎样看出改错了)。
 

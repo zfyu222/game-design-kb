@@ -30,10 +30,10 @@
 
 ## 怎样复算
 
-只用标准库读存档，在项目根目录运行以下命令。
+只用标准库读存档，在仓库根目录运行以下命令。
 
 ```powershell
-python -B -X utf8 knowledge_base/design/research/semantic/probe.py
+python -B -X utf8 research/semantic/probe.py
 ```
 
 本地试验用 [BAAI 的中文 BGE 小模型](https://huggingface.co/BAAI/bge-small-zh-v1.5)，采用[固定版本的 Xenova ONNX 文件](https://huggingface.co/Xenova/bge-small-zh-v1.5/tree/75c43b069aac4d136ba6bc1122f995fedcfd2781)。只下载公开模型和运行依赖，问题与资料在本机编码。按模型说明给查询加中文检索前缀，取首个标记的向量并归一化。公共 Markdown 去掉七个目录与导读文件，保留 142 页。标题带上课程和所在小节，正文以约 300 字符为一段，共 784 段。按向量内积取同页最高分。没有索引原书、试卷、Wiki 或项目设定。两条检索路径的材料组织有差别，所以效果也可能来自切段和标题。
@@ -43,10 +43,10 @@ python -B -X utf8 knowledge_base/design/research/semantic/probe.py
 本机独立环境放在用户的 LocalAppData 下，仅重跑或试查需要。其他机器可在同一目录下用 Python 3.12 建 venv，安装 numpy 2.5.5、onnxruntime 1.32.0 和 tokenizers 0.21.4，把上述版本的 tokenizer.json 和 onnx/model_quantized.onnx 两个文件直接放在该目录。脚本会检查两份文件的 SHA-256。日常三种 Skill 无需安装这些依赖。
 
 ```powershell
-$cache = Join-Path $env:LOCALAPPDATA 'CGame\design-research\bge-zh-small'
+$cache = Join-Path $env:LOCALAPPDATA 'game-design-kb\design-research\bge-zh-small'
 $py = Join-Path $cache 'venv\Scripts\python.exe'
-& $py -B -X utf8 knowledge_base/design/research/semantic/probe.py --model $cache
-& $py -B -X utf8 knowledge_base/design/research/semantic/probe.py --model $cache --query "我多装一个货架之后，剩下的钱还够去批发市场进货吗？"
+& $py -B -X utf8 research/semantic/probe.py --model $cache
+& $py -B -X utf8 research/semantic/probe.py --model $cache --query "我多装一个货架之后，剩下的钱还够去批发市场进货吗？"
 ```
 
 后续若再研究，优先收集真实的查找失败记录。把可接受的替代页面和不相关的反例一起登记，再用一批新问题检验。只有当补回的资料能改变方案或发现原本会漏掉的错误，才值得考虑扩大使用。
