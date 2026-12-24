@@ -28,7 +28,7 @@ def evaluate(data):
             if '独立AI' in m:
                 methods['Hydrogen'] = m['独立AI']
         else:
-            assert row['base'] == [f.partition('#')[0] for _, f, _, _ in desk.locate(q, 3, '设计')]
+            assert row['base'] == [f.partition('#')[0] for _, f, _, _ in desk.locate_by_course(q, 3, '设计')]
         for name in METHODS:
             files, texts = inputs(docs, desc, row, name)
             if name == 'intro' and k in old:

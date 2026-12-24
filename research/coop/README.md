@@ -27,6 +27,16 @@ Schell 强调互相需要能给帮助创造机会，Sylvester 提醒一人犯错
 
 查两个不同问题时避免一起改规则。想看提前锁定是否压住提议，按[同一对搭档的对照](../../common/topics/coop/model.md#怎样发现自己想错了)只改锁定时刻。想查熟手为什么抢答，按[带新手](../../common/topics/coop/patterns.md)只改出错的损失。分别记录报信、提议、被采纳的改动和双方事后想不想换角色。错过开口也可能因为能选的地方只有一个，先标出还有两处可选的现场。
 
+## 减少恶言的公开实验
+
+数据都来自《英雄联盟》行为团队负责人 Jeffrey Lin，没有第三方验证。
+
+- 1% 与 5%、三种通知方式的再犯情况、红字提示的效果，见 [Scientific American](https://www.scientificamerican.com/article/can-a-video-game-company-tame-toxic-behavior/)。「骚扰队友，队友会打得更差」用红字显示时，辱骂少 6.2%，冒犯言语少 11%。
+- 「谁会是最有风度的人」用红字反而变糟，见 [Game Developer 2013-03-31](https://www.gamedeveloper.com/design/gdc-riot-experimentally-investigates-online-toxicity)。官方试了 216 种组合，只公布少数几个，挑出来的结果可能有运气成分。
+- 默认关闭对手聊天的两周结果，见[负责人自述](https://www.linkedin.com/pulse/first-online-player-behavior-experiment-riot-games-jeffrey-lin)。文章没有写对照组和样本量。
+
+「先查哪种局面让人发火」是本库的推论。
+
 ## 怎样复算
 
 [三个码头](../../common/topics/coop/case.md)和[交互页](../../common/topics/coop/lab.html)为本库自拟。仓库根目录运行 `node research/coop/check.cjs`。脚本逐格核对页面的两人去向，再算上限。

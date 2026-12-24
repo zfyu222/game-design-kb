@@ -10,9 +10,9 @@ from pathlib import Path
 import re
 import sys
 if __package__:
-    from . import search_text, route
+    from . import search_text, route, passages
 else:
-    import search_text, route
+    import search_text, route, passages
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -105,7 +105,8 @@ def find(query,limit=3):
         if score>0:matches.append((score,r,name,r['lead'] if s==r['title'] or len(s)<18 else s))
     return [(r,name,s) for score,r,name,s in sorted(matches,key=lambda t:-t[0])[:limit]]
 
-def locate(query,limit=2,task=None):
+def locate_by_course(query,limit=2,task=None):
+    """2026-12-23 以前的查法：先术语规则，再按整门课补足。留给旧的重排记录复算用。"""
     terms=list(route.recommend(task,query,limit)) if task else []
     seen=set()
     for key,_,ref,body in terms:
@@ -118,6 +119,25 @@ def locate(query,limit=2,task=None):
         yield r['n']+' '+r['title'],name,s,r
         remaining-=1
         if not remaining:return
+
+def locate(query,limit=2,task=None):
+    """先认术语全称、ID 和课号，其余按小节找。术语规则命中只给对应小节加分。
+
+    改成按小节的原因：2026-12-23 用 32 句策划平常的问法去查，旧查法多数返回不相干的整页，
+    因为正文用故事讲道理，按整页比用词，先撞上的常是故事里的人和物。
+    """
+    if not query.strip():return
+    if not task or route.exact_term(query,route.lookup.entries()) or re.fullmatch(r'0?[1-9]|[1-5][0-9]|60',query.strip()):
+        yield from locate_by_course(query,limit,task)
+        return
+    # 用词相近猜出来的不加分，passages 自己已经比过用词。
+    rules=[ref for _,words,ref,_ in route.recommend(task,query,3) if route.FUZZY not in words]
+    keys={ref:key for _,key,ref,_ in route.lookup.entries()}
+    short=route.lookup.quick_answers()
+    for ref,_ in passages.search(query,limit,rules):
+        key=keys.get(ref)
+        yield key or ref.partition('#')[2] or passages.title(ref),ref,short.get(key) or passages.lead(ref),None
+
 
 def local_results(query,task):
     root=Path(os.environ['LOCALAPPDATA'])/'game-design-kb/design-research'
@@ -167,15 +187,31 @@ def ask(query,limit,task):
         return list(locate(query,limit,task))
 
 
-def summary(query,limit=2,task=None,classic=False):
+def summary(query,limit=2,task=None,classic=False,expand=False):
     lines=[]
     results=ask(query,limit,task) if task and not classic else locate(query,limit,task)
+    shown=[]
     for label,name,s,r in results:
         lines.append(f"{label}　common/{name}")
+        shown.append(name)
+        if expand and r is None:
+            lines.append(passages.read(name)+'\n')
+            continue
         lines.append(s[:128]+('…' if len(s)>128 else ''))
         if r:
             lines.append('课程依据 '+r['sources'][0][0])
-    return '\n'.join(lines) or '未匹配到课程。请查 common/guide.md 或按术语查 research/lookup.py。'
+    if not lines:
+        return '未匹配到课程。请查 common/guide.md 或按术语查 research/lookup.py。'
+    if task and limit>1 and not route.exact_term(query,route.lookup.entries()):
+        # 前几条未必对。多列几个标题，读的人一眼能挑出更贴近的。
+        more=[ref for ref,_ in passages.search(query,limit+6,per_page=2) if ref not in shown][:6]
+        if more:
+            lines.append('也许更贴近　'+'　'.join('common/'+ref for ref in more))
+        if passages.weak(query,[r for r in route.recommend(task,query,3) if route.FUZZY not in r[1]]):
+            lines.append('把握不大：库里可能没有专门讲这件事的小节。换一种说法再查一次，仍不贴近就当作没有，别硬套。')
+        if not expand:
+            lines.append('读全文：desk.py read "topics/…#小节名"，或在 ask 后加 --read。')
+    return '\n'.join(lines)
 
 def payload():
     items,pages=data()
@@ -193,12 +229,18 @@ if __name__=='__main__':
         search=subs.add_parser(mode,help='本地混合检索' if mode=='ask' else '直接查课程')
         if mode=='ask':
             search.add_argument('--task',choices=route.PRIORITY,default='设计')
-            search.add_argument('--classic',action='store_true',help='只查术语和课程，不启动本地模型')
+            search.add_argument('--classic',action='store_true',help='只查术语和小节，不启动本地模型')
+            search.add_argument('--read',action='store_true',help='直接给出命中小节的全文')
         search.add_argument('query')
         search.add_argument('-n',type=int,choices=(1,2,3),default=3 if mode=='ask' else 2)
+    reader=subs.add_parser('read',help='按 ask 给出的位置读小节全文')
+    reader.add_argument('refs',nargs='+')
     args=cli.parse_args()
+    sys.stdout.reconfigure(encoding='utf-8')
     if args.mode in ('find','ask'):
-        print(summary(args.query,args.n,getattr(args,'task',None),getattr(args,'classic',False)))
+        print(summary(args.query,args.n,getattr(args,'task',None),getattr(args,'classic',False),getattr(args,'read',False)))
+    elif args.mode=='read':
+        print('\n\n'.join(f'common/{passages.trim(ref)}\n{passages.read(ref)}' for ref in args.refs))
     elif args.mode=='build':
         OUTPUT.write_bytes(payload().encode())
         print('更新阅读页',len(data()[0]),'课',len(data()[1]),'份公共资料')

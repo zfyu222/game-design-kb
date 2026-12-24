@@ -89,7 +89,7 @@ class Index:
         lex=list(self.lex.scores(q))
         sem=order(docs,dense)
         bm=order(docs,lex)
-        base=[ref.partition('#')[0] for _,ref,_,_ in desk.locate(q,3,task)]
+        base=[ref.partition('#')[0] for _,ref,_,_ in desk.locate_by_course(q,3,task)]
         courses=[f for _,f,_ in desk.find(q,12)]
         lists=[base,courses,list(sem)[:16],[k for k in bm if lex[bm[k]]>0][:16]]
         score=Counter()

@@ -114,7 +114,7 @@ def run(path,query=None):
         semantic=list(dict.fromkeys(docs[j][0] for j in indices))[:3]
         elapsed.append(time.perf_counter()-now)
         first=int(indices[0])
-        before=[ref.partition('#')[0] for _,ref,_,_ in desk.locate(q,3,'设计')]
+        before=[ref.partition('#')[0] for _,ref,_,_ in desk.locate_by_course(q,3,'设计')]
         mixed=supplement(before,semantic)
         assert mixed[:min(2,len(before))]==before[:2]
         if query is not None:

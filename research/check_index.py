@@ -11,10 +11,11 @@ if __name__ == "__main__":
     sys.dont_write_bytecode = True
 
 if __package__:
-    from . import lookup, desk
+    from . import lookup, desk, passages
 else:
     import lookup
     import desk
+    import passages
 
 HERE = Path(__file__).resolve().parent
 DESIGN = HERE.parent
@@ -90,6 +91,14 @@ def check():
             todo.extend(edges[current])
     for path in set(documents) - reached:
         verify(False, path, "从项目入口无法到达")
+
+    # 日常问法表：位置失效会让那一节悄悄搜不到，所以当错误报。还没写问法的只提醒。
+    spoken, places = passages.asks(), {row[0] for row in passages.sections()}
+    for ref, cells in spoken.items():
+        verify(ref in places and len(cells) == 4, passages.ASKS, f"问法表位置失效或缺列 {ref}")
+    silent = sorted(places - set(spoken))
+    if silent:
+        print(f"{len(silent)} 个小节还没有日常问法，请补进 research/asks.tsv：" + "、".join(silent[:5]))
 
     glossary = DESIGN / "common/glossary.md"
     ids = re.findall(r"\[\x60([a-z_]+)\x60\]", documents[glossary])

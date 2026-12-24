@@ -34,6 +34,18 @@ Time Outside of Encounters 区分战后的恢复与对下一战的期待。Respo
 
 本轮未研究匹配、公平感的实际分布、联网延迟、自动难度调整或稳定的真人反应时间。图表展示规则结果，不证明玩家感受，也没有新增 AI 盲测结论。
 
+## 打击反馈的实验
+
+**[Kao 等 2024，CHI](https://people.csail.mit.edu/dkao/pdf/3613904.3642656.pdf)。** 1,699 人，自制动作 RPG，五种版本，先玩满 10 分钟再填问卷。「觉得自己能行」的平均分：普通 5.19，挥就放大 4.80，打中才放大 5.39。「好玩程度」依次是 5.23、5.12、5.55，但没有测出版本对好玩程度的直接影响，是经过好奇和胜任感间接起作用。光球挡住命中效果是作者看录像后的推测，没有单独验证。
+
+**[Juul 与 Begy 2016](https://jesperjuul.net/text/juiciness.pdf)。** 46 名学生，朴素版对华丽版的消除游戏。华丽版评分 3.74 对 3.26（p=.20），得分 40,340 对 49,682（p=.12），都不显著。
+
+**[Kao 2020](https://www.sciencedirect.com/science/article/pii/S1875952118300879)。** 3,018 人，特效分无、中、高、极端四档，中档和高档较好。只读了摘要，并对照了 2024 年论文的概述。「做三档来比」由此推出。
+
+**延迟。** [Ivkovic 等 2015](https://dl.acm.org/doi/10.1145/2702123.2702432)的摘要说，41 毫秒的本地延迟就已明显影响射击瞄准。没有读全文，所以公共课没写这个数。
+
+**宽容判定。** [《蔚蓝》开发者的帖子](https://threadreaderapp.com/thread/1238338574220546049.html)说明了离台起跳和提前按跳，并说不是他们首创。0.1 秒来自[公开源码](https://github.com/NoelFB/Celeste)里的 `JumpGraceTime`。停顿的说法来自[樱井政博视频的报道](https://upcomer.com/sakurai-starts-new-youtube-channel-sharing-game-development-secrets/)，没有看原视频。
+
 ## 怎样复算
 
 在仓库根目录执行 `node research/combat/check.cjs`，仅需 Node.js。脚本从[教学页](../../common/topics/combat/lab.html)读取实际函数和滑块范围。

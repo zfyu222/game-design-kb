@@ -34,6 +34,17 @@ RULES = {
         r"|(?:技能|招式|新招|闪避|翻滚|格挡|连招).{0,12}(?:记不住|学不会|按不出|没体力|用不起|实战.{0,4}(?:不用|用不|不敢用))"
         r"|(?:新手|玩家).{0,5}(?:记不住|不会用|按不出).{0,5}(?:招式|技能|连招)"
     ),
+    "tutorial_need":(
+        r"(?:新手引导|新手教程|教学关).{0,8}(?:强制|要不要|该不该|太长|多长|跳过|锁操作)"
+        r"|(?:跳过|不看|讨厌).{0,4}(?:新手引导|教程|教学关)|强制引导"
+    ),
+    "hit_feedback":(
+        r"打击感|(?:没有?|缺|差点)手感|手感.{0,4}(?:不好|很差|太差|发飘)|震屏|顿帧|土狼时间"
+        r"|(?:战斗|打击|命中)?特效.{0,4}(?:太多|太花|盖住|挡住)"
+    ),
+    "matchmaking_tightness":(
+        r"匹配.{0,6}(?:不公平|太慢|太久|机制|松紧|实力差)|(?:系统|匹配).{0,4}故意.{0,6}(?:输|连败)"
+    ),
     "economy_monitoring":(
         r"经济监控|通货膨胀|通胀|物价.{0,4}(?:飞涨|上涨|暴涨)"
         r"|(?:经济|金币|货币).{0,6}(?:上线|开服).{0,8}(?:看|盯|监控|数据)"
@@ -291,10 +302,11 @@ def similar(text, entries, limit=3, floor=FLOOR):
         # 拿到 0.540 的高覆盖率，直接踩中 test_route.py 第 74 行的负例。
         if not common or not q&names[n]:
             continue
-        cover=sum(weight[g] for g in common)/total
+        # 术语名和说明是拼起来切的，接缝处会切出正文里没有的字对，没有权重就跳过。
+        cover=sum(weight.get(g,0) for g in common)/total
         if cover>=floor:
             # n 进排序键，保证并列时顺序稳定、结果可复现
-            frag=sorted(common,key=lambda g:(-weight[g],g))
+            frag=sorted(common,key=lambda g:(-weight.get(g,0),g))
             scored.append((-cover,-len(common),n,key,frag))
     scored.sort()
     return [(key,[FUZZY]+frag[:4]) for _,_,_,key,frag in scored[:limit]]

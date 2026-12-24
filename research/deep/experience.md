@@ -83,3 +83,18 @@ Dennis Wixon 在 Fullerton 第 9 章专栏 Metrics in Game Design，353–356／
 | [Jesse Schell · The Art of Game Design，第 3 版](../chapters/art_of_game_design.md) | 第 2、10、11、28 章，依次为 `ops/xhtml/` 下的 `C05_chapter2.xhtml`、`C13_chapter10.xhtml`、`C14_chapter11.xhtml`、`C31_chapter28.xhtml` | 无 |
 | [Tynan Sylvester · Designing Games](../chapters/designing_games.md) | 第 3、8、12 章，依次为 `OEBPS/ch03.html`、`OEBPS/ch08.html`、`OEBPS/ch12.html` | 无 |
 | [Tracy Fullerton · Game Design Workshop，第 5 版](../chapters/game_design_workshop.md) | 第 9 章 Playtesting，326–362／293–329，含 Nicole Lazzaro、Bill Fulton、Nathalie Pozzi 与 Eric Zimmerman、Dennis Wixon 的四篇署名专栏 | 第 11 章 Fun and Accessibility，405–406／372–373、419–421／386–388、424／391、430–434／397–401、438–439／405–406 |
+
+## 要不要做教程的实验
+
+[Andersen 等 2012，CHI](https://grail.cs.washington.edu/wp-content/uploads/2015/08/andersen2012tio.pdf)，读了设计、结果和结论几节。Foldit 9,743 人，Refraction 13,158 人，Hello Worlds 22,417 人，只收新玩家，随机分到八种版本。
+
+| 比较 | Foldit | Refraction | Hello Worlds |
+| --- | --- | --- | --- |
+| 用到时出现的教程，比没教程 | 时间 660 秒对 510 秒，关数 7 对 4 | 无显著差别 | 时间和关数无显著差别，回访 17.96% 对 21.60% |
+| 开头给说明书，比没教程 | 时间多 12%，关数多 25% | 无显著差别 | 无显著差别 |
+| 锁操作，比不锁 | 关数中位数都是 7 | 无显著差别 | 无显著差别 |
+| 只有帮助按钮，比没教程 | 时间 570 秒对 510 秒 | 时间 900 秒对 1050 秒，关数 14 对 16 | 回访 18.44% 对 21.60% |
+
+时间和关数是中位数。Foldit 锁操作一项，关数的分布有显著差别，但中位数相同。作者说三款都不能代表商业游戏，也可能是愿意下载 Foldit 的人本来就更有耐心。
+
+George Fan 的做法来自 [GDC 2012 报道](https://www.gamedeveloper.com/design/gdc-2012-10-tutorial-tips-from-i-plants-vs-zombies-i-creator-george-fan)，是开发经验，没有对照数据。没有看演讲原视频。「5 人里几人自己会」的线是本库的推论。

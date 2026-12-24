@@ -21,3 +21,9 @@ Metagame Systems · [Game Balance](../chapters/game_balance.md) 第 14 章 · `o
 Massively Multiplayer Storytelling · [Game Writing: Narrative Skills for Videogames](../chapters/game_writing.md) 第 15 章 · `OEBPS/xhtml/chapter15.xhtml`
 
 Richard A. Bartle，Sandboxes and Theme Parks、Phasing and Instancing、Expansions 与 Goals。预写的任务、根据反应调整的叙事和玩家事后讲出的经历可以共存。角色升级过快仍会卡在剧情前提，等级同步也可能拿掉原有按键。相位随个人进度改所见，副本把小队单独放到一份场景。老玩家亲历的历史对新人是背景。判断合作门槛须同时检查能力、地图和任务可见性。作者对沙盒长期优势的偏好、职业比例与流失解释不当作普遍结论。
+
+## 匹配松紧的公开测试
+
+动视 2024 年的匹配报告原文多次连接超时，没有读到，下面都来自转述：[Game Developer](https://www.gamedeveloper.com/design/deprioritizing-skill-based-matchmaking-turned-call-of-duty-into-the-bad-place)、[VGC](https://www.videogameschronicle.com/news/removing-skill-based-matchmaking-leads-to-a-drop-in-players-activision-study-suggests/)、[Charlie INTEL](https://www.charlieintel.com/call-of-duty/activision-explains-why-skill-based-matchmaking-remains-in-call-of-duty-333863/)。北美一半玩家参加，只是降低实力的权重，没有完全去掉。中低实力玩家的回访降了一个多百分点，幅度不大。团队死斗里，比分差 30 以上的对局在所有实力段都变多。报告还说，只保护最弱的四分之一也不够。
+
+连败概率由本库计算：每局独立、胜率 50%，逐局推算「当前已连败几局」的分布，直到出现所需的连败。10、20、50 局内至少一次五连败分别是 10.9%、25.0%、55.2%，三连败分别是 50.8%、78.7%、98.3%。真实对局里状态会起伏，也不完全独立，实际连败可能更多。
